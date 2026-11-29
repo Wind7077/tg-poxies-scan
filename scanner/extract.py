@@ -18,7 +18,7 @@ except ImportError:
 
 PROXY_SCHEMES = ['vless', 'vmess', 'ss', 'trojan', 'hysteria', 'hysteria2', 'hy2', 'tuic', 'happ']
 SCHEMES_ALT = '|'.join(PROXY_SCHEMES)
-ISSUE_SCHEMES = ['csqtt', 'qwdtt', 'olcrtc', 'openflux']
+ISSUE_SCHEMES = ['csqtt', 'qwdtt', 'olcrtc', 'openflux', 'wdtt']
 ISSUE_ALT = '|'.join(ISSUE_SCHEMES)
 
 # '#' и пробел исключены из тела: иначе regex съедал '#' и терял имя целиком
