@@ -4,25 +4,82 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: '🟢 🌀 CYBERPORTAL | White Keys #790 · 35ms'
+- name: '🟢 🌀 CYBERPORTAL | White Keys #71 · 33ms'
   type: vless
-  server: 162.159.254.201
-  port: 443
-  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+  server: 45.138.100.248
+  port: 10443
+  uuid: ae908ff5-f749-402c-af25-e6e9aef4d6bb
+  network: tcp
+  udp: true
+- name: '🟢 🌀 CYBERPORTAL | White Keys #1278 · 48ms'
+  type: vless
+  server: 104.20.0.89
+  port: 2053
+  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
   network: ws
   udp: true
   tls: true
-  server-name: freeceshi6.frii.site
+  server-name: farsnewsir.pages.dev
+  client-fingerprint: firefox
+  ws-opts:
+    path: /
+    headers:
+      Host: farsnewsir.pages.dev
+- name: 🟢 🇬🇧 | @WhiteDNS | GB77|2.5MB/s|DNSOK|GPT⁺-GB · 172ms
+  type: vless
+  server: 57.129.131.200
+  port: 4443
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+  network: tcp
+  udp: true
+- name: '🟢 🌀 CYBERPORTAL | White List | 🇫🇮 Финляндия #1165 · 356ms'
+  type: vless
+  server: lesson11.schoolpizorbz.xyz
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  network: tcp
+  udp: true
+  tls: true
+  server-name: lesson11.schoolpizorbz.xyz
+  reality-opts:
+    public-key: bkgMxOi6NnagiY8Cc8PzW9skQSk9LDKmFtjGfqrlXHE
+    short-id: a16c828fc2b70207
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
+- name: 🟢 🇪🇺 Автовыбор [proxy-37] · 399ms
+  type: vless
+  server: 191.217.215.228
+  port: 2096
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  network: ws
+  udp: true
+  tls: true
+  server-name: st3b6e5.rumedia-cdn.com
+  client-fingerprint: firefox
+  ws-opts:
+    path: /cdn/v3/live
+    headers:
+      Host: st3b6e5.rumedia-cdn.com
+- name: '🟢 🌀 CYBERPORTAL | White Keys #534 · 435ms'
+  type: vless
+  server: 172.64.155.209
+  port: 443
+  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
+  network: ws
+  udp: true
+  tls: true
+  server-name: sinavm2.soft10.ir
   client-fingerprint: chrome
   alpn:
+  - h2
   - http/1.1
   ws-opts:
-    path: /?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
+    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
     headers:
-      Host: freeceshi6.frii.site
-- name: '🟢 🌀 CYBERPORTAL | White Keys #1268 · 544ms'
+      Host: sinavm2.soft10.ir
+- name: '🟢 🌀 CYBERPORTAL | White Keys #774 · 542ms'
   type: vless
-  server: ev.zoom.us
+  server: 141.193.213.21
   port: 8443
   uuid: c9b4fb55-1634-436f-beb7-3b1db5b0131d
   network: ws
@@ -34,7 +91,7 @@ proxies:
     path: /free-server.techsonic.dev
     headers:
       Host: free-server.techsonic.dev
-- name: 🟢 🇷🇺+RU+#02+•+VLESS+TLS+[Белый+список]+(1615ms) · 636ms
+- name: 🟢 🇷🇺+RU+#01+•+VLESS+TLS+[Белый+список]+(1164ms) · 568ms
   type: vless
   server: 147.45.175.81
   port: 443
@@ -48,7 +105,106 @@ proxies:
     path: /wsru
     headers:
       Host: xsru2.freeddns.org
-- name: '🟢 🌀 CYBERPORTAL | White Keys #713 · 729ms'
+- name: '🟢 🇪🇺 Автовыбор 🔍 (@vpnruss1) #101 · 579ms'
+  type: vless
+  server: 13.140.56.100
+  port: 14430
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
+  network: ws
+  udp: true
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 13.140.56.100
+- name: '🟢 🇨🇦➜🇩🇪 Германия OT@Hy2UDP (WIFI/LTE) #123 · 605ms'
+  type: vless
+  server: 172.64.229.129
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  udp: true
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: '🟢 🌀 CYBERPORTAL | White Keys #514 · 632ms'
+  type: vless
+  server: 172.64.150.43
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  udp: true
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: 🟢 🛡️+Белый+список+РФ+#13+•+VLESS+(2104ms) · 655ms
+  type: vless
+  server: 185.86.147.45
+  port: 443
+  uuid: 5cf0f564-03d8-46d1-86bd-827a838362dd
+  network: ws
+  udp: true
+  tls: true
+  server-name: mama.beryi.pro
+  client-fingerprint: edge
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /itws
+    headers:
+      Host: mama.beryi.pro
+- name: '🟢 🌀 CYBERPORTAL | White Keys #81 · 665ms'
+  type: vless
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  network: ws
+  udp: true
+  ws-opts:
+    path: /vless
+- name: '🟢 🇪🇺 Автовыбор 🔍 (@vpnruss1) #56 · 670ms'
+  type: vless
+  server: eu02.123450908.xyz
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  udp: true
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: '🟢 🌀 CYBERPORTAL | White Keys #1406 · 702ms'
+  type: vless
+  server: 104.16.10.2
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  udp: true
+  tls: true
+  server-name: jp3.yohototo.top
+  client-fingerprint: chrome
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🟢 Автовыбор · 724ms
+  type: vless
+  server: 5.35.89.180
+  port: 443
+  uuid: fb721937-6284-000c-9cbd-c3ba2cb66b4a
+  network: ws
+  udp: true
+  tls: true
+  server-name: 5-35-89-180.sslip.io
+  client-fingerprint: safari
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /transport/ws
+    headers:
+      Host: 5-35-89-180.sslip.io
+- name: '🟢 🌀 CYBERPORTAL | White Keys #713 · 742ms'
   type: vless
   server: 185.222.43.175
   port: 443
@@ -62,25 +218,9 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: '🟢 🌀 CYBERPORTAL | White List | 🇩🇪 Германия #157 t.me/rjsxrd · 797ms'
+- name: '🟢 🌀 CYBERPORTAL | White Keys #484 · 786ms'
   type: vless
-  server: 72.56.1.44
-  port: 443
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  network: ws
-  udp: true
-  tls: true
-  server-name: larchbank.elvano.website
-  client-fingerprint: ios
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /api/de2/stream
-    headers:
-      Host: woodgrain.filnex.baby
-- name: '🟢 🌀 CYBERPORTAL | White Keys #1374 · 1132ms'
-  type: vless
-  server: 45.153.245.181
+  server: 188.114.97.6
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   network: ws
@@ -92,7 +232,74 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🟢 🇫🇷 | @WhiteDNS | FR99|1.6MB/s|DNSOK|GPT⁺-FR · 1257ms
+- name: 🟢 🇻🇳 | @WhiteDNS | VN14|1.7MB/s|DNSOK|GPT⁺-VN · 846ms
+  type: vless
+  server: 150.95.109.109
+  port: 2086
+  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
+  network: tcp
+  udp: true
+- name: 🟢 Автовыбор · 865ms
+  type: vless
+  server: 95.129.236.70
+  port: 443
+  uuid: 884f1165-10b0-42bd-b16a-67786e1e479c
+  network: ws
+  udp: true
+  tls: true
+  server-name: redirect.lk.pc-club.app
+  client-fingerprint: firefox
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /gateway/v1/ws/b961b03748d6d9f9656aebf90a2218fa
+    headers:
+      Host: redirect.lk.pc-club.app
+- name: 🟢 Автовыбор · 946ms
+  type: vless
+  server: 185.129.100.252
+  port: 443
+  uuid: 884f1165-10b0-42bd-b16a-67786e1e479c
+  network: ws
+  udp: true
+  tls: true
+  server-name: lk.nehtar.ru
+  client-fingerprint: firefox
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /gateway/v1/ws/4242d527136c6507b7b9cd31b91f3d50
+    headers:
+      Host: lk.nehtar.ru
+- name: '🟢 🌀 CYBERPORTAL | White Keys #953 · 949ms'
+  type: vless
+  server: 13.140.74.242
+  port: 443
+  uuid: 213224a4-6cd1-b7f4-8bbc-4f50e5ed847b
+  network: ws
+  udp: true
+  tls: true
+  server-name: xray-ikmqcro3-rapid-river-6.cloady.io
+  client-fingerprint: firefox
+  ws-opts:
+    path: /c54a815e676d9acc
+    headers:
+      Host: xray-ikmqcro3-rapid-river-6.cloady.io
+- name: '🟢 🌀 CYBERPORTAL | White Keys #137 · 1057ms'
+  type: vless
+  server: 104.21.34.106
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  udp: true
+  tls: true
+  server-name: jp3.yohototo.top
+  client-fingerprint: safari
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🟢 🇫🇷 | @WhiteDNS | FR69|1.6MB/s|DNSOK|GPT⁺-FR · 1070ms
   type: vless
   server: 108.158.198.2
   port: 443
@@ -108,9 +315,9 @@ proxies:
     path: /
     headers:
       Host: dkfsoyk9ju2as.cloudfront.net
-- name: '🟢 🌀 CYBERPORTAL | White Keys #1455 · 1419ms'
+- name: '🟢 🌀 CYBERPORTAL | White Keys #470 · 1095ms'
   type: vless
-  server: 43.156.62.218
+  server: 45.153.245.217
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   network: ws
@@ -122,7 +329,21 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: '🟢 🌀 CYBERPORTAL | White Keys #827 · 2187ms'
+- name: '🟢 🌀 CYBERPORTAL | White Keys #818 · 1132ms'
+  type: vless
+  server: 154.40.59.238
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  udp: true
+  tls: true
+  server-name: jp3.yohototo.top
+  client-fingerprint: chrome
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: '🟢 🌀 CYBERPORTAL | White Keys #827 · 1168ms'
   type: vless
   server: 72.249.202.27
   port: 443
@@ -136,245 +357,23 @@ proxies:
     headers:
       Host: jp3.yohototo.top
   client-fingerprint: chrome
-- name: '🟢 🌀 CYBERPORTAL | White Keys #1347 · 3345ms'
+- name: 🟢 Автовыбор · 1174ms
   type: vless
-  server: 43.170.8.95
+  server: 95.129.236.216
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 250570b2-893c-4229-b47b-834c2ae3d525
   network: ws
   udp: true
   tls: true
-  server-name: jp3.yohototo.top
-  client-fingerprint: chrome
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: '🟢 🌀 CYBERPORTAL | White Keys #1221 · 4255ms'
-  type: vless
-  server: 104.24.31.89
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  udp: true
-  tls: true
-  server-name: jp3.yohototo.top
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-  client-fingerprint: chrome
-- name: '🟢 🌀 CYBERPORTAL | White Keys #136 · 4350ms'
-  type: vless
-  server: 104.21.6.186
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  udp: true
-  tls: true
-  server-name: jp3.yohototo.top
-  client-fingerprint: chrome
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🟢 cool [white] 🌐 |#12| · 4418ms
-  type: vless
-  server: 104.19.48.107
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  udp: true
-  tls: true
-  server-name: jp3.yohototo.top
+  server-name: static-tne2.crm.hourtley.com
   client-fingerprint: firefox
+  alpn:
+  - http/1.1
   ws-opts:
-    path: /tyxyws
+    path: /stream/video/hls
     headers:
-      Host: jp3.yohototo.top
-- name: '🟢 🌀 CYBERPORTAL | White Keys #137 · 4434ms'
-  type: vless
-  server: 104.21.34.106
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  udp: true
-  tls: true
-  server-name: jp3.yohototo.top
-  client-fingerprint: safari
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: '🟢 🌀 CYBERPORTAL | White Keys #1443 · 4444ms'
-  type: vless
-  server: 104.21.0.87
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  udp: true
-  tls: true
-  server-name: jp3.yohototo.top
-  client-fingerprint: safari
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: '🟢 🌀 CYBERPORTAL | White Keys #934 · 4458ms'
-  type: vless
-  server: 104.19.33.237
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  udp: true
-  tls: true
-  server-name: jp3.yohototo.top
-  client-fingerprint: chrome
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: '🟢 🌀 CYBERPORTAL | White Keys #734 · 4467ms'
-  type: vless
-  server: 162.159.254.3
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  udp: true
-  tls: true
-  server-name: jp3.yohototo.top
-  client-fingerprint: chrome
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: '🟢 🌀 CYBERPORTAL | White Keys #853 · 4473ms'
-  type: vless
-  server: 104.19.164.155
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  udp: true
-  tls: true
-  server-name: jp3.yohototo.top
-  client-fingerprint: chrome
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: '🟢 🌀 CYBERPORTAL | White Keys #291 · 4506ms'
-  type: vless
-  server: 104.17.210.74
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  udp: true
-  tls: true
-  server-name: jp3.yohototo.top
-  client-fingerprint: chrome
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: '🟢 🌀 CYBERPORTAL | White Keys #687 · 4532ms'
-  type: vless
-  server: 141.193.213.20
-  port: 8443
-  uuid: 4d8d9640-7cc7-4c55-ba54-6ce0d1709541
-  network: ws
-  udp: true
-  tls: true
-  server-name: matrix.learnpodedu.com
-  client-fingerprint: firefox
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.learnpodedu.com
-- name: '🟢 🌀 CYBERPORTAL | White Keys #256 · 4564ms'
-  type: vless
-  server: 104.16.10.104
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  udp: true
-  tls: true
-  server-name: jp3.yohototo.top
-  client-fingerprint: chrome
-  ws-opts:
-    path: /tyxyws#telegram--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI
-    headers:
-      Host: jp3.yohototo.top
-- name: '🟢 🌀 CYBERPORTAL | White Keys #569 · 4580ms'
-  type: vless
-  server: 104.16.10.2
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  udp: true
-  tls: true
-  server-name: jp3.yohototo.top
-  ws-opts:
-    path: /tyxyws#telegram--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI
-    headers:
-      Host: jp3.yohototo.top
-  client-fingerprint: chrome
-- name: '🟢 🌀 CYBERPORTAL | White Keys #1208 · 4597ms'
-  type: vless
-  server: 104.16.10.135
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  udp: true
-  tls: true
-  server-name: jp3.yohototo.top
-  client-fingerprint: chrome
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: '🟢 🌀 CYBERPORTAL | White Keys #763 · 4598ms'
-  type: vless
-  server: 104.16.10.72
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  udp: true
-  tls: true
-  server-name: jp3.yohototo.top
-  client-fingerprint: chrome
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: '🟢 🌀 CYBERPORTAL | White Keys #1317 · 4630ms'
-  type: vless
-  server: 13.140.253.35
-  port: 443
-  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
-  network: ws
-  udp: true
-  tls: true
-  server-name: xray-dmr3b3hy-calm-maple-7.cloady.io
-  client-fingerprint: chrome
-  ws-opts:
-    path: /0175469f14317d82
-    headers:
-      Host: xray-dmr3b3hy-calm-maple-7.cloady.io
-- name: '🟢 🌀 CYBERPORTAL | White Keys #1346 · 4785ms'
-  type: vless
-  server: 104.16.10.9
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  udp: true
-  tls: true
-  server-name: jp3.yohototo.top
-  client-fingerprint: chrome
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: '🟢 🌀 CYBERPORTAL | White Keys #270 · 4927ms'
+      Host: static-tne2.crm.hourtley.com
+- name: '🟢 🌀 CYBERPORTAL | White Keys #270 · 1196ms'
   type: vless
   server: 104.19.33.25
   port: 443
@@ -388,35 +387,21 @@ proxies:
     headers:
       Host: jp3.yohototo.top
   client-fingerprint: chrome
-- name: '🟢 🌀 CYBERPORTAL | White Keys #1416 · 4950ms'
+- name: '🟢 🌀 CYBERPORTAL | White Keys #934 · 1208ms'
   type: vless
-  server: 104.19.12.94
+  server: 104.19.33.237
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   network: ws
   udp: true
   tls: true
   server-name: jp3.yohototo.top
+  client-fingerprint: chrome
   ws-opts:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-  client-fingerprint: chrome
-- name: 🟡 🇪🇺 Автовыбор [proxy-37] · 1296ms
-  type: vless
-  server: 191.217.215.228
-  port: 2096
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-  network: ws
-  udp: true
-  tls: true
-  server-name: st3b6e5.rumedia-cdn.com
-  client-fingerprint: firefox
-  ws-opts:
-    path: /cdn/v3/live
-    headers:
-      Host: st3b6e5.rumedia-cdn.com
-- name: '🔵 🌀 CYBERPORTAL | White Keys #293 · 3360ms'
+- name: '🟢 🌀 CYBERPORTAL | White Keys #293 · 1310ms'
   type: vless
   server: 23.144.124.76
   port: 443
@@ -430,23 +415,37 @@ proxies:
     headers:
       Host: jp3.yohototo.top
   client-fingerprint: chrome
-- name: '🔵 🌀 CYBERPORTAL | White Keys #888 · 4211ms'
+- name: '🟢 🌀 CYBERPORTAL | White Keys #1443 · 1329ms'
   type: vless
-  server: 188.114.97.6
+  server: 104.21.0.87
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   network: ws
   udp: true
   tls: true
   server-name: jp3.yohototo.top
-  client-fingerprint: firefox
+  client-fingerprint: safari
   ws-opts:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: '🔵 🌀 CYBERPORTAL | White Keys #675 · 4427ms'
+- name: '🟢 🌀 CYBERPORTAL | White Keys #302 · 1402ms'
   type: vless
-  server: 104.21.33.59
+  server: 104.18.32.47
+  port: 443
+  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
+  network: ws
+  udp: true
+  tls: true
+  server-name: sinavm2.soft10.ir
+  client-fingerprint: chrome
+  ws-opts:
+    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
+    headers:
+      Host: sinavm2.soft10.ir
+- name: '🟢 🌀 CYBERPORTAL | White Keys #1455 · 1459ms'
+  type: vless
+  server: 43.156.62.218
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   network: ws
@@ -458,7 +457,35 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: '🔵 🌀 CYBERPORTAL | White Keys #1216 · 4561ms'
+- name: '🟢 🌀 CYBERPORTAL | White Keys #1269 · 1461ms'
+  type: vless
+  server: 104.17.50.53
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  udp: true
+  tls: true
+  server-name: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+  client-fingerprint: chrome
+- name: '🟢 🌀 CYBERPORTAL | White Keys #1416 · 1466ms'
+  type: vless
+  server: 104.19.12.94
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  udp: true
+  tls: true
+  server-name: jp3.yohototo.top
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+  client-fingerprint: chrome
+- name: '🟢 🌀 CYBERPORTAL | White Keys #1216 · 1476ms'
   type: vless
   server: 104.16.10.56
   port: 443
@@ -472,7 +499,164 @@ proxies:
     headers:
       Host: jp3.yohototo.top
   client-fingerprint: chrome
-- name: '🔵 🌀 CYBERPORTAL | White Keys #1209 · 4705ms'
+- name: '🟢 🌀 CYBERPORTAL | White Keys #811 t.me/rjsxrd · 1548ms'
+  type: vless
+  server: 172.66.40.229
+  port: 8443
+  uuid: 1acec266-04ee-4769-b96b-402358531dcb
+  network: ws
+  udp: true
+  tls: true
+  server-name: highspeed.sahanwickramasinghe.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: highspeed.sahanwickramasinghe.com
+- name: '🟢 🌀 CYBERPORTAL | White Keys #1094 · 1648ms'
+  type: vless
+  server: 172.64.190.13
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  udp: true
+  tls: true
+  server-name: jp3.yohototo.top
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: '🟢 🌀 CYBERPORTAL | White Keys #1207 · 1713ms'
+  type: vless
+  server: 216.23.93.27
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  udp: true
+  tls: true
+  server-name: jp3.yohototo.top
+  client-fingerprint: chrome
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: '🟢 🌀 CYBERPORTAL | White Keys #1233 · 1747ms'
+  type: vless
+  server: news.zoom.us
+  port: 8443
+  uuid: 4d8d9640-7cc7-4c55-ba54-6ce0d1709541
+  network: ws
+  udp: true
+  tls: true
+  server-name: matrix.learnpodedu.com
+  client-fingerprint: edge
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.learnpodedu.com
+- name: '🟢 🌀 CYBERPORTAL | White Keys #1141 t.me/rjsxrd · 1750ms'
+  type: vless
+  server: 141.193.213.21
+  port: 8443
+  uuid: 4d8d9640-7cc7-4c55-ba54-6ce0d1709541
+  network: ws
+  udp: true
+  tls: true
+  server-name: matrix.learnpodedu.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.learnpodedu.com
+- name: '🟢 🌀 CYBERPORTAL | White Keys #1067 · 1760ms'
+  type: vless
+  server: 141.193.213.20
+  port: 8443
+  uuid: 4d8d9640-7cc7-4c55-ba54-6ce0d1709541
+  network: ws
+  udp: true
+  tls: true
+  server-name: matrix.learnpodedu.com
+  client-fingerprint: firefox
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.learnpodedu.com
+- name: '🟢 🌀 CYBERPORTAL | White Keys #1208 · 1763ms'
+  type: vless
+  server: 104.16.10.135
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  udp: true
+  tls: true
+  server-name: jp3.yohototo.top
+  client-fingerprint: chrome
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: '🟢 🌀 CYBERPORTAL | White Keys #967 t.me/rjsxrd · 1825ms'
+  type: vless
+  server: 104.17.70.206
+  port: 8443
+  uuid: 1acec266-04ee-4769-b96b-402358531dcb
+  network: ws
+  udp: true
+  tls: true
+  server-name: highspeed.sahanwickramasinghe.com
+  client-fingerprint: firefox
+  ws-opts:
+    path: /
+    headers:
+      Host: highspeed.sahanwickramasinghe.com
+- name: '🟢 🌀 CYBERPORTAL | White Keys #136 · 1985ms'
+  type: vless
+  server: 104.21.6.186
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  udp: true
+  tls: true
+  server-name: jp3.yohototo.top
+  client-fingerprint: chrome
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: '🟢 🌀 CYBERPORTAL | White Keys #1374 · 1993ms'
+  type: vless
+  server: 45.153.245.181
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  udp: true
+  tls: true
+  server-name: jp3.yohototo.top
+  client-fingerprint: chrome
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: '🟢 🌀 CYBERPORTAL | White Keys #675 · 2101ms'
+  type: vless
+  server: 104.21.33.59
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  udp: true
+  tls: true
+  server-name: jp3.yohototo.top
+  client-fingerprint: chrome
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: '🟢 🌀 CYBERPORTAL | White Keys #1209 · 2466ms'
   type: vless
   server: 104.18.37.127
   port: 443
@@ -486,284 +670,74 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: '🔴 🌀 CYBERPORTAL | White Keys #565'
+- name: '🟢 🌀 CYBERPORTAL | White Keys #1335 · 2516ms'
   type: vless
-  server: 176.108.249.204
+  server: 104.16.10.104
   port: 443
-  uuid: 2d61e667-ed3c-4c39-b9c8-f17fb25c5c11
-  network: tcp
-  udp: true
-  tls: true
-  server-name: dde.aerthion.ru
-  reality-opts:
-    public-key: MaYdTpFn8_bJ8GVbjMPAjXYBKTmf3Nz2rOxC6IFy0CY
-    short-id: 15836093d05c64
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: '🔴 🤍 [Global Cloud Network] Бункер БС #44 | :10331 | ⚡952ms'
-  type: vless
-  server: 78.159.247.120
-  port: 10331
-  uuid: 49a27fe8-ff12-4657-99f3-4a54f50de356
-  network: tcp
-  udp: true
-  tls: true
-  server-name: api.vk.ru
-  reality-opts:
-    public-key: mwnZ-zC18IHuJXaV__YovP-297yMZRAfXfX1RB81lyw
-    short-id: 97a3b22fec21e305
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: '🔴 Глушилка | Болгария #01'
-  type: vless
-  server: 37.18.15.127
-  port: 444
-  uuid: 7dd69047-047e-422e-a2ba-ed773c34fd1a
-  network: grpc
-  udp: true
-  tls: true
-  server-name: passport.yandex.ru
-  reality-opts:
-    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: grpc
-- name: '🔴 🌀 CYBERPORTAL | White List | 🇳🇱 Нидерланды #421'
-  type: vless
-  server: 45.15.169.84
-  port: 777
-  uuid: c086ebf9-79b8-4da8-aaf0-3d243dc945ee
-  network: grpc
-  udp: true
-  tls: true
-  server-name: it.nvidia.com
-  reality-opts:
-    public-key: kuU6kCQnPZSnNxA2oAy3tBwE3puma1NOSAsrH-DiJmo
-    short-id: 06c60aeaf70291
-  client-fingerprint: edge
-- name: '🔴 🤍 [Global Cloud Network] Бункер БС #49 | :5443 | ⚡1339ms'
-  type: vless
-  server: 78.159.245.109
-  port: 5443
-  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
-  network: tcp
-  udp: true
-  tls: true
-  server-name: news.worldpres.xyz
-  reality-opts:
-    public-key: OXnap6Ok4kqzOoha_F0Ok1apsiDqtIPTNiOgcmgEJHs
-    short-id: 9d38f712c433fcfb
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: '🔴 🤍 [Global Cloud Network] Бункер БС #32 | :5443 | ⚡727ms'
-  type: vless
-  server: 78.159.245.192
-  port: 5443
-  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
-  network: tcp
-  udp: true
-  tls: true
-  server-name: news.worldpres.xyz
-  reality-opts:
-    public-key: OXnap6Ok4kqzOoha_F0Ok1apsiDqtIPTNiOgcmgEJHs
-    short-id: 9d38f712c433fcfb
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: '🔴 🤍 [Global Cloud Network] Бункер БС #30 | :5443 | ⚡705ms'
-  type: vless
-  server: 78.159.245.46
-  port: 5443
-  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
-  network: tcp
-  udp: true
-  tls: true
-  server-name: news.worldpres.xyz
-  reality-opts:
-    public-key: OXnap6Ok4kqzOoha_F0Ok1apsiDqtIPTNiOgcmgEJHs
-    short-id: 9d38f712c433fcfb
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: '🔴 🤍 [Global Cloud Network] Бункер БС #26 | :8443 | ⚡628ms'
-  type: vless
-  server: 78.159.250.249
-  port: 8443
-  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
-  network: tcp
-  udp: true
-  tls: true
-  server-name: support.helpscenter.xyz
-  reality-opts:
-    public-key: o-QrksJtRE_UOjwUEAkN_T_3wo8HWXFo5F97BOmzKAw
-    short-id: 4c2f8435d7555b76
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: '🔴 🌀 CYBERPORTAL | White Keys #1174'
-  type: vless
-  server: 45.15.166.159
-  port: 443
-  uuid: f4b08bf1-d9bd-4755-aa88-ba922282c608
-  network: tcp
-  udp: true
-  tls: true
-  server-name: neae474.gangtype.com
-  reality-opts:
-    public-key: NWjKZ4WCyMLE-6qpwm4L1-kUbV0Mpx3SDmwvYrvvET4
-    short-id: cb455a7c358b4d84
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: '🔴 🌀 CYBERPORTAL | White Keys #327'
-  type: vless
-  server: 45.15.167.171
-  port: 443
-  uuid: f4b08bf1-d9bd-4755-aa88-ba922282c608
-  network: tcp
-  udp: true
-  tls: true
-  server-name: nemicro504.gangtype.com
-  reality-opts:
-    public-key: jJL6_Mg1oY5gX6RRRBu_BgoW-pkDQnfajYVEQ3qg_m4
-    short-id: f61b0a5407ee1ccb
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: '🔴 🌀 CYBERPORTAL | White Keys #1321'
-  type: vless
-  server: 5.188.72.82
-  port: 443
-  uuid: f4b08bf1-d9bd-4755-aa88-ba922282c608
-  network: tcp
-  udp: true
-  tls: true
-  server-name: natakeh743.lkfnvflknsdn.com
-  reality-opts:
-    public-key: 4yLVV3M8vaHpurPJ2NvTwhWkhWmsNxPYtQMwEHYQBxc
-    short-id: e6accea441fd1d07
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: '🔴 🌀 CYBERPORTAL | White Keys #1085'
-  type: vless
-  server: 141.193.213.21
-  port: 8443
-  uuid: 4d8d9640-7cc7-4c55-ba54-6ce0d1709541
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   network: ws
   udp: true
   tls: true
-  server-name: matrix.learnpodedu.com
-  client-fingerprint: firefox
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.learnpodedu.com
-- name: '🔴 🌀 CYBERPORTAL | White Keys #778'
-  type: vless
-  server: 188.42.88.7
-  port: 8443
-  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
-  network: ws
-  udp: true
-  tls: true
-  server-name: speed.dulacloud.store
+  server-name: jp3.yohototo.top
   client-fingerprint: chrome
   ws-opts:
-    path: /dula?Telegram-WangCai2
+    path: /tyxyws
     headers:
-      Host: speed.dulacloud.store
-- name: '🔴 🌀 CYBERPORTAL | White List | 🇳🇱 Нидерланды #445'
-  type: vless
-  server: 153.56.231.73
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  network: grpc
-  udp: true
-  tls: true
-  server-name: 717252g.nl8.h1clayd.click
-  reality-opts:
-    public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
-    short-id: d3bd772514c87d28
-  client-fingerprint: edge
-  grpc-opts:
-    grpc-service-name: 204adda7e3da
-- name: '🔴 [🇺🇸 US] VLESS-Reality | src:ewecrow78-whitelist1 #2'
-  type: vless
-  server: 167.17.69.171
-  port: 443
-  uuid: 00144519-7e0d-476b-8d28-435576af9262
-  network: tcp
-  udp: true
-  tls: true
-  server-name: www.cloudflare.com
-  reality-opts:
-    public-key: ALT8hIGeZEhi0sQFbXP_ntBg8Xo-v7i0YCLrqTnBxRk
-    short-id: 0990d22f
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: 🔴 [🇱🇻 LV] VLESS-Reality | src:ewecrow78-whitelist1
-  type: vless
-  server: 195.123.213.28
-  port: 443
-  uuid: 02fcc1a4-ee90-4970-8bbb-4ffaa8109d24
-  network: tcp
-  udp: true
-  tls: true
-  server-name: www.cloudflare.com
-  reality-opts:
-    public-key: NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo
-    short-id: 5c256336e3b673fa
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
+      Host: jp3.yohototo.top
 proxy-groups:
 - name: ♻️ Auto
   type: url-test
   proxies:
-  - '🟢 🌀 CYBERPORTAL | White Keys #790 · 35ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #1268 · 544ms'
-  - 🟢 🇷🇺+RU+#02+•+VLESS+TLS+[Белый+список]+(1615ms) · 636ms
-  - '🟢 🌀 CYBERPORTAL | White Keys #713 · 729ms'
-  - '🟢 🌀 CYBERPORTAL | White List | 🇩🇪 Германия #157 t.me/rjsxrd · 797ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #1374 · 1132ms'
-  - 🟢 🇫🇷 | @WhiteDNS | FR99|1.6MB/s|DNSOK|GPT⁺-FR · 1257ms
-  - '🟢 🌀 CYBERPORTAL | White Keys #1455 · 1419ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #827 · 2187ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #1347 · 3345ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #1221 · 4255ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #136 · 4350ms'
-  - 🟢 cool [white] 🌐 |#12| · 4418ms
-  - '🟢 🌀 CYBERPORTAL | White Keys #137 · 4434ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #1443 · 4444ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #934 · 4458ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #734 · 4467ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #853 · 4473ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #291 · 4506ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #687 · 4532ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #256 · 4564ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #569 · 4580ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #1208 · 4597ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #763 · 4598ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #1317 · 4630ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #1346 · 4785ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #270 · 4927ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #1416 · 4950ms'
-  - 🟡 🇪🇺 Автовыбор [proxy-37] · 1296ms
-  - '🔵 🌀 CYBERPORTAL | White Keys #293 · 3360ms'
-  - '🔵 🌀 CYBERPORTAL | White Keys #888 · 4211ms'
-  - '🔵 🌀 CYBERPORTAL | White Keys #675 · 4427ms'
-  - '🔵 🌀 CYBERPORTAL | White Keys #1216 · 4561ms'
-  - '🔵 🌀 CYBERPORTAL | White Keys #1209 · 4705ms'
-  - '🔴 🌀 CYBERPORTAL | White Keys #565'
-  - '🔴 🤍 [Global Cloud Network] Бункер БС #44 | :10331 | ⚡952ms'
-  - '🔴 Глушилка | Болгария #01'
-  - '🔴 🌀 CYBERPORTAL | White List | 🇳🇱 Нидерланды #421'
-  - '🔴 🤍 [Global Cloud Network] Бункер БС #49 | :5443 | ⚡1339ms'
-  - '🔴 🤍 [Global Cloud Network] Бункер БС #32 | :5443 | ⚡727ms'
-  - '🔴 🤍 [Global Cloud Network] Бункер БС #30 | :5443 | ⚡705ms'
-  - '🔴 🤍 [Global Cloud Network] Бункер БС #26 | :8443 | ⚡628ms'
-  - '🔴 🌀 CYBERPORTAL | White Keys #1174'
-  - '🔴 🌀 CYBERPORTAL | White Keys #327'
-  - '🔴 🌀 CYBERPORTAL | White Keys #1321'
-  - '🔴 🌀 CYBERPORTAL | White Keys #1085'
-  - '🔴 🌀 CYBERPORTAL | White Keys #778'
-  - '🔴 🌀 CYBERPORTAL | White List | 🇳🇱 Нидерланды #445'
-  - '🔴 [🇺🇸 US] VLESS-Reality | src:ewecrow78-whitelist1 #2'
-  - 🔴 [🇱🇻 LV] VLESS-Reality | src:ewecrow78-whitelist1
+  - '🟢 🌀 CYBERPORTAL | White Keys #71 · 33ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1278 · 48ms'
+  - 🟢 🇬🇧 | @WhiteDNS | GB77|2.5MB/s|DNSOK|GPT⁺-GB · 172ms
+  - '🟢 🌀 CYBERPORTAL | White List | 🇫🇮 Финляндия #1165 · 356ms'
+  - 🟢 🇪🇺 Автовыбор [proxy-37] · 399ms
+  - '🟢 🌀 CYBERPORTAL | White Keys #534 · 435ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #774 · 542ms'
+  - 🟢 🇷🇺+RU+#01+•+VLESS+TLS+[Белый+список]+(1164ms) · 568ms
+  - '🟢 🇪🇺 Автовыбор 🔍 (@vpnruss1) #101 · 579ms'
+  - '🟢 🇨🇦➜🇩🇪 Германия OT@Hy2UDP (WIFI/LTE) #123 · 605ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #514 · 632ms'
+  - 🟢 🛡️+Белый+список+РФ+#13+•+VLESS+(2104ms) · 655ms
+  - '🟢 🌀 CYBERPORTAL | White Keys #81 · 665ms'
+  - '🟢 🇪🇺 Автовыбор 🔍 (@vpnruss1) #56 · 670ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1406 · 702ms'
+  - 🟢 Автовыбор · 724ms
+  - '🟢 🌀 CYBERPORTAL | White Keys #713 · 742ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #484 · 786ms'
+  - 🟢 🇻🇳 | @WhiteDNS | VN14|1.7MB/s|DNSOK|GPT⁺-VN · 846ms
+  - 🟢 Автовыбор · 865ms
+  - 🟢 Автовыбор · 946ms
+  - '🟢 🌀 CYBERPORTAL | White Keys #953 · 949ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #137 · 1057ms'
+  - 🟢 🇫🇷 | @WhiteDNS | FR69|1.6MB/s|DNSOK|GPT⁺-FR · 1070ms
+  - '🟢 🌀 CYBERPORTAL | White Keys #470 · 1095ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #818 · 1132ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #827 · 1168ms'
+  - 🟢 Автовыбор · 1174ms
+  - '🟢 🌀 CYBERPORTAL | White Keys #270 · 1196ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #934 · 1208ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #293 · 1310ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1443 · 1329ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #302 · 1402ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1455 · 1459ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1269 · 1461ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1416 · 1466ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1216 · 1476ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #811 t.me/rjsxrd · 1548ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1094 · 1648ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1207 · 1713ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1233 · 1747ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1141 t.me/rjsxrd · 1750ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1067 · 1760ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1208 · 1763ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #967 t.me/rjsxrd · 1825ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #136 · 1985ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1374 · 1993ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #675 · 2101ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1209 · 2466ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1335 · 2516ms'
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -771,55 +745,55 @@ proxy-groups:
   type: select
   proxies:
   - ♻️ Auto
-  - '🟢 🌀 CYBERPORTAL | White Keys #790 · 35ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #1268 · 544ms'
-  - 🟢 🇷🇺+RU+#02+•+VLESS+TLS+[Белый+список]+(1615ms) · 636ms
-  - '🟢 🌀 CYBERPORTAL | White Keys #713 · 729ms'
-  - '🟢 🌀 CYBERPORTAL | White List | 🇩🇪 Германия #157 t.me/rjsxrd · 797ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #1374 · 1132ms'
-  - 🟢 🇫🇷 | @WhiteDNS | FR99|1.6MB/s|DNSOK|GPT⁺-FR · 1257ms
-  - '🟢 🌀 CYBERPORTAL | White Keys #1455 · 1419ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #827 · 2187ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #1347 · 3345ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #1221 · 4255ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #136 · 4350ms'
-  - 🟢 cool [white] 🌐 |#12| · 4418ms
-  - '🟢 🌀 CYBERPORTAL | White Keys #137 · 4434ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #1443 · 4444ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #934 · 4458ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #734 · 4467ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #853 · 4473ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #291 · 4506ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #687 · 4532ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #256 · 4564ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #569 · 4580ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #1208 · 4597ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #763 · 4598ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #1317 · 4630ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #1346 · 4785ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #270 · 4927ms'
-  - '🟢 🌀 CYBERPORTAL | White Keys #1416 · 4950ms'
-  - 🟡 🇪🇺 Автовыбор [proxy-37] · 1296ms
-  - '🔵 🌀 CYBERPORTAL | White Keys #293 · 3360ms'
-  - '🔵 🌀 CYBERPORTAL | White Keys #888 · 4211ms'
-  - '🔵 🌀 CYBERPORTAL | White Keys #675 · 4427ms'
-  - '🔵 🌀 CYBERPORTAL | White Keys #1216 · 4561ms'
-  - '🔵 🌀 CYBERPORTAL | White Keys #1209 · 4705ms'
-  - '🔴 🌀 CYBERPORTAL | White Keys #565'
-  - '🔴 🤍 [Global Cloud Network] Бункер БС #44 | :10331 | ⚡952ms'
-  - '🔴 Глушилка | Болгария #01'
-  - '🔴 🌀 CYBERPORTAL | White List | 🇳🇱 Нидерланды #421'
-  - '🔴 🤍 [Global Cloud Network] Бункер БС #49 | :5443 | ⚡1339ms'
-  - '🔴 🤍 [Global Cloud Network] Бункер БС #32 | :5443 | ⚡727ms'
-  - '🔴 🤍 [Global Cloud Network] Бункер БС #30 | :5443 | ⚡705ms'
-  - '🔴 🤍 [Global Cloud Network] Бункер БС #26 | :8443 | ⚡628ms'
-  - '🔴 🌀 CYBERPORTAL | White Keys #1174'
-  - '🔴 🌀 CYBERPORTAL | White Keys #327'
-  - '🔴 🌀 CYBERPORTAL | White Keys #1321'
-  - '🔴 🌀 CYBERPORTAL | White Keys #1085'
-  - '🔴 🌀 CYBERPORTAL | White Keys #778'
-  - '🔴 🌀 CYBERPORTAL | White List | 🇳🇱 Нидерланды #445'
-  - '🔴 [🇺🇸 US] VLESS-Reality | src:ewecrow78-whitelist1 #2'
-  - 🔴 [🇱🇻 LV] VLESS-Reality | src:ewecrow78-whitelist1
+  - '🟢 🌀 CYBERPORTAL | White Keys #71 · 33ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1278 · 48ms'
+  - 🟢 🇬🇧 | @WhiteDNS | GB77|2.5MB/s|DNSOK|GPT⁺-GB · 172ms
+  - '🟢 🌀 CYBERPORTAL | White List | 🇫🇮 Финляндия #1165 · 356ms'
+  - 🟢 🇪🇺 Автовыбор [proxy-37] · 399ms
+  - '🟢 🌀 CYBERPORTAL | White Keys #534 · 435ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #774 · 542ms'
+  - 🟢 🇷🇺+RU+#01+•+VLESS+TLS+[Белый+список]+(1164ms) · 568ms
+  - '🟢 🇪🇺 Автовыбор 🔍 (@vpnruss1) #101 · 579ms'
+  - '🟢 🇨🇦➜🇩🇪 Германия OT@Hy2UDP (WIFI/LTE) #123 · 605ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #514 · 632ms'
+  - 🟢 🛡️+Белый+список+РФ+#13+•+VLESS+(2104ms) · 655ms
+  - '🟢 🌀 CYBERPORTAL | White Keys #81 · 665ms'
+  - '🟢 🇪🇺 Автовыбор 🔍 (@vpnruss1) #56 · 670ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1406 · 702ms'
+  - 🟢 Автовыбор · 724ms
+  - '🟢 🌀 CYBERPORTAL | White Keys #713 · 742ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #484 · 786ms'
+  - 🟢 🇻🇳 | @WhiteDNS | VN14|1.7MB/s|DNSOK|GPT⁺-VN · 846ms
+  - 🟢 Автовыбор · 865ms
+  - 🟢 Автовыбор · 946ms
+  - '🟢 🌀 CYBERPORTAL | White Keys #953 · 949ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #137 · 1057ms'
+  - 🟢 🇫🇷 | @WhiteDNS | FR69|1.6MB/s|DNSOK|GPT⁺-FR · 1070ms
+  - '🟢 🌀 CYBERPORTAL | White Keys #470 · 1095ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #818 · 1132ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #827 · 1168ms'
+  - 🟢 Автовыбор · 1174ms
+  - '🟢 🌀 CYBERPORTAL | White Keys #270 · 1196ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #934 · 1208ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #293 · 1310ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1443 · 1329ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #302 · 1402ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1455 · 1459ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1269 · 1461ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1416 · 1466ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1216 · 1476ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #811 t.me/rjsxrd · 1548ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1094 · 1648ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1207 · 1713ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1233 · 1747ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1141 t.me/rjsxrd · 1750ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1067 · 1760ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1208 · 1763ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #967 t.me/rjsxrd · 1825ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #136 · 1985ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1374 · 1993ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #675 · 2101ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1209 · 2466ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #1335 · 2516ms'
 rules:
 - MATCH,🚀 Proxy
