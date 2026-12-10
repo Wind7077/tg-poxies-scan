@@ -381,7 +381,12 @@ async def run(config_path='config.yaml'):
     drop_dead = bool(getattr(l3cfg, 'all_drop_dead', True)) if l3cfg else True
 
     all_proto = set(cfg.protocols.all)
-    all_pool = [(u, p) for u, p in alive if dates.get(u, now_utc()) >= cutoff_all]
+    # Фильтруем ALL здесь, до сборки TXT и YAML.
+    # При protocols.all: [vless, hysteria2] в proxy-all.txt
+    # не попадут другие типы прокси.
+    all_pool = [(u, p) for u, p in alive
+                if dates.get(u, now_utc()) >= cutoff_all
+                and p.get('type') in all_proto]
     n_before = len(all_pool)
 
     all_dead = all_dropped = all_unchecked = 0
