@@ -1,5 +1,9 @@
 """ETag/Last-Modified + кэш распарсенных ссылок + пинг-кэш + контент-хэш
-   + трекер здоровья источников (давно пустые подписки пропускаются)."""
+   + трекер здоровья источников + кэш результатов L2/L3.
+
+Кэш проверки ядром — главное: без него каждый прогон начинает с нуля
+и подтверждённых никогда не станет больше core_max за раз.
+"""
 import hashlib
 import json
 import time
@@ -19,17 +23,22 @@ class Cache:
         self.ping = {}
         self.hashes = {}
         self.sources = {}
+        self.verify = {}
 
         sh = getattr(cfg, 'source_health', None)
         self.sh_enabled = bool(self.enabled and sh and getattr(sh, 'enabled', False))
         self.sh_after = max(1, int(getattr(sh, 'after_empty', 10) or 10))
         self.sh_recheck = max(1.0, float(getattr(sh, 'recheck_hours', 24) or 24))
 
+        self.v_ok_ttl = float(getattr(cfg.cache, 'verify_ok_ttl_hours', 12) or 12)
+        self.v_fail_ttl = float(getattr(cfg.cache, 'verify_fail_ttl_hours', 6) or 6)
+
         if self.enabled:
             self.dir.mkdir(parents=True, exist_ok=True)
             self.http = self._read('http.json')
             self.ping = self._read('ping.json')
             self.sources = self._read('sources.json')
+            self.verify = self._read('verify.json')
 
     def _read(self, name):
         p = self.dir / name
@@ -50,8 +59,13 @@ class Cache:
                         if e.get('ts', 0) >= cutoff}
         (self.dir / 'sources.json').write_text(json.dumps(self.sources, ensure_ascii=False),
                                                encoding='utf-8')
+        vcutoff = time.time() - max(self.v_ok_ttl, self.v_fail_ttl) * 2 * 3600
+        self.verify = {u: e for u, e in self.verify.items()
+                       if e.get('ts', 0) >= vcutoff}
+        (self.dir / 'verify.json').write_text(json.dumps(self.verify, ensure_ascii=False),
+                                              encoding='utf-8')
         log.debug(f"💾 кэш: http {len(self.http)}, ping {len(self.ping)}, "
-                  f"источников {len(self.sources)}")
+                  f"источников {len(self.sources)}, проверок {len(self.verify)}")
 
     # ---------- HTTP ----------
     def validators(self, url):
@@ -82,7 +96,6 @@ class Cache:
 
     # ---------- контент-хэш ----------
     def seen_content(self, text):
-        """Возвращает уже распарсенный результат для идентичного тела, иначе None."""
         if not (self.enabled and self.cfg.cache.content_hash):
             return None
         h = hashlib.sha256(text.encode('utf-8', 'ignore')).hexdigest()
@@ -115,7 +128,6 @@ class Cache:
 
     # ---------- здоровье источников ----------
     def source_skip(self, url):
-        """True — источник пуст N прогонов подряд, ждём часа перепроверки."""
         if not self.sh_enabled:
             return False
         e = self.sources.get(url)
@@ -133,3 +145,23 @@ class Cache:
         e['empty'] = n + 1 if empty else 0
         e['ts'] = time.time()
         self.sources[url] = e
+
+    # ---------- результаты L2/L3 ----------
+    def verify_get(self, uri):
+        """Свежий результат проверки ядром или None. Отказ тоже результат:
+        он избавляет от повторной траты бюджета на известного мертвеца."""
+        if not self.enabled:
+            return None
+        e = self.verify.get(uri)
+        if not e:
+            return None
+        ttl = self.v_ok_ttl if e.get('ok') else self.v_fail_ttl
+        if time.time() - float(e.get('ts', 0)) > ttl * 3600:
+            return None
+        return e
+
+    def verify_put(self, uri, delay, tg, yt):
+        if not self.enabled:
+            return
+        self.verify[uri] = {'ok': bool(delay), 'd': delay or None,
+                            'tg': tg, 'yt': yt, 'ts': time.time()}
