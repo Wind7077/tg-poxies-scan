@@ -30,6 +30,10 @@ _BAD_NETS = [ipaddress.ip_network(c) for c in (
 # Переопределяется через logging.watch_sources в config.yaml.
 _WATCH_DEFAULT = ('p.kfwl.lol', 'clippyx', 'kfwlsub')
 
+# Лимит proxy-all.txt: телефон/ПК не тянут 50k+ строк.
+# Переопределяется через limits.all_max в config.yaml (0 = без лимита).
+_ALL_MAX_DEFAULT = 20000
+
 
 def _bad_server(host):
     try:
@@ -91,6 +95,20 @@ def _srv_key(p):
     """Один сервер = одна строка в best, независимо от имени в ссылке."""
     return (p.get('type'), str(p.get('server', '')).lower(), p.get('port'),
             p.get('uuid') or p.get('password') or '', p.get('cipher') or '')
+
+
+def _tier(u, delays, l3_tg, l3_yt):
+    """Качество доказательства: 0 — TG+YT, 1 — один сервис, 2 — только ядро,
+    3 — не проверен. Используется и для ALL, и для best."""
+    d = delays.get(u)
+    tg, yt = l3_tg.get(u), l3_yt.get(u)
+    if d and tg is True and yt is True:
+        return 0
+    if d and (tg is True or yt is True):
+        return 1
+    if d:
+        return 2
+    return 3
 
 
 async def run(config_path='config.yaml'):
@@ -434,6 +452,29 @@ async def run(config_path='config.yaml'):
         log.info(f'[L3] ALL режим={all_mode_used}: отсеяно по сервисам {all_dropped}, '
                  f'непроверенных убрано {all_unchecked}, осталось {len(all_pool)}')
 
+    # 3) только подтверждённые обоими сервисами (опция)
+    all_verified_only = bool(getattr(cfg.limits, 'all_verified_only', False))
+    all_not_verified = 0
+    if all_verified_only:
+        kept = [(u, p) for u, p in all_pool
+                if _tier(u, delays, l3_tg, l3_yt) == 0]
+        all_not_verified = len(all_pool) - len(kept)
+        all_pool = kept
+        log.info(f'🔒 ALL: только подтверждённые TG+YT — убрано {all_not_verified}, '
+                 f'осталось {len(all_pool)}')
+
+    # 4) сортировка по качеству и обрезка до лимита
+    all_max = int(getattr(cfg.limits, 'all_max', _ALL_MAX_DEFAULT) or 0)
+    all_pool.sort(key=lambda up: (_tier(up[0], delays, l3_tg, l3_yt),
+                                  delays.get(up[0]) or 10 ** 9,
+                                  -dates.get(up[0], now_utc()).timestamp(),
+                                  up[0]))
+    all_capped = 0
+    if all_max > 0 and len(all_pool) > all_max:
+        all_capped = len(all_pool) - all_max
+        all_pool = all_pool[:all_max]
+        log.info(f'✂️ ALL: лимит {all_max}, отсечено {all_capped} худших')
+
     all_txt, all_clash, all_src = [], [], {}
     for u, p in all_pool:
         all_txt.append(u)
@@ -461,7 +502,14 @@ async def run(config_path='config.yaml'):
 
     all_clash = unique_names(all_clash)
     wl_clash = unique_names([p for _, p in wl_pairs])
-    all_txt = sorted(set(all_txt))
+    # ALL: дедуп с СОХРАНЕНИЕМ порядка — быстрые и подтверждённые сверху.
+    # Алфавитная сортировка тут вредна: она перемешивает качество.
+    seen_u, all_uniq = set(), []
+    for u in all_txt:
+        if u not in seen_u:
+            seen_u.add(u)
+            all_uniq.append(u)
+    all_txt = all_uniq
     wl_txt = sorted({u for u, _ in wl_pairs})
 
     for w in watch:
@@ -487,19 +535,7 @@ async def run(config_path='config.yaml'):
     else:  # wl
         cand_best = list(wl_pairs)
 
-    def _tier(u):
-        """Доказательства важнее пинга: замер с US-раннера смещён в пользу US."""
-        d = delays.get(u)
-        tg, yt = l3_tg.get(u), l3_yt.get(u)
-        if d and tg is True and yt is True:
-            return 0
-        if d and tg is True:
-            return 1
-        if d:
-            return 2
-        return 3
-
-    cand_best.sort(key=lambda up: (_tier(up[0]),
+    cand_best.sort(key=lambda up: (_tier(up[0], delays, l3_tg, l3_yt),
                                    delays.get(up[0]) or 10 ** 9,
                                    -dates.get(up[0], now_utc()).timestamp(),
                                    up[0]))
@@ -519,6 +555,10 @@ async def run(config_path='config.yaml'):
     log.info(f'⭐ best: источник={best_source}, отобрано {len(best)} '
              f'(подтверждено ядром {best_verified}, уникальных серверов {len(seen_srv)})')
 
+    all_verified = sum(1 for u, _ in all_pool
+                       if _tier(u, delays, l3_tg, l3_yt) == 0)
+    log.info(f'📊 ALL: {len(all_txt)} строк, из них подтверждено TG+YT {all_verified}')
+
     wl_verified = sum(1 for u, _ in wl_pairs if delays.get(u))
     stats = {
         'ts': now_utc().isoformat(),
@@ -526,6 +566,9 @@ async def run(config_path='config.yaml'):
         'parsed': len(parsed), 'parse_fails': fails, 'bogus_servers': bogus,
         'alive_l0': len(alive), 'core_checked': core_checked,
         'all_before': n_before, 'all': len(all_txt), 'all_yaml': len(all_clash),
+        'all_max': all_max, 'all_capped': all_capped,
+        'all_verified': all_verified, 'all_verified_only': all_verified_only,
+        'all_not_verified': all_not_verified,
         'wl': len(wl_txt), 'wl_yaml': len(wl_clash),
         'wl_reasons': wl_reasons, 'wl_verified': wl_verified,
         'best': len(best_txt), 'best_source': best_source,
