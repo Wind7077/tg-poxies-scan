@@ -142,10 +142,7 @@ def guard(cfg, stats, prev):
         return []
     problems = []
     parsed = int(stats.get('parsed', 0))
-    # Знаменатель — ЧИСЛО ПОПЫТОК ПАРСИНГА, а не stats['candidates']:
-    # тот считается ДО дедупа и содержит одну и ту же ссылку из каждого
-    # источника (52 384 против 24 369 уникальных), из-за чего здоровый
-    # прогон давал 0.45 и блокировал публикацию.
+    # Знаменатель — ЧИСЛО ПОПЫТОК ПАРСИНГА, а не stats['candidates'].
     # Цепочка: parse_fails (точнее всего) → reps → candidates.
     fails = stats.get('parse_fails')
     if fails is not None:
@@ -161,14 +158,22 @@ def guard(cfg, stats, prev):
         problems.append(f'parse_rate {rate:.2f} ({parsed}/{attempts}) < {g.min_parse_rate}')
     if g.forbid_empty_wl and stats.get('wl', 0) == 0 and prev.get('wl', 0) > 0:
         problems.append(f"WL=0 при прошлом {prev['wl']}")
+
     prev_all = int(prev.get('all', 0) or 0)
+    cur_all = int(stats.get('all', 0) or 0)
+    verified_only = bool(stats.get('all_verified_only'))
     if prev_all > 0:
-        # Обрезка по limits.all_max — намеренная, а не авария.
-        # Сравниваем с min(prev, лимит), иначе введение лимита 5000
-        # после 51485 дало бы «падение на 90%» и заблокировало публикацию.
-        cap = int(stats.get('all_max') or 0)
-        base = min(prev_all, cap) if cap > 0 else prev_all
-        drop = 100 * (1 - stats.get('all', 0) / base)
-        if drop > float(g.max_all_drop_pct):
-            problems.append(f'ALL упал на {drop:.0f}%')
+        if verified_only:
+            # Переход «всё живое» → «только подтверждённое TG+YT» — намеренное
+            # сужение на порядки. Процент падения тут не индикатор аварии.
+            if cur_all == 0:
+                problems.append('ALL=0: ни один прокси не подтверждён TG+YT')
+        else:
+            # Обрезка по limits.all_max тоже намеренная: сравниваем
+            # с min(prev, лимит), иначе введение лимита даёт ложные 90%.
+            cap = int(stats.get('all_max') or 0)
+            base = min(prev_all, cap) if cap > 0 else prev_all
+            drop = 100 * (1 - cur_all / base)
+            if drop > float(g.max_all_drop_pct):
+                problems.append(f'ALL упал на {drop:.0f}%')
     return problems
