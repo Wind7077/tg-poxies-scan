@@ -26,12 +26,7 @@ _BAD_NETS = [ipaddress.ip_network(c) for c in (
     '::1/128', 'fc00::/7', 'fe80::/10',
 )]
 
-# Точечная трассировка: список подстрок, чью судьбу логируем отдельно.
-# Переопределяется через logging.watch_sources в config.yaml.
 _WATCH_DEFAULT = ('p.kfwl.lol', 'clippyx', 'kfwlsub')
-
-# Лимит proxy-all.txt: телефон/ПК не тянут 50k+ строк.
-# Переопределяется через limits.all_max в config.yaml (0 = без лимита).
 _ALL_MAX_DEFAULT = 20000
 
 
@@ -50,7 +45,6 @@ def _health_trackable(url):
 
 
 def _l3_pass(mode, tg, yt):
-    """True/False/None(не проверялось). Непроверенное не отсеиваем."""
     if tg is None and yt is None:
         return True
     if mode == 'both':
@@ -92,14 +86,12 @@ def _tag(u, p, delays, l3_tg, l3_yt, tag_l3):
 
 
 def _srv_key(p):
-    """Один сервер = одна строка в best, независимо от имени в ссылке."""
     return (p.get('type'), str(p.get('server', '')).lower(), p.get('port'),
             p.get('uuid') or p.get('password') or '', p.get('cipher') or '')
 
 
 def _tier(u, delays, l3_tg, l3_yt):
-    """Качество доказательства: 0 — TG+YT, 1 — один сервис, 2 — только ядро,
-    3 — не проверен. Используется и для ALL, и для best."""
+    """0 — TG+YT, 1 — один сервис, 2 — только ядро, 3 — не проверен."""
     d = delays.get(u)
     tg, yt = l3_tg.get(u), l3_yt.get(u)
     if d and tg is True and yt is True:
@@ -178,7 +170,6 @@ async def run(config_path='config.yaml'):
                     visited.add(sub_key(w))
                 log.info(f'↩️ fallback дал {len(p2)} ссылок, подписок {len(urls2)}')
 
-        # сколько ссылок пришло прямо из наблюдаемых каналов
         for w in watch:
             n = sum(1 for _, _, src in items if src and w in src)
             if n:
@@ -208,7 +199,6 @@ async def run(config_path='config.yaml'):
                     rows = [u for u in rows if u not in drop]
                     log.debug(f'⏭️ Embed-лимит: пропущено {len(drop)} чужих сообщений')
 
-            # трекер здоровья: давно пустые подписки не качаем до перепроверки
             if cache:
                 fresh_rows = []
                 for u in rows:
@@ -234,7 +224,6 @@ async def run(config_path='config.yaml'):
                 for u in empty_subs[:30]:
                     log.debug(f'   ↳ {u}')
 
-            # точечный отчёт по наблюдаемым источникам — не тонет в списке пустых
             for w in watch:
                 hits = [(u, len(r)) for u, r in zip(rows, results) if w in u]
                 if not hits:
@@ -347,7 +336,7 @@ async def run(config_path='config.yaml'):
 
         level = int(cfg.verify.level)
         delays, geo, l3_tg, l3_yt = {}, {}, {}, {}
-        core_checked = 0
+        core_checked = verify_cached = 0
 
         if level >= 1 and wl_items:
             tls_jobs = []
@@ -360,19 +349,39 @@ async def run(config_path='config.yaml'):
                 wl_items = [(u, p) for u, p in wl_items if u not in tls_ok or tls_ok[u]]
                 log.debug(f'🔐 после L1 осталось {len(wl_items)}')
 
-        # ---------- L2 + L3: ТОЛЬКО общий список ----------
-        # Белые через ядро не гоняем и не режем: с зарубежного раннера
-        # RU-only прокси рвут соединение, L2 убивал 96% белых.
+        # ---------- L2 + L3: общий список ----------
         if level >= 2:
             all_proto = set(cfg.protocols.all)
             pool = {u: p for u, p in alive
                     if dates.get(u, now_utc()) >= cutoff_all
                     and p.get('type') in all_proto}
-            order = sorted(pool, key=lambda u: (-dates.get(u, now_utc()).timestamp(), u))
+
+            # Кэш проверок: свежие результаты применяем без траты бюджета.
+            # Отказ из кэша тоже применяем — известных мертвецов не перепроверяем.
+            todo = []
+            for u in pool:
+                e = cache.verify_get(u) if cache else None
+                if e is None:
+                    todo.append(u)
+                    continue
+                verify_cached += 1
+                delays[u] = e.get('d') or None
+                if e.get('tg') is not None:
+                    l3_tg[u] = bool(e['tg'])
+                if e.get('yt') is not None:
+                    l3_yt[u] = bool(e['yt'])
+            if verify_cached:
+                log.info(f'♻️ L2/L3 из кэша: {verify_cached} (бюджет ядра не тратится)')
+
+            # Порядок — по реальному TCP-RTT. Дата у всех подписок одинаковая
+            # (now в момент скачивания), сортировка по ней вырождается в
+            # алфавит и нарезает пачки из одного источника: 0, 0, 0, 225.
+            order = sorted(todo, key=lambda u: (
+                ping_map.get((pool[u]['server'], pool[u]['port'])) or 9.9, u))
             cap = int(getattr(cfg.limits, 'core_max', 0) or 0)
             if cap > 0 and len(order) > cap:
-                log.info(f'⚖️ ядро: лимит {cap} из {len(order)} кандидатов '
-                         f'(остальные останутся в ALL без проверки)')
+                log.info(f'⚖️ ядро: лимит {cap} из {len(order)} новых кандидатов '
+                         f'(быстрые TCP первыми)')
                 order = order[:cap]
 
             if order:
@@ -381,11 +390,14 @@ async def run(config_path='config.yaml'):
                 idx = {f'p{i}': u for i, u in enumerate(order)}
                 res = await l2_core(named, cfg, session)
                 d, g, tg_raw, yt_raw = res if len(res) == 4 else (*res, {}, {})
-                delays = {idx[k]: v for k, v in d.items() if k in idx}
-                geo = {idx[k]: v for k, v in g.items() if k in idx}
-                l3_tg = {idx[k]: v for k, v in tg_raw.items() if k in idx}
-                l3_yt = {idx[k]: v for k, v in yt_raw.items() if k in idx}
+                delays.update({idx[k]: v for k, v in d.items() if k in idx})
+                geo.update({idx[k]: v for k, v in g.items() if k in idx})
+                l3_tg.update({idx[k]: v for k, v in tg_raw.items() if k in idx})
+                l3_yt.update({idx[k]: v for k, v in yt_raw.items() if k in idx})
                 core_checked = len(order)
+                if cache:
+                    for u in order:
+                        cache.verify_put(u, delays.get(u), l3_tg.get(u), l3_yt.get(u))
 
         cache.save()
 
@@ -399,9 +411,6 @@ async def run(config_path='config.yaml'):
     drop_dead = bool(getattr(l3cfg, 'all_drop_dead', True)) if l3cfg else True
 
     all_proto = set(cfg.protocols.all)
-    # Фильтруем ALL здесь, до сборки TXT и YAML.
-    # При protocols.all: [vless, hysteria2] в proxy-all.txt
-    # не попадут другие типы прокси.
     all_pool = [(u, p) for u, p in alive
                 if dates.get(u, now_utc()) >= cutoff_all
                 and p.get('type') in all_proto]
@@ -410,7 +419,6 @@ async def run(config_path='config.yaml'):
     all_dead = all_dropped = all_unchecked = 0
     all_mode_used = mode_all
 
-    # 1) выбрасываем доказанных мертвецов (L2 fail)
     if drop_dead and delays:
         kept = []
         for u, p in all_pool:
@@ -421,7 +429,6 @@ async def run(config_path='config.yaml'):
         all_pool = kept
         log.info(f'[L2] ALL: выброшено мёртвых {all_dead}, осталось {len(all_pool)}')
 
-    # 2) фильтр по сервисам (TG/YT) среди проверенных
     if l3_on and mode_all != 'off' and (l3_tg or l3_yt):
         checked = [(u, p) for u, p in all_pool
                    if l3_tg.get(u) is not None or l3_yt.get(u) is not None]
@@ -452,7 +459,6 @@ async def run(config_path='config.yaml'):
         log.info(f'[L3] ALL режим={all_mode_used}: отсеяно по сервисам {all_dropped}, '
                  f'непроверенных убрано {all_unchecked}, осталось {len(all_pool)}')
 
-    # 3) только подтверждённые обоими сервисами (опция)
     all_verified_only = bool(getattr(cfg.limits, 'all_verified_only', False))
     all_not_verified = 0
     if all_verified_only:
@@ -463,7 +469,18 @@ async def run(config_path='config.yaml'):
         log.info(f'🔒 ALL: только подтверждённые TG+YT — убрано {all_not_verified}, '
                  f'осталось {len(all_pool)}')
 
-    # 4) сортировка по качеству и обрезка до лимита
+    # Непригодные для Clash отсекаем ДО лимита, иначе они занимают места
+    all_invalid = 0
+    kept = []
+    for u, p in all_pool:
+        if validate(p)[0]:
+            kept.append((u, p))
+        else:
+            all_invalid += 1
+    all_pool = kept
+    if all_invalid:
+        log.info(f'🧹 ALL: убрано невалидных для Clash {all_invalid}')
+
     all_max = int(getattr(cfg.limits, 'all_max', _ALL_MAX_DEFAULT) or 0)
     all_pool.sort(key=lambda up: (_tier(up[0], delays, l3_tg, l3_yt),
                                   delays.get(up[0]) or 10 ** 9,
@@ -478,8 +495,7 @@ async def run(config_path='config.yaml'):
     all_txt, all_clash, all_src = [], [], {}
     for u, p in all_pool:
         all_txt.append(u)
-        if p.get('type') in all_proto and validate(p)[0]:
-            all_clash.append(_tag(u, p, delays, l3_tg, l3_yt, tag_l3))
+        all_clash.append(_tag(u, p, delays, l3_tg, l3_yt, tag_l3))
         for s in prov.get(u, ()):
             all_src[s] = all_src.get(s, 0) + 1
 
@@ -502,8 +518,6 @@ async def run(config_path='config.yaml'):
 
     all_clash = unique_names(all_clash)
     wl_clash = unique_names([p for _, p in wl_pairs])
-    # ALL: дедуп с СОХРАНЕНИЕМ порядка — быстрые и подтверждённые сверху.
-    # Алфавитная сортировка тут вредна: она перемешивает качество.
     seen_u, all_uniq = set(), []
     for u in all_txt:
         if u not in seen_u:
@@ -518,13 +532,11 @@ async def run(config_path='config.yaml'):
         log.info(f'🔍 watch «{w}»: в proxy.txt {nw}, в proxy-all.txt {na}')
         watch_report.setdefault(w, {}).update({'wl': nw, 'all': na})
 
-    # ---------- best: по умолчанию ТОЛЬКО белый список ----------
+    # ---------- best ----------
     best_source = str(getattr(cfg.limits, 'best_source', 'wl') or 'wl').lower()
 
     def _all_candidates():
-        return [(u, _tag(u, p, delays, l3_tg, l3_yt, tag_l3))
-                for u, p in all_pool
-                if p.get('type') in all_proto and validate(p)[0]]
+        return [(u, _tag(u, p, delays, l3_tg, l3_yt, tag_l3)) for u, p in all_pool]
 
     if best_source == 'all':
         cand_best = _all_candidates()
@@ -532,7 +544,7 @@ async def run(config_path='config.yaml'):
         cand_best = list(wl_pairs)
         seen_b = {u for u, _ in cand_best}
         cand_best += [(u, q) for u, q in _all_candidates() if u not in seen_b]
-    else:  # wl
+    else:
         cand_best = list(wl_pairs)
 
     cand_best.sort(key=lambda up: (_tier(up[0], delays, l3_tg, l3_yt),
@@ -565,10 +577,11 @@ async def run(config_path='config.yaml'):
         'raw': len(merged), 'candidates': len(fresh), 'reps': len(reps),
         'parsed': len(parsed), 'parse_fails': fails, 'bogus_servers': bogus,
         'alive_l0': len(alive), 'core_checked': core_checked,
+        'verify_cached': verify_cached,
         'all_before': n_before, 'all': len(all_txt), 'all_yaml': len(all_clash),
         'all_max': all_max, 'all_capped': all_capped,
         'all_verified': all_verified, 'all_verified_only': all_verified_only,
-        'all_not_verified': all_not_verified,
+        'all_not_verified': all_not_verified, 'all_invalid': all_invalid,
         'wl': len(wl_txt), 'wl_yaml': len(wl_clash),
         'wl_reasons': wl_reasons, 'wl_verified': wl_verified,
         'best': len(best_txt), 'best_source': best_source,
