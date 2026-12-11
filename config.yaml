@@ -25,7 +25,14 @@ limits:
   best: 50
   best_source: "wl"
   max_attachment_mb: 2
-  # Полный охват: кандидатов ~9200, проверяем всех. 0 = без лимита.
+  # ↓↓↓ МАКСИМУМ СТРОК В proxy-all.txt. 0 = без лимита.
+  # Отбор по качеству: сначала 🟢 (TG+YT), потом 🟡/🔵, потом просто
+  # прошедшие ядро, в конце непроверенные. Внутри тира — по задержке.
+  all_max: 20000
+  # true = в proxy-all.txt ТОЛЬКО подтверждённые и TG, и YT.
+  # Сейчас таких ~230 — файл будет коротким, но каждый ключ проверен.
+  all_verified_only: false
+  # Сколько кандидатов прогоняем через ядро. 0 = все.
   core_max: 9000
   core_batch: 800
   core_retry_split: 2
@@ -45,9 +52,8 @@ timeouts:
   core_delay_ms: 5000
 
 protocols:
-  all: [vless, hysteria2, vmess, trojan, ss]   
+  all: [vless, hysteria2]
   wl: [vless]
-
 
 whitelist:
   roots: "бел спис обход авто глушил lte 4g 5g mobil white notorgames бс теле мтс каскад auto мобиль"
