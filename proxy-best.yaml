@@ -4,54 +4,51 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: 🟢 [source-claimed] [socket:passed] [🌐 XX] VLESS-ws | src:collector-ui-configs
-    | 12ms · 87ms
+- name: 🟢 🇺🇸 | @WhiteDNS | US674|2.7MB/s|DNSOK|GPT⁺-US · 221ms
   type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: 6620fbe6-2c8f-4e0a-ae1b-903b7f504862
+  server: 104.25.99.169
+  port: 8443
+  uuid: 3bbc98cb-46b1-4441-9d55-02a100000020
   network: ws
   udp: true
   tls: true
-  server-name: auto-scale-ad255b-gw.gdjbjfkbfbj.workers.dev
+  server-name: cf-smart-354.pnihastam7021.workers.dev
   client-fingerprint: chrome
-  alpn:
-  - http/1.1
   ws-opts:
-    path: /80017fc82a762c4a?ed=2560
+    path: /sync
     headers:
-      Host: auto-scale-ad255b-gw.gdjbjfkbfbj.workers.dev
-- name: 🟢 AutoAiVPN4613872 · 91ms
+      Host: cf-smart-354.pnihastam7021.workers.dev
+- name: '🟢 🌀 CYBERPORTAL | White Keys #516 · 541ms'
   type: vless
-  server: cambridge.org
-  port: 443
-  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
+  server: 172.64.150.13
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   network: ws
   udp: true
   tls: true
-  server-name: wallweb-4ez.pages.dev
-  client-fingerprint: chrome
+  server-name: site.check-looks.space
+  client-fingerprint: edge
   ws-opts:
     path: /
     headers:
-      Host: wallweb-4ez.pages.dev
-- name: 🟢 🇸🇬 | @WhiteDNS | SG158|5.4MB/s|DNSOK|GPT⁺-SG · 935ms
+      Host: site.check-looks.space
+- name: '🟢 🌀 CYBERPORTAL | White Keys #614 · 559ms'
   type: vless
-  server: 104.254.140.7
-  port: 8443
-  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
+  server: 104.17.145.43
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   network: ws
   udp: true
   tls: true
-  server-name: speed.dulacloud.store
-  client-fingerprint: chrome
+  server-name: site.check-looks.space
   ws-opts:
-    path: /dula?Telegram-WangCai2
+    path: /
     headers:
-      Host: speed.dulacloud.store
-- name: 🟢 Notorgames_0 · 1775ms
+      Host: site.check-looks.space
+  client-fingerprint: chrome
+- name: '🟢 🌀 CYBERPORTAL | White Keys #537 · 604ms'
   type: vless
-  server: 104.17.138.33
+  server: 45.131.4.255
   port: 2083
   uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   network: ws
@@ -63,677 +60,701 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: 🟢 Notorgames_0 · 1806ms
+- name: '🟢 🌀 CYBERPORTAL | White Keys #470 · 762ms'
   type: vless
-  server: 104.26.14.111
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  network: ws
-  udp: true
-  tls: true
-  server-name: site.check-looks.space
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🟢 🇸🇬 | @WhiteDNS | SG191|2.5MB/s|DNSOK|GPT⁺-SG · 2535ms
-  type: vless
-  server: 185.207.199.7
-  port: 8443
-  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
-  network: ws
-  udp: true
-  tls: true
-  server-name: speed.dulacloud.store
-  client-fingerprint: chrome
-  ws-opts:
-    path: /dula?Telegram-WangCai2
-    headers:
-      Host: speed.dulacloud.store
-    max-early-data: 2560
-    early-data-header-name: Sec-WebSocket-Protocol
-- name: '[🇱🇻 LV] VLESS-Reality | src:ewecrow78-whitelist1'
-  type: vless
-  server: 195.123.213.28
-  port: 443
-  uuid: 02fcc1a4-ee90-4970-8bbb-4ffaa8109d24
-  network: tcp
-  udp: true
-  tls: true
-  server-name: www.cloudflare.com
-  reality-opts:
-    public-key: NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo
-    short-id: 5c256336e3b673fa
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-- name: '[🇺🇸 US] VLESS-Reality | src:ewecrow78-whitelist1 #7'
-  type: vless
-  server: 47.253.226.114
-  port: 443
-  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
-  network: tcp
-  udp: true
-  tls: true
-  server-name: www.cloudflare.com
-  reality-opts:
-    public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: auto-node-4
-  type: vless
-  server: 38.145.220.193
-  port: 443
-  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
-  network: tcp
-  udp: true
-  tls: true
-  server-name: www.cloudflare.com
-  reality-opts:
-    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
-    short-id: 446efed1ff571486
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: auto-node-132
-  type: vless
-  server: 163.128.99.186
-  port: 443
-  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
-  network: tcp
-  udp: true
-  tls: true
-  server-name: www.apple.com
-  reality-opts:
-    public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
-    short-id: 52cec7b7cc6880ad
-  client-fingerprint: safari
-  flow: xtls-rprx-vision
-- name: '🤍 [Kontel] Бункер БС #01 | 443 | ⚡300ms'
-  type: vless
-  server: 185.186.140.69
-  port: 443
-  uuid: 12ab0c2c-40f1-4079-9cff-f104ba157a4a
-  network: grpc
-  udp: true
-  tls: true
-  server-name: ea.com
-  reality-opts:
-    public-key: D_wVvCZGOUWDp1-TscOXN6MnTqcHmhZyGxc8hL_A1n8
-    short-id: 89e6091d
-  client-fingerprint: ios
-  grpc-opts:
-    grpc-service-name: grpc
-- name: '🤍 [Timeweb] Бункер БС #03 | 443 | ⚡655ms'
-  type: vless
-  server: 201.24.52.152
-  port: 443
-  uuid: 130d50b3-aedc-42ed-9ae3-6755ba31215d
-  network: tcp
-  udp: true
-  tls: true
-  server-name: zestycider.com
-  client-fingerprint: firefox
-  alpn:
-  - h2
-  - http/1.1
-- name: '[🇺🇸 US] VLESS-Reality | src:ewecrow78-whitelist1 #3'
-  type: vless
-  server: 195.211.98.43
-  port: 443
-  uuid: 1b4b11d5-4c2d-4533-9a55-636757cdee94
-  network: tcp
-  udp: true
-  tls: true
-  server-name: www.cloudflare.com
-  reality-opts:
-    public-key: xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA
-    short-id: 9c56fddf237e8eaf
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: '🤍 [DDoS-Guard] Бункер БС #05 | 443 | ⚡806ms'
-  type: vless
-  server: 185.178.208.167
-  port: 443
-  uuid: 1e9a865f-db9c-0001-b314-500867424c7f
-  network: ws
-  udp: true
-  tls: true
-  server-name: bioton-trade.ru
-  client-fingerprint: chrome
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: fade.api.14887277.xyz
-- name: auto-node-151
-  type: vless
-  server: 210.0.244.253
-  port: 443
-  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
-  network: tcp
-  udp: true
-  tls: true
-  server-name: cloudflare.com
-  reality-opts:
-    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
-    short-id: ca82ffe0b09674f2
-  client-fingerprint: firefox
-- name: auto-node-104
-  type: vless
-  server: 66.90.116.78
-  port: 443
-  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
-  network: tcp
-  udp: true
-  tls: true
-  server-name: www.apple.com
-  reality-opts:
-    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
-    short-id: e148f71a25c7f167
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: '🌀 CYBERPORTAL | White Keys #321'
-  type: vless
-  server: 196.242.10.27
-  port: 443
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  network: tcp
-  udp: true
-  tls: true
-  server-name: 8d3887t.nl25.h1clayd.shop
-  reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-    short-id: 3c32e1d148f1b29c
-  client-fingerprint: chrome
-- name: '🌀 CYBERPORTAL | White Keys #708'
-  type: vless
-  server: 91.238.123.35
-  port: 443
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  network: tcp
-  udp: true
-  tls: true
-  server-name: 8d3887t.nl25.h1clayd.shop
-  reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-    short-id: 3c32e1d148f1b29c
-  client-fingerprint: chrome
-- name: '[🇨🇭 CH] VLESS-Reality | src:ewecrow78-whitelist1'
-  type: vless
-  server: 45.90.59.15
-  port: 443
-  uuid: 3950b45e-740d-4dca-ac95-505ec8534592
-  network: tcp
-  udp: true
-  tls: true
-  server-name: www.cloudflare.com
-  reality-opts:
-    public-key: P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY
-    short-id: 19253fae84102271
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: auto-node-36
-  type: vless
-  server: 86.54.28.75
-  port: 443
-  uuid: 44ae52b9-76fc-444d-8e43-186b4384b80a
-  network: tcp
-  udp: true
-  tls: true
-  server-name: www.apple.com
-  reality-opts:
-    public-key: PryGoq51ilG0eLUPl9i0xCvmk1xpwkyFSr_tG4GNLlU
-    short-id: 1d86d17709852910
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-- name: auto-node-19
-  type: vless
-  server: 154.40.137.87
-  port: 443
-  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
-  network: tcp
-  udp: true
-  tls: true
-  server-name: www.apple.com
-  reality-opts:
-    public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
-    short-id: 93923204863bd5bd
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: auto-node-20
-  type: vless
-  server: 38.125.120.177
-  port: 443
-  uuid: 58c71bfc-ec29-4b4a-b255-b32d9bc4b125
-  network: tcp
-  udp: true
-  tls: true
-  server-name: www.apple.com
-  reality-opts:
-    public-key: LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8
-    short-id: 472c65f5eb2cec18
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: 🇯🇵 | @WhiteDNS | JP213|1.8MB/s|DNSOK|GPT⁺-JP
-  type: vless
-  server: 158.101.151.157
-  port: 443
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-  network: tcp
-  udp: true
-  tls: true
-  server-name: www.microsoft.com
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: auto-node-95
-  type: vless
-  server: 66.90.116.135
-  port: 443
-  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
-  network: tcp
-  udp: true
-  tls: true
-  server-name: www.apple.com
-  reality-opts:
-    public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
-    short-id: 3694f3a8e358a29d
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: auto-node-172
-  type: vless
-  server: 178.212.35.198
-  port: 443
-  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
-  network: tcp
-  udp: true
-  tls: true
-  server-name: www.cloudflare.com
-  reality-opts:
-    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
-    short-id: 6bdc8320
-  client-fingerprint: random
-- name: '[🇺🇸 US] VLESS-Reality | src:ewecrow78-whitelist1 #4'
-  type: vless
-  server: 2.24.124.64
-  port: 443
-  uuid: 719b9354-45e2-4718-8709-d965b64554db
-  network: tcp
-  udp: true
-  tls: true
-  server-name: www.cloudflare.com
-  reality-opts:
-    public-key: zpXR6Y36C8qUCIVk2p_j8C9KGeBk5xisLw66j3WFOls
-    short-id: 9f1fc5a631ef3126
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: auto-node-85
-  type: vless
-  server: 186.244.245.117
-  port: 443
-  uuid: 753c69a3-c2c5-42fc-b212-d65be44eff11
-  network: tcp
-  udp: true
-  tls: true
-  server-name: gateway.icloud.com
-  reality-opts:
-    public-key: MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0
-    short-id: c5265be9bcd5c30c
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-- name: '🇷🇺 [RU] Бункер БС #12 | 443 | ⚡917ms'
-  type: vless
-  server: 45.15.179.54
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  network: tcp
-  udp: true
-  tls: true
-  server-name: bdc5a0t.lt4.h1clayd.click
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-  client-fingerprint: chrome
-- name: '🌀 CYBERPORTAL | White Keys #497'
-  type: vless
-  server: 45.88.183.55
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  network: tcp
-  udp: true
-  tls: true
-  server-name: bdc5a0t.lt3.h1clayd.click
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-  client-fingerprint: firefox
-- name: '[🇺🇸 US] VLESS-Reality | src:ewecrow78-whitelist1 #6'
-  type: vless
-  server: 47.251.108.158
-  port: 443
-  uuid: 975fc322-6e38-434b-a53c-d39fed49b9a9
-  network: tcp
-  udp: true
-  tls: true
-  server-name: www.cloudflare.com
-  reality-opts:
-    public-key: SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs
-    short-id: 896f52ba2cfca903
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: auto-node-139
-  type: vless
-  server: 163.128.98.245
-  port: 443
-  uuid: 999ccd5a-7f5d-4cd2-8686-176bb0dc507b
-  network: tcp
-  udp: true
-  tls: true
-  server-name: www.apple.com
-  reality-opts:
-    public-key: ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM
-    short-id: f85930b7b7fd1b57
-  client-fingerprint: safari
-  flow: xtls-rprx-vision
-- name: 🇺🇸 | @WhiteDNS | US531|1.2MB/s|DNSOK|GPT⁺-US
-  type: vless
-  server: 207.244.243.12
-  port: 443
-  uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
-  network: tcp
-  udp: true
-  tls: true
-  server-name: www.cloudflare.com
-  reality-opts:
-    public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
-    short-id: d5f348390b201e86
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: auto-node-181
-  type: vless
-  server: 203.227.191.97
-  port: 443
-  uuid: a816c16c-e49c-4504-b57c-8b984ba79c65
-  network: tcp
-  udp: true
-  tls: true
-  server-name: www.apple.com
-  reality-opts:
-    public-key: Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w
-    short-id: 48a23b8e56c6a285
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: auto-node-29
-  type: vless
-  server: 38.207.136.179
-  port: 443
-  uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
-  network: tcp
-  udp: true
-  tls: true
-  server-name: www.apple.com
-  reality-opts:
-    public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
-    short-id: e60808a5876b245d
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: auto-node-125
-  type: vless
-  server: 182.255.94.9
-  port: 443
-  uuid: c9b3f02b-3d7f-4b69-b00f-7872c9608d5b
-  network: tcp
-  udp: true
-  tls: true
-  server-name: gateway.icloud.com
-  reality-opts:
-    public-key: 3cVOaCX8vwQzAlIy1L8-lwc01WCx2oaWvi06zI6gIiU
-    short-id: 19d8c94b5d362b3c
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-- name: '[🇨🇦 CA] VLESS-Reality | src:ewecrow78-whitelist1'
-  type: vless
-  server: 209.200.246.148
-  port: 443
-  uuid: ca52e2b6-fb9f-4dac-b6dc-49da9923f251
-  network: tcp
-  udp: true
-  tls: true
-  server-name: www.cloudflare.com
-  reality-opts:
-    public-key: uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk
-    short-id: f98843107912e782
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: '[🇺🇸 US] VLESS-Reality | src:ewecrow78-whitelist1 #2'
-  type: vless
-  server: 195.123.240.65
-  port: 443
-  uuid: ce18d0eb-5c71-41f9-96e5-1632e22456e4
-  network: tcp
-  udp: true
-  tls: true
-  server-name: www.cloudflare.com
-  reality-opts:
-    public-key: StPbcmBuzpuYUfa4oZ5SI3Bq1OSF_-oU1vp2AcyvQVE
-    short-id: 19296c9f1bf9c7b1
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: '[🇷🇴 RO] VLESS-Reality | src:ewecrow78-whitelist1'
-  type: vless
-  server: 46.28.67.55
-  port: 443
-  uuid: d1a6a033-fdbd-46a6-a177-3370ba042b9f
-  network: tcp
-  udp: true
-  tls: true
-  server-name: www.cloudflare.com
-  reality-opts:
-    public-key: i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU
-    short-id: d06d78e974491b6e
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: '[🇮🇹 IT] VLESS-Reality | src:ewecrow78-whitelist1'
-  type: vless
-  server: 82.118.16.187
-  port: 443
-  uuid: dc2259c4-388e-4285-ba18-df619b6672b6
-  network: tcp
-  udp: true
-  tls: true
-  server-name: www.cloudflare.com
-  reality-opts:
-    public-key: R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU
-    short-id: cd6065902eea7a02
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: auto-node-194
-  type: vless
-  server: 196.196.148.234
-  port: 443
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  network: tcp
-  udp: true
-  tls: true
-  server-name: 8cc3e3t.us12.safetunn.shop
-  reality-opts:
-    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
-    short-id: 0fce982486ad9e62
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: '[🇳🇱 NL] VLESS | src:automergepublicnodes-list #3'
-  type: vless
-  server: 165.231.104.218
-  port: 8443
-  uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
-  network: tcp
-  udp: true
-  tls: true
-  server-name: api-v2.adhara.gripe
-  client-fingerprint: firefox
-  alpn:
-  - h2
-- name: auto-node-12
-  type: vless
-  server: 149.40.57.135
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  udp: true
-  tls: true
-  server-name: cloudflare.com
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  client-fingerprint: random
-  flow: xtls-rprx-vision
-- name: '[🇩🇪 DE] VLESS | src:automergepublicnodes-list #4'
-  type: vless
-  server: 216.106.187.170
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  network: tcp
-  udp: true
-  tls: true
-  server-name: kuruish.org
-  client-fingerprint: chrome
-- name: '[🇩🇪 DE] VLESS-grpc | src:automergepublicnodes-list'
-  type: vless
-  server: 179.254.166.3
-  port: 443
-  uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
-  network: grpc
-  udp: true
-  tls: true
-  server-name: graphregion.cleanfoodshop.org
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-- name: '[🇰🇷 KR] VLESS-ws | src:automergepublicnodes-list'
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  server: 104.18.37.228
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   network: ws
   udp: true
   ws-opts:
     path: /
-- name: 🇫🇷 | @WhiteDNS | FR72|22.7MB/s|DNSOK|GPT⁺-FR
+    headers:
+      Host: free.nadun.store
+- name: '🟢 🌀 CYBERPORTAL | White Keys #543 · 763ms'
   type: vless
-  server: 62.210.24.143
-  port: 32202
-  uuid: 28148be2-61a7-4f36-8adb-030cc9f82bd0
+  server: 104.16.149.244
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  network: ws
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: '🟢 🌀 CYBERPORTAL | White Keys #161 · 771ms'
+  type: vless
+  server: 207.65.189.9
+  port: 443
+  uuid: 57715fc4-f787-4e90-9eb2-53fa515fbf37
+  network: ws
+  udp: true
+  tls: true
+  server-name: spsudu.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: spsudu.pages.dev
+- name: '🟢 🌀 CYBERPORTAL | White Keys #299 · 4274ms'
+  type: vless
+  server: n8.20260926-0x.ccwu.cc
+  port: 443
+  uuid: 4fd74e20-2a1d-4b9b-9f79-25dc03bf5d98
   network: xhttp
   udp: true
   tls: true
-  server-name: www.amazon.com
-  reality-opts:
-    public-key: bGe_-nAtOq6_w_2mv6pcmD8RzJP65Tti-vyMP2hAwDc
-    short-id: f57d8f26
+  server-name: n8.20260926-0x.ccwu.cc
   client-fingerprint: chrome
+  alpn:
+  - h2
   xhttp-opts:
-    path: /G3EEoH63
-    host: www.amazon.com
-- name: 🔴 [🇳🇱 NL] VLESS-Reality | src:ewecrow78-whitelist1
+    path: /AozDlm8vdx5TeTj38r93CTVX
+    host: n8.20260926-0x.ccwu.cc
+- name: '🔵 🌀 CYBERPORTAL | CIDR White All RU | 🇷🇺 Россия #108 · 408ms'
   type: vless
-  server: 51.158.206.34
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  network: tcp
-  udp: true
-  tls: true
-  server-name: fuck.rkn
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-- name: '🌀 CYBERPORTAL | White Keys #269'
-  type: vless
-  server: 13.140.56.100
-  port: 14430
-  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
+  server: 194.26.229.207
+  port: 4100
+  uuid: 026ecbd6-2838-40f6-b530-d2c303c4f629
   network: ws
   udp: true
   ws-opts:
-    path: /vless
+    path: /v1
     headers:
-      Host: 13.140.56.100
-- name: '[🌐 XX] VLESS-grpc | src:automergepublicnodes-list'
+      Host: live.ok.ru
+- name: '🇵🇱 Польша | 🔗 Каскад [#РКП] #7'
   type: vless
-  server: 187.55.160.179
+  server: 87.242.127.51
+  port: 12496
+  uuid: 06731db7-b1ad-4a23-98a2-a02c2a8b89af
+  network: tcp
+  udp: true
+  tls: true
+  server-name: pl29.static-s3.org
+  reality-opts:
+    public-key: M4bIEFeV4wQZCKR19dbmDgDEoYQD0uXHKj9nfP4V7RQ
+    short-id: 8e9a2ce5d3aafcbd
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 'Телефон / Роутер [owpn.org] #7'
+  type: vless
+  server: 213.156.159.89
   port: 443
-  uuid: 7335723e-8a3e-450e-a192-8c6164c10b97
+  uuid: 12755d63-ea77-4c60-ad26-0d83ae7a2fed
+  network: tcp
+  udp: true
+  tls: true
+  server-name: wargaming.net
+  reality-opts:
+    public-key: vHJX7H9hE6KLCsy66F66z-PD7D-pRp5VgllwKMXifVc
+    short-id: d5edb85fa182f3c1
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: '🔴 Телефон / Роутер [owpn.org] #2'
+  type: vless
+  server: 5.252.26.141
+  port: 443
+  uuid: 12755d63-ea77-4c60-ad26-0d83ae7a2fed
+  network: tcp
+  udp: true
+  tls: true
+  server-name: wargaming.net
+  reality-opts:
+    public-key: HuZZ87NzDQOGG3y3uvvEI-CVssXarfLE1x52DR2gNDU
+    short-id: 47627d90f0ae48eb
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: '🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #9'
+  type: vless
+  server: 185.86.147.204
+  port: 14443
+  uuid: 232b03ee-d460-44be-95c9-75cae57d527b
+  network: ws
+  udp: true
+  tls: true
+  server-name: ras.rtkdvbr.cc
+  client-fingerprint: firefox
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /euapws
+- name: 🇷🇸 Сербия | 🔗 Каскад [#РКП]
+  type: vless
+  server: 136.234.38.115
+  port: 443
+  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  network: tcp
+  udp: true
+  tls: true
+  server-name: nevelo737.lkfnvflknsdn.com
+  reality-opts:
+    public-key: x910I7Wil3raynZ53xYCmpVny4HNz-0WVgQyTGqf-hE
+    short-id: e9b480652b6411ea
+  client-fingerprint: qq
+  flow: xtls-rprx-vision
+- name: '🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4'
+  type: vless
+  server: 136.234.38.116
+  port: 443
+  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  network: tcp
+  udp: true
+  tls: true
+  server-name: neplay756.digritallol.com
+  reality-opts:
+    public-key: x6pDB9zCa93am0IMHqbVTnJxGTo7WIivfMEws_rQ3mk
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 🇫🇮 Финляндия | 🔗 Каскад [#РКП]
+  type: vless
+  server: 136.234.38.117
+  port: 443
+  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  network: tcp
+  udp: true
+  tls: true
+  server-name: finmicro1.digritallol.com
+  reality-opts:
+    public-key: jTm5UlGZtYz2QgPuXN01Q9yyeNRyzt0BKs_kaGGv4GY
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: '🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #5'
+  type: vless
+  server: 136.234.44.22
+  port: 443
+  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  network: tcp
+  udp: true
+  tls: true
+  server-name: natakeh743.lkfnvflknsdn.com
+  reality-opts:
+    public-key: 4yLVV3M8vaHpurPJ2NvTwhWkhWmsNxPYtQMwEHYQBxc
+    short-id: e6accea441fd1d07
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
+- name: '🇺🇸 США | 🔗 Каскад [#РКП] #2'
+  type: vless
+  server: 185.184.79.102
+  port: 443
+  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  network: tcp
+  udp: true
+  tls: true
+  server-name: usamicro8.digritallol.com
+  reality-opts:
+    public-key: DSrmTgWY3s4GgPBm3i15VSxzmRDIcL7SY2TFgiaBMnE
+    short-id: '4e70105752473474'
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: '🤍 [VK] Бункер БС #08 | 443 | ⚡1227ms'
+  type: vless
+  server: 185.86.147.158
+  port: 443
+  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  network: ws
+  udp: true
+  tls: true
+  server-name: volga-snabservice.ru
+  client-fingerprint: firefox
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /ws?x=w-ysyghu
+    headers:
+      Host: volga-snabservice.ru
+- name: '🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #20'
+  type: vless
+  server: 5.188.72.83
+  port: 443
+  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  network: tcp
+  udp: true
+  tls: true
+  server-name: nenode729.lkfnvflknsdn.com
+  reality-opts:
+    public-key: 9FDjpGWXCxhVqyEr5Q36f-f8jp0WtOTdIcujQr6Eglo
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: '🌀 CYBERPORTAL | VLESS Reality Mobile | 🇳🇱 Нидерланды #65'
+  type: vless
+  server: 95.129.236.171
+  port: 443
+  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  network: ws
+  udp: true
+  tls: true
+  server-name: gateway.console.pc-club.app
+  client-fingerprint: firefox
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /gateway/v1/ws/b038b793ebe4ef7320568c1fd590fd31
+    headers:
+      Host: gateway.console.pc-club.app
+- name: '🌀 CYBERPORTAL | VLESS Reality Mobile | 🇺🇸 США #93'
+  type: vless
+  server: 95.129.236.54
+  port: 443
+  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  network: ws
+  udp: true
+  tls: true
+  server-name: lk.nehtar.online
+  client-fingerprint: firefox
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /gateway/v1/ws/664a6330e44c11cef47aba817f840caa
+    headers:
+      Host: lk.nehtar.online
+- name: '🔴 🇩🇪 Германия | 🔗 Каскад [#РКП] #2'
+  type: vless
+  server: 37.139.42.179
+  port: 443
+  uuid: 5009a88b-5980-421b-9fa1-cabafbd706d8
+  network: ws
+  udp: true
+  tls: true
+  server-name: vivozim.vyvoz-musora.cc
+  client-fingerprint: edge
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /e8ws
+- name: 'LTE/5G [owpn.org] #3'
+  type: vless
+  server: 81.94.148.76
+  port: 443
+  uuid: 6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d
+  network: ws
+  udp: true
+  tls: true
+  server-name: 81.94.148.76
+  client-fingerprint: firefox
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /useraction/metrics/7d59a48ab1bc/
+    headers:
+      Host: 81.94.148.76
+- name: auto-node-105
+  type: vless
+  server: 48.103.203.119
+  port: 8443
+  uuid: 946597af-75a3-4cbb-ba61-70f3ee4be58c
+  network: tcp
+  udp: true
+  tls: true
+  server-name: pl11.msqsub.org
+  reality-opts:
+    public-key: TVJ8XWKo7ngJ1wL0g3qWfki-zQDaXcBAXyCnWkDVUFc
+    short-id: 292ef029c5ef5d0d
+  client-fingerprint: firefox
+- name: '🌀 CYBERPORTAL | CIDR White Checked RU | 🇳🇱 Нидерланды #4'
+  type: vless
+  server: 185.86.147.204
+  port: 14443
+  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
+  network: ws
+  udp: true
+  tls: true
+  server-name: ras.rtkdvbr.cc
+  ws-opts:
+    path: /euapws
+    headers:
+      Host: ras.rtkdvbr.cc
+  client-fingerprint: chrome
+- name: '🇵🇱 Польша | 🔗 Каскад [#РКП] #8'
+  type: vless
+  server: 87.242.127.51
+  port: 12496
+  uuid: a59b0fe9-0a8f-4582-89a1-acf4a5044dd7
+  network: tcp
+  udp: true
+  tls: true
+  server-name: pl29.static-s3.org
+  reality-opts:
+    public-key: M4bIEFeV4wQZCKR19dbmDgDEoYQD0uXHKj9nfP4V7RQ
+    short-id: 8e9a2ce5d3aafcbd
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: '🇵🇱 Польша | 🔗 Каскад [#РКП] #9'
+  type: vless
+  server: 87.242.127.51
+  port: 12496
+  uuid: c17d8208-1cdc-44cb-a16d-4484a9356396
+  network: tcp
+  udp: true
+  tls: true
+  server-name: pl29.static-s3.org
+  reality-opts:
+    public-key: M4bIEFeV4wQZCKR19dbmDgDEoYQD0uXHKj9nfP4V7RQ
+    short-id: 8e9a2ce5d3aafcbd
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 'Телефон / Роутер [owpn.org] #9'
+  type: vless
+  server: 46.38.230.71
+  port: 443
+  uuid: ca6a0d30-d355-4c4b-9718-0007eb5f69ab
+  network: tcp
+  udp: true
+  tls: true
+  server-name: cdn3.marlowpoint.org
+  reality-opts:
+    public-key: UX1S9SsTVm1OWfUDbOQf-dYF7oc7-byBRZ8h-LEVhXM
+    short-id: 2b47d91613c14ba2
+  client-fingerprint: firefox
+- name: 🇸🇬 Сингапур | 🔗 Каскад [#РКП]
+  type: vless
+  server: 89.110.69.169
+  port: 443
+  uuid: ca6a0d30-d355-4c4b-9718-0007eb5f69ab
+  network: tcp
+  udp: true
+  tls: true
+  server-name: cdn.brightloom.net
+  reality-opts:
+    public-key: 04IN2DYDcfpWlYcReoK9sCvBZSLPrCqt2SnZMHkVDxs
+    short-id: 4dfce308f2074197
+  client-fingerprint: firefox
+- name: '🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #10'
+  type: vless
+  server: 185.86.147.204
+  port: 14443
+  uuid: ce60038e-92df-41ab-8a8b-91ae2bd16c04
+  network: ws
+  udp: true
+  tls: true
+  server-name: ras.rtkdvbr.cc
+  client-fingerprint: firefox
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /euapws
+- name: auto-node-106
+  type: vless
+  server: 179.253.95.167
+  port: 8443
+  uuid: d0bbde3f-b0c1-427d-afbb-61e2a0e7e061
+  network: tcp
+  udp: true
+  tls: true
+  server-name: 179-253-95-167.nip.io
+  reality-opts:
+    public-key: CaiFtjewWx5iv7SQiOx9bayaWuMDet4P2zsc6EecIhQ
+    short-id: ecadb24f270b5e29
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: '🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #11'
+  type: vless
+  server: 185.86.147.204
+  port: 14443
+  uuid: f9817ce9-0df4-4440-b58f-62349e0a2b6c
+  network: ws
+  udp: true
+  tls: true
+  server-name: ras.rtkdvbr.cc
+  client-fingerprint: firefox
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /euapws
+- name: 'Телефон / Роутер [owpn.org] #16'
+  type: vless
+  server: 93.152.211.149
+  port: 443
+  uuid: 035751c7-260e-5884-aba8-9f50273e0830
+  network: tcp
+  udp: true
+  tls: true
+  server-name: www.uni-goettingen.de
+  reality-opts:
+    public-key: kgngbzTtv6RbWXRn8xlSZNkx6HUw-u1wbSXl8VF0ZyA
+    short-id: 665d61a5
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 'Телефон / Роутер [owpn.org] #10'
+  type: vless
+  server: 79.182.72.182
+  port: 443
+  uuid: 072f00f9-da84-5b57-8377-587037d37ab7
+  network: xhttp
+  udp: true
+  tls: true
+  server-name: 72c566x.pl9.pellwick.top
+  reality-opts:
+    public-key: kzpZ21RALzJvO8UqMcIncZtOXxYqUFDNy4LLhdrZR1s
+    short-id: 9e2464f4e2219afa
+  client-fingerprint: firefox
+  xhttp-opts:
+    path: /a15afe78ede2
+- name: '🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #8'
+  type: vless
+  server: 185.31.166.223
+  port: 443
+  uuid: 1038c79c-2c5f-48fb-a151-6ce5f58fd7ef
+  network: tcp
+  udp: true
+  tls: true
+  server-name: max.ru
+  reality-opts:
+    public-key: hBtmVvLF_O9dp0z9VGBeoTpgZhQl1sgeL1TkRI5PD1c
+    short-id: e34a8c26
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 'Телефон / Роутер [owpn.org] #15'
+  type: vless
+  server: 85.234.84.227
+  port: 443
+  uuid: 12755d63-ea77-4c60-ad26-0d83ae7a2fed
+  network: tcp
+  udp: true
+  tls: true
+  server-name: wargaming.net
+  reality-opts:
+    public-key: Mxaw6zfHftkK1NBLqLKGTQ9NQjCcWSY4eHLSJGzI3Xc
+    short-id: c28fef206ef396db
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+- name: 'Телефон / Роутер [owpn.org] #8'
+  type: vless
+  server: 31.76.65.68
+  port: 443
+  uuid: 378fe1ae-f8a3-4047-81fe-75df2225c707
+  network: xhttp
+  udp: true
+  tls: true
+  server-name: us1.larp.k.vu
+  reality-opts:
+    public-key: NHDnXXU9GZBYte7kjOQ5xxEUOHpWcKv2BDkhR9EDFws
+    short-id: 3d42f7a26fea77de
+  client-fingerprint: firefox
+  xhttp-opts:
+    path: /7e6832bf8692178f8ac368a3
+- name: 'LTE/5G [owpn.org] #2'
+  type: vless
+  server: 46.243.234.101
+  port: 445
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
   network: grpc
   udp: true
   tls: true
-  server-name: alder-fen.cdn.cachefleet.com
-  client-fingerprint: qq
+  server-name: passport.yandex.ru
+  reality-opts:
+    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
+  client-fingerprint: firefox
   grpc-opts:
-    grpc-service-name: lqf494l6wg00q71y
-- name: '[🇩🇪 DE] VLESS | src:automergepublicnodes-list'
+    grpc-service-name: grpc
+- name: '🤍 [Global Cloud Network] Бункер БС #11 | :445 | ⚡847ms'
   type: vless
-  server: 159.195.207.238
-  port: 49313
-  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  server: 78.159.240.11
+  port: 445
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+  network: grpc
+  udp: true
+  tls: true
+  server-name: passport.yandex.ru
+  reality-opts:
+    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
+  client-fingerprint: safari
+  grpc-opts:
+    grpc-service-name: grpc
+- name: '🤍 [Global Cloud Network] Бункер БС #10 | :445 | ⚡841ms'
+  type: vless
+  server: 78.159.246.83
+  port: 445
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+  network: grpc
+  udp: true
+  tls: true
+  server-name: passport.yandex.ru
+  reality-opts:
+    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
+  client-fingerprint: ios
+  grpc-opts:
+    grpc-service-name: grpc
+- name: '🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #21'
+  type: vless
+  server: 50.7.176.65
+  port: 443
+  uuid: 3a308c69-233d-4f01-95cb-e9a3e394ee5f
   network: tcp
   udp: true
+  tls: true
+  server-name: smart2.khinikadze.com
+  reality-opts:
+    public-key: lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8
+  client-fingerprint: qq
+  flow: xtls-rprx-vision
+- name: 'Телефон / Роутер [owpn.org] #5'
+  type: vless
+  server: 165.231.104.220
+  port: 8443
+  uuid: 6242f4db-8206-42c5-b123-cd52e438d078
+  network: tcp
+  udp: true
+  tls: true
+  server-name: admin.adhara.gripe
+  client-fingerprint: firefox
+  alpn:
+  - h2
+- name: '🌀 CYBERPORTAL | VLESS Reality Mobile | 🇩🇪 Германия #24'
+  type: vless
+  server: 161.104.106.131
+  port: 443
+  uuid: 6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d
+  network: grpc
+  udp: true
+  tls: true
+  server-name: brookhaven.moltex.click
+  client-fingerprint: firefox
+  alpn:
+  - h2
+  grpc-opts:
+    grpc-service-name: glush.wifi.v1
+- name: '🇩🇪 [БС-VL] Германия #10078 | РосТуннель t.me/rjsxrd'
+  type: vless
+  server: 31.177.111.127
+  port: 443
+  uuid: 6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d
+  network: ws
+  udp: true
+  tls: true
+  server-name: 31.177.111.127
+  client-fingerprint: firefox
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /static/events/91b3d224a202/
+    headers:
+      Host: 31.177.111.127
+- name: '🌀 CYBERPORTAL | VLESS Reality Mobile | 🇩🇪 Германия #14'
+  type: vless
+  server: 5.129.253.99
+  port: 443
+  uuid: 6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d
+  network: grpc
+  udp: true
+  tls: true
+  server-name: rookery.moltex.click
+  client-fingerprint: firefox
+  alpn:
+  - h2
+  grpc-opts:
+    grpc-service-name: glush.de3.v1
+- name: '🌀 CYBERPORTAL | VLESS Reality Mobile | 🇩🇪 Германия #15'
+  type: vless
+  server: 72.56.238.135
+  port: 443
+  uuid: 6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d
+  network: grpc
+  udp: true
+  tls: true
+  server-name: cobblestone.merlano.monster
+  client-fingerprint: firefox
+  alpn:
+  - h2
+  grpc-opts:
+    grpc-service-name: glush.de5.v1
+- name: 'Телефон / Роутер [owpn.org] #11'
+  type: vless
+  server: 82.148.242.107
+  port: 443
+  uuid: 6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d
+  network: xhttp
+  udp: true
+  tls: true
+  server-name: folio.basterdym.asia
+  client-fingerprint: firefox
+  skip-cert-verify: true
+  xhttp-opts:
+    path: /api/preview/
+    host: folio.basterdym.asia
+- name: 🇳🇱 Белые списки  happcluchi vpn
+  type: vless
+  server: 144.31.173.40
+  port: 17443
+  uuid: 6fb48f4d-e711-489d-8af8-bb6ced88fbf0
+  network: xhttp
+  udp: true
+  tls: true
+  server-name: ligastavok.ru
+  reality-opts:
+    public-key: kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10
+    short-id: f28145401b4f633a
+  client-fingerprint: chrome
+  xhttp-opts:
+    path: /
+- name: '🇳🇱 29 • нидерланды • обход #3'
+  type: vless
+  server: 144.31.173.85
+  port: 17443
+  uuid: 6fb48f4d-e711-489d-8af8-bb6ced88fbf0
+  network: xhttp
+  udp: true
+  tls: true
+  server-name: ligastavok.ru
+  reality-opts:
+    public-key: kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10
+    short-id: f28145401b4f633a
+  client-fingerprint: chrome
+  xhttp-opts:
+    path: /
 proxy-groups:
 - name: ♻️ Auto
   type: url-test
   proxies:
-  - 🟢 [source-claimed] [socket:passed] [🌐 XX] VLESS-ws | src:collector-ui-configs
-    | 12ms · 87ms
-  - 🟢 AutoAiVPN4613872 · 91ms
-  - 🟢 🇸🇬 | @WhiteDNS | SG158|5.4MB/s|DNSOK|GPT⁺-SG · 935ms
-  - 🟢 Notorgames_0 · 1775ms
-  - 🟢 Notorgames_0 · 1806ms
-  - 🟢 🇸🇬 | @WhiteDNS | SG191|2.5MB/s|DNSOK|GPT⁺-SG · 2535ms
-  - '[🇱🇻 LV] VLESS-Reality | src:ewecrow78-whitelist1'
-  - '[🇺🇸 US] VLESS-Reality | src:ewecrow78-whitelist1 #7'
-  - auto-node-4
-  - auto-node-132
-  - '🤍 [Kontel] Бункер БС #01 | 443 | ⚡300ms'
-  - '🤍 [Timeweb] Бункер БС #03 | 443 | ⚡655ms'
-  - '[🇺🇸 US] VLESS-Reality | src:ewecrow78-whitelist1 #3'
-  - '🤍 [DDoS-Guard] Бункер БС #05 | 443 | ⚡806ms'
-  - auto-node-151
-  - auto-node-104
-  - '🌀 CYBERPORTAL | White Keys #321'
-  - '🌀 CYBERPORTAL | White Keys #708'
-  - '[🇨🇭 CH] VLESS-Reality | src:ewecrow78-whitelist1'
-  - auto-node-36
-  - auto-node-19
-  - auto-node-20
-  - 🇯🇵 | @WhiteDNS | JP213|1.8MB/s|DNSOK|GPT⁺-JP
-  - auto-node-95
-  - auto-node-172
-  - '[🇺🇸 US] VLESS-Reality | src:ewecrow78-whitelist1 #4'
-  - auto-node-85
-  - '🇷🇺 [RU] Бункер БС #12 | 443 | ⚡917ms'
-  - '🌀 CYBERPORTAL | White Keys #497'
-  - '[🇺🇸 US] VLESS-Reality | src:ewecrow78-whitelist1 #6'
-  - auto-node-139
-  - 🇺🇸 | @WhiteDNS | US531|1.2MB/s|DNSOK|GPT⁺-US
-  - auto-node-181
-  - auto-node-29
-  - auto-node-125
-  - '[🇨🇦 CA] VLESS-Reality | src:ewecrow78-whitelist1'
-  - '[🇺🇸 US] VLESS-Reality | src:ewecrow78-whitelist1 #2'
-  - '[🇷🇴 RO] VLESS-Reality | src:ewecrow78-whitelist1'
-  - '[🇮🇹 IT] VLESS-Reality | src:ewecrow78-whitelist1'
-  - auto-node-194
-  - '[🇳🇱 NL] VLESS | src:automergepublicnodes-list #3'
-  - auto-node-12
-  - '[🇩🇪 DE] VLESS | src:automergepublicnodes-list #4'
-  - '[🇩🇪 DE] VLESS-grpc | src:automergepublicnodes-list'
-  - '[🇰🇷 KR] VLESS-ws | src:automergepublicnodes-list'
-  - 🇫🇷 | @WhiteDNS | FR72|22.7MB/s|DNSOK|GPT⁺-FR
-  - 🔴 [🇳🇱 NL] VLESS-Reality | src:ewecrow78-whitelist1
-  - '🌀 CYBERPORTAL | White Keys #269'
-  - '[🌐 XX] VLESS-grpc | src:automergepublicnodes-list'
-  - '[🇩🇪 DE] VLESS | src:automergepublicnodes-list'
+  - 🟢 🇺🇸 | @WhiteDNS | US674|2.7MB/s|DNSOK|GPT⁺-US · 221ms
+  - '🟢 🌀 CYBERPORTAL | White Keys #516 · 541ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #614 · 559ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #537 · 604ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #470 · 762ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #543 · 763ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #161 · 771ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #299 · 4274ms'
+  - '🔵 🌀 CYBERPORTAL | CIDR White All RU | 🇷🇺 Россия #108 · 408ms'
+  - '🇵🇱 Польша | 🔗 Каскад [#РКП] #7'
+  - 'Телефон / Роутер [owpn.org] #7'
+  - '🔴 Телефон / Роутер [owpn.org] #2'
+  - '🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #9'
+  - 🇷🇸 Сербия | 🔗 Каскад [#РКП]
+  - '🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4'
+  - 🇫🇮 Финляндия | 🔗 Каскад [#РКП]
+  - '🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #5'
+  - '🇺🇸 США | 🔗 Каскад [#РКП] #2'
+  - '🤍 [VK] Бункер БС #08 | 443 | ⚡1227ms'
+  - '🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #20'
+  - '🌀 CYBERPORTAL | VLESS Reality Mobile | 🇳🇱 Нидерланды #65'
+  - '🌀 CYBERPORTAL | VLESS Reality Mobile | 🇺🇸 США #93'
+  - '🔴 🇩🇪 Германия | 🔗 Каскад [#РКП] #2'
+  - 'LTE/5G [owpn.org] #3'
+  - auto-node-105
+  - '🌀 CYBERPORTAL | CIDR White Checked RU | 🇳🇱 Нидерланды #4'
+  - '🇵🇱 Польша | 🔗 Каскад [#РКП] #8'
+  - '🇵🇱 Польша | 🔗 Каскад [#РКП] #9'
+  - 'Телефон / Роутер [owpn.org] #9'
+  - 🇸🇬 Сингапур | 🔗 Каскад [#РКП]
+  - '🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #10'
+  - auto-node-106
+  - '🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #11'
+  - 'Телефон / Роутер [owpn.org] #16'
+  - 'Телефон / Роутер [owpn.org] #10'
+  - '🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #8'
+  - 'Телефон / Роутер [owpn.org] #15'
+  - 'Телефон / Роутер [owpn.org] #8'
+  - 'LTE/5G [owpn.org] #2'
+  - '🤍 [Global Cloud Network] Бункер БС #11 | :445 | ⚡847ms'
+  - '🤍 [Global Cloud Network] Бункер БС #10 | :445 | ⚡841ms'
+  - '🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #21'
+  - 'Телефон / Роутер [owpn.org] #5'
+  - '🌀 CYBERPORTAL | VLESS Reality Mobile | 🇩🇪 Германия #24'
+  - '🇩🇪 [БС-VL] Германия #10078 | РосТуннель t.me/rjsxrd'
+  - '🌀 CYBERPORTAL | VLESS Reality Mobile | 🇩🇪 Германия #14'
+  - '🌀 CYBERPORTAL | VLESS Reality Mobile | 🇩🇪 Германия #15'
+  - 'Телефон / Роутер [owpn.org] #11'
+  - 🇳🇱 Белые списки  happcluchi vpn
+  - '🇳🇱 29 • нидерланды • обход #3'
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -741,56 +762,55 @@ proxy-groups:
   type: select
   proxies:
   - ♻️ Auto
-  - 🟢 [source-claimed] [socket:passed] [🌐 XX] VLESS-ws | src:collector-ui-configs
-    | 12ms · 87ms
-  - 🟢 AutoAiVPN4613872 · 91ms
-  - 🟢 🇸🇬 | @WhiteDNS | SG158|5.4MB/s|DNSOK|GPT⁺-SG · 935ms
-  - 🟢 Notorgames_0 · 1775ms
-  - 🟢 Notorgames_0 · 1806ms
-  - 🟢 🇸🇬 | @WhiteDNS | SG191|2.5MB/s|DNSOK|GPT⁺-SG · 2535ms
-  - '[🇱🇻 LV] VLESS-Reality | src:ewecrow78-whitelist1'
-  - '[🇺🇸 US] VLESS-Reality | src:ewecrow78-whitelist1 #7'
-  - auto-node-4
-  - auto-node-132
-  - '🤍 [Kontel] Бункер БС #01 | 443 | ⚡300ms'
-  - '🤍 [Timeweb] Бункер БС #03 | 443 | ⚡655ms'
-  - '[🇺🇸 US] VLESS-Reality | src:ewecrow78-whitelist1 #3'
-  - '🤍 [DDoS-Guard] Бункер БС #05 | 443 | ⚡806ms'
-  - auto-node-151
-  - auto-node-104
-  - '🌀 CYBERPORTAL | White Keys #321'
-  - '🌀 CYBERPORTAL | White Keys #708'
-  - '[🇨🇭 CH] VLESS-Reality | src:ewecrow78-whitelist1'
-  - auto-node-36
-  - auto-node-19
-  - auto-node-20
-  - 🇯🇵 | @WhiteDNS | JP213|1.8MB/s|DNSOK|GPT⁺-JP
-  - auto-node-95
-  - auto-node-172
-  - '[🇺🇸 US] VLESS-Reality | src:ewecrow78-whitelist1 #4'
-  - auto-node-85
-  - '🇷🇺 [RU] Бункер БС #12 | 443 | ⚡917ms'
-  - '🌀 CYBERPORTAL | White Keys #497'
-  - '[🇺🇸 US] VLESS-Reality | src:ewecrow78-whitelist1 #6'
-  - auto-node-139
-  - 🇺🇸 | @WhiteDNS | US531|1.2MB/s|DNSOK|GPT⁺-US
-  - auto-node-181
-  - auto-node-29
-  - auto-node-125
-  - '[🇨🇦 CA] VLESS-Reality | src:ewecrow78-whitelist1'
-  - '[🇺🇸 US] VLESS-Reality | src:ewecrow78-whitelist1 #2'
-  - '[🇷🇴 RO] VLESS-Reality | src:ewecrow78-whitelist1'
-  - '[🇮🇹 IT] VLESS-Reality | src:ewecrow78-whitelist1'
-  - auto-node-194
-  - '[🇳🇱 NL] VLESS | src:automergepublicnodes-list #3'
-  - auto-node-12
-  - '[🇩🇪 DE] VLESS | src:automergepublicnodes-list #4'
-  - '[🇩🇪 DE] VLESS-grpc | src:automergepublicnodes-list'
-  - '[🇰🇷 KR] VLESS-ws | src:automergepublicnodes-list'
-  - 🇫🇷 | @WhiteDNS | FR72|22.7MB/s|DNSOK|GPT⁺-FR
-  - 🔴 [🇳🇱 NL] VLESS-Reality | src:ewecrow78-whitelist1
-  - '🌀 CYBERPORTAL | White Keys #269'
-  - '[🌐 XX] VLESS-grpc | src:automergepublicnodes-list'
-  - '[🇩🇪 DE] VLESS | src:automergepublicnodes-list'
+  - 🟢 🇺🇸 | @WhiteDNS | US674|2.7MB/s|DNSOK|GPT⁺-US · 221ms
+  - '🟢 🌀 CYBERPORTAL | White Keys #516 · 541ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #614 · 559ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #537 · 604ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #470 · 762ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #543 · 763ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #161 · 771ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #299 · 4274ms'
+  - '🔵 🌀 CYBERPORTAL | CIDR White All RU | 🇷🇺 Россия #108 · 408ms'
+  - '🇵🇱 Польша | 🔗 Каскад [#РКП] #7'
+  - 'Телефон / Роутер [owpn.org] #7'
+  - '🔴 Телефон / Роутер [owpn.org] #2'
+  - '🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #9'
+  - 🇷🇸 Сербия | 🔗 Каскад [#РКП]
+  - '🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #4'
+  - 🇫🇮 Финляндия | 🔗 Каскад [#РКП]
+  - '🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #5'
+  - '🇺🇸 США | 🔗 Каскад [#РКП] #2'
+  - '🤍 [VK] Бункер БС #08 | 443 | ⚡1227ms'
+  - '🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #20'
+  - '🌀 CYBERPORTAL | VLESS Reality Mobile | 🇳🇱 Нидерланды #65'
+  - '🌀 CYBERPORTAL | VLESS Reality Mobile | 🇺🇸 США #93'
+  - '🔴 🇩🇪 Германия | 🔗 Каскад [#РКП] #2'
+  - 'LTE/5G [owpn.org] #3'
+  - auto-node-105
+  - '🌀 CYBERPORTAL | CIDR White Checked RU | 🇳🇱 Нидерланды #4'
+  - '🇵🇱 Польша | 🔗 Каскад [#РКП] #8'
+  - '🇵🇱 Польша | 🔗 Каскад [#РКП] #9'
+  - 'Телефон / Роутер [owpn.org] #9'
+  - 🇸🇬 Сингапур | 🔗 Каскад [#РКП]
+  - '🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #10'
+  - auto-node-106
+  - '🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #11'
+  - 'Телефон / Роутер [owpn.org] #16'
+  - 'Телефон / Роутер [owpn.org] #10'
+  - '🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #8'
+  - 'Телефон / Роутер [owpn.org] #15'
+  - 'Телефон / Роутер [owpn.org] #8'
+  - 'LTE/5G [owpn.org] #2'
+  - '🤍 [Global Cloud Network] Бункер БС #11 | :445 | ⚡847ms'
+  - '🤍 [Global Cloud Network] Бункер БС #10 | :445 | ⚡841ms'
+  - '🇳🇱 Нидерланды | 🔗 Каскад [#РКП] #21'
+  - 'Телефон / Роутер [owpn.org] #5'
+  - '🌀 CYBERPORTAL | VLESS Reality Mobile | 🇩🇪 Германия #24'
+  - '🇩🇪 [БС-VL] Германия #10078 | РосТуннель t.me/rjsxrd'
+  - '🌀 CYBERPORTAL | VLESS Reality Mobile | 🇩🇪 Германия #14'
+  - '🌀 CYBERPORTAL | VLESS Reality Mobile | 🇩🇪 Германия #15'
+  - 'Телефон / Роутер [owpn.org] #11'
+  - 🇳🇱 Белые списки  happcluchi vpn
+  - '🇳🇱 29 • нидерланды • обход #3'
 rules:
 - MATCH,🚀 Proxy
