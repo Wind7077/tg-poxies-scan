@@ -4,92 +4,6 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: 🟢 [🌐 XX] VLESS-ws | src:igareck-vless-full · 36ms
-  type: vless
-  server: 172.66.170.172
-  port: 443
-  uuid: e081da45-9fae-4687-9376-f9a6a0dbbe83
-  network: ws
-  udp: true
-  tls: true
-  server-name: e33xr.qzz.io
-  ws-opts:
-    path: /id-amz
-    headers:
-      Host: e33xr.qzz.io
-  client-fingerprint: chrome
-- name: 🟢 [🌐 XX] VLESS-ws | src:igareck-vless-full · 38ms
-  type: vless
-  server: 172.66.170.172
-  port: 443
-  uuid: e081da45-9fae-4687-9376-f9a6a0dbbe83
-  network: ws
-  udp: true
-  tls: true
-  server-name: e33xr.qzz.io
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: e33xr.qzz.io
-- name: 🟢 [🌐 XX] VLESS-ws | src:igareck-vless-full · 39ms
-  type: vless
-  server: 172.66.170.172
-  port: 443
-  uuid: e081da45-9fae-4687-9376-f9a6a0dbbe83
-  network: ws
-  udp: true
-  tls: true
-  server-name: e33xr.qzz.io
-  ws-opts:
-    path: /id-amzfp=chrome
-    headers:
-      Host: e33xr.qzz.io
-  client-fingerprint: chrome
-- name: 🟢 [🇩🇪 DE] VLESS-ws | src:sub-757c8dc370 · 364ms
-  type: vless
-  server: 162.159.140.245
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  network: ws
-  udp: true
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-- name: 🟢 [🇩🇪 DE] VLESS-ws | src:sub-757c8dc370 · 367ms
-  type: vless
-  server: 162.159.140.245
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  network: ws
-  udp: true
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-- name: 🟢 [🇩🇪 DE] VLESS-ws | src:barabama-merged · 378ms
-  type: vless
-  server: 162.159.140.245
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  network: ws
-  udp: true
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-- name: 🟢 [🇩🇪 DE] VLESS-ws | src:sub-757c8dc370 · 380ms
-  type: vless
-  server: 162.159.140.245
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  network: ws
-  udp: true
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
 - name: '🟢 🌀 CYBERPORTAL | White Keys #186 · 395ms'
   type: vless
   server: ch2.skskks.top
@@ -105,32 +19,15 @@ proxies:
   xhttp-opts:
     path: /xh
     host: ch2.skskks.top
-- name: 🟢 [🌐 XX] VLESS-xhttp | src:igareck-vless-full · 463ms
+- name: 🟢 🇫🇷 France Roubaix | ⏱722ms | ⚡941KB/s | @NamazVPN · 419ms
   type: vless
-  server: v9.x99999999x-i.kdns.fr
-  port: 443
-  uuid: 78790a93-0651-4791-950d-11f9ced6b2c0
-  network: xhttp
+  server: 145.239.65.119
+  port: 20272
+  uuid: 22439dcb-ba1c-4458-aa17-151906f36117
+  network: ws
   udp: true
-  tls: true
-  server-name: v9.x99999999x-i.kdns.fr
-  client-fingerprint: chrome
-  xhttp-opts:
-    path: /WIQuoV2iC50vSKIWnCdl4OuN
-    host: v9.x99999999x-i.kdns.fr
-- name: 🟢 [OpenRay] 🇫🇮FI-29 · 464ms
-  type: vmess
-  server: 185.212.149.7
-  port: 2053
-  uuid: aeb3c019-ae83-4677-af97-846baa787ad5
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: http
-  udp: true
-  http-opts:
-    path:
-    - /3x
+  ws-opts:
+    path: /mb-vless
 - name: 🟢 Notorgames_0 · 467ms
   type: vless
   server: 188.114.97.6
@@ -145,46 +42,6 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: 🟢 [source-claimed] [socket:passed] [🌐 XX] VLESS-ws | src:0xradikal-all | 6ms
-    · 470ms
-  type: vless
-  server: 188.114.97.6
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  network: ws
-  udp: true
-  tls: true
-  server-name: site.check-looks.space
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🟢 proxy · 485ms
-  type: vless
-  server: de.linkpeach.online
-  port: 443
-  uuid: 5429416f-2f89-40f1-aaee-edfef8342300
-  network: ws
-  udp: true
-  tls: true
-  server-name: de.linkpeach.online
-  client-fingerprint: firefox
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /api/v3/sync/c44958638ffd650b1500
-- name: 🟢 [🇩🇪 DE] VLESS-ws | src:barabama-merged · 600ms
-  type: vless
-  server: 104.18.0.1
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  network: ws
-  udp: true
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
 - name: 🟢 [🇯🇵 JP] VLESS-ws | src:sub-0412351d9b · 639ms
   type: vless
   server: 104.21.70.228
@@ -199,50 +56,6 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🟢 [🌐 XX] VLESS-ws | src:sub-fb9fcd487c · 646ms
-  type: vless
-  server: 104.21.219.160
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  network: ws
-  udp: true
-  tls: true
-  server-name: jp3.yohototo.top
-  client-fingerprint: chrome
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🟢 🇺🇸 United States, St Louis (Downtown) | [BL] · 663ms
-  type: vmess
-  server: 104.18.19.2
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
-- name: 🟢 [🇸🇪 SE] VLESS-ws | src:sub-fb9fcd487c · 668ms
-  type: vless
-  server: 147.45.76.226
-  port: 8443
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  network: ws
-  udp: true
-  tls: true
-  server-name: v2n4.11676767.xyz
-  client-fingerprint: chrome
-  ws-opts:
-    path: /resource/topics
-    headers:
-      Host: v2n4.11676767.xyz
 - name: 🟢 Notorgames_0 · 724ms
   type: vless
   server: 104.21.70.228
@@ -257,18 +70,6 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🟢 By EbraSha 🛸 · 731ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
 - name: 🟢 [🌐 XX] VMess-ws | src:sub-905c42f672 · 732ms
   type: vmess
   server: 38.107.234.57
@@ -295,99 +96,27 @@ proxies:
   udp: true
   ws-opts:
     path: /vmess/
-- name: 🟢 [🌐 XX] VMess-ws | src:blueknight-sub · 763ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: viber.com
-- name: 🟢 [🇩🇪 DE] VLESS-ws | src:sub-757c8dc370 · 770ms
+- name: 🟢 [🌐 XX] VLESS-tcp | src:sub-757c8dc370 · 800ms
   type: vless
-  server: 104.18.0.1
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
-  network: ws
-  udp: true
-  ws-opts:
-    path: /rain1226
-    headers:
-      Host: eu02.123450908.xyz
-- name: '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇰🇿 Казахстан #152 · 773ms'
-  type: vmess
-  server: 38.107.234.57
+  server: 35.177.200.16
   port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
+  uuid: ff1c539d-1ec9-43c6-855e-46167eed6a46
+  network: tcp
+  udp: true
+- name: 🟢 Rose | 🇸🇪 SE | VLESS | 6589 · 806ms
+  type: vless
+  server: 147.45.76.226
+  port: 8443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
   network: ws
   udp: true
+  tls: true
+  server-name: v2n4.11676767.xyz
+  client-fingerprint: chrome
   ws-opts:
-    path: /vmess/
+    path: /resource/topics
     headers:
-      Host: viber.com
-- name: 🟢 By EbraSha 🚧 · 773ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-- name: 🟢 [🇰🇿] [vm-no-ws] [261220-091849.553] · 781ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: google.com
-- name: 🟢 By EbraSha 💎 · 790ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 3h-kazakhstan1.09vpn.com
-- name: '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇰🇿 Казахстан #144 · 809ms'
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 38.107.234.57
+      Host: v2n4.11676767.xyz
 - name: 🟢 [🇩🇪 DE] VLESS-ws | src:blueknight-sub · 812ms
   type: vless
   server: 104.18.0.1
@@ -399,144 +128,6 @@ proxies:
     path: /rain1226
     headers:
       Host: eu02.123450908.xyz
-- name: 🟢 🇰🇿KZ-38.107.234.57-1177 · 814ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 38.107.234.57
-- name: 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 814ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 38.107.234.57
-- name: 🟢 [🌐 XX] VMess-ws | src:sub-905c42f672 · 816ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 3h-kazakhstan1.09vpn.com
-- name: 🟢 [🌐 XX] VMess-ws | src:sub-905c42f672 · 822ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 3h-kazakhstan1.09vpn.com
-- name: 🟢 By EbraSha 📀 · 822ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: viber.com
-- name: '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇰🇿 Казахстан #153 · 826ms'
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-- name: 🟢 By EbraSha ⛓️ · 826ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
-- name: 🟢 [🌐 XX] VMess-ws | src:blueknight-sub · 827ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: google.com
-- name: 🟢 By EbraSha 👾 · 831ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
-- name: '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇰🇿 Казахстан #155 · 833ms'
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 3h-kazakhstan1.09vpn.com
 - name: 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 837ms
   type: vmess
   server: 38.107.234.57
@@ -551,45 +142,6 @@ proxies:
     path: /vmess/
     headers:
       Host: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
-- name: 🟢 [🌐 XX] VMess-ws | src:blueknight-sub · 843ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-- name: 🟢 [source-claimed] [socket:passed] [🇰🇿 KZ] VMess-ws | src:0xradikal-all |
-    172ms · 846ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 38.107.234.57
-- name: 🟢 [🇰🇿] [vm-no-ws] [261220-091849.496] · 847ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
 - name: 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 852ms
   type: vmess
   server: 38.107.234.57
@@ -602,168 +154,6 @@ proxies:
   udp: true
   ws-opts:
     path: /vmess/
-- name: 🟢 [🌐 XX] VMess-ws | src:sub-905c42f672 · 853ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 3h-kazakhstan1.09vpn.com
-- name: 🟢 [🌐 XX] VMess-ws | src:blueknight-sub · 857ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-- name: 🟢 🇸🇬 Сингапур | 🔗 Каскад [#РКП] · 870ms
-  type: vless
-  server: 193.42.127.83
-  port: 8443
-  uuid: 65b97e81-5b57-41b2-a6c7-477f9fb219c4
-  network: tcp
-  udp: true
-  tls: true
-  server-name: 193.42.127.83
-  client-fingerprint: qq
-  alpn:
-  - h2
-- name: 🟢 [🌐 XX] VMess-ws | src:sub-905c42f672 · 872ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-- name: 🟢 🌐 https://t.me/ConfigsDuke VMESS-XX · 873ms
-  type: vmess
-  server: 188.114.96.3
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
-- name: 🟢 🇽🇽XX(AzadNet.t.me) · 878ms
-  type: vmess
-  server: 188.114.96.3
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
-- name: 🟢 [🌐 XX] VMess-ws | src:sub-905c42f672 · 885ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-- name: 🟢 By EbraSha 🔋 · 888ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 3h-kazakhstan1.09vpn.com
-- name: 🟢 By EbraSha 🛜 · 888ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 3h-kazakhstan1.09vpn.com
-- name: 🟢 By EbraSha 🦾 · 891ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 3h-kazakhstan1.09vpn.com
-- name: 🟢 [🌐 XX] VMess-ws | src:sub-905c42f672 · 892ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-- name: 🟢 By EbraSha 📱 · 903ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: viber.com
 - name: 🟢 [🌐 XX] VMess-ws | src:sub-905c42f672 · 927ms
   type: vmess
   server: 38.107.234.57
@@ -792,60 +182,6 @@ proxies:
     path: /vmess/
     headers:
       Host: 3h-kazakhstan1.09vpn.com
-- name: 🟢 By EbraSha 🌀 · 956ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 38.107.234.57
-- name: 🟢 By EbraSha 🕶️ · 957ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-- name: 🟢 By EbraSha ⚔️ · 959ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
-- name: 🟢 By EbraSha 🧲 · 960ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 3h-kazakhstan1.09vpn.com
 - name: 🟢 KZ 🇰🇿 | @Raydikalx | A0A8A9 · 963ms
   type: vmess
   server: 38.107.234.57
@@ -860,62 +196,6 @@ proxies:
     path: /vmess/
     headers:
       Host: google.com
-- name: 🟢 🇰🇿KZ-38.107.234.57-1177 · 965ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 38.107.234.57
-- name: 🟢 By EbraSha 🥷 · 965ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 38.107.234.57
-- name: 🟢 By EbraSha 🕷️ · 1003ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 3h-kazakhstan1.09vpn.com
-- name: 🟢 KZ 🇰🇿 | @Raydikalx | 3589 · 1009ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 3h-kazakhstan1.09vpn.com
 - name: 🟢 🇰🇿KZ(AzadNet.t.me) · 1017ms
   type: vmess
   server: 38.107.234.57
@@ -930,228 +210,17 @@ proxies:
     path: /vmess/
     headers:
       Host: 3h-kazakhstan1.09vpn.com
-- name: 🟢 By EbraSha ⚡ · 1022ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: viber.com
-- name: 🟢 KZ 🇰🇿 | @Raydikalx | 3259 · 1024ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 3h-kazakhstan1.09vpn.com
-- name: 🟢 🇭🇰 Hong Kong • TG @RE_S_B · 1025ms
+- name: '🟢 🌀 CYBERPORTAL | White Keys #519 · 1211ms'
   type: vless
-  server: 200.138.37.191
-  port: 2083
-  uuid: 730eb8ee-703a-4796-9794-fab68c82381e
-  network: grpc
-  udp: true
-  grpc-opts:
-    grpc-service-name: service-a109ab3baa4b
-- name: 🟢 [🇯🇵 JP] VLESS-ws | src:sub-42245810b7 · 1041ms
-  type: vless
-  server: 185.16.110.62
-  port: 443
-  uuid: b538377e-c372-414d-bd02-becfed21852f
+  server: 104.16.149.244
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   network: ws
   udp: true
-  tls: true
-  server-name: shazam.wbciran.com
-  client-fingerprint: chrome
   ws-opts:
-    path: /jpyBT7v
+    path: /
     headers:
-      Host: shazam.wbciran.com
-- name: 🟢 [source-claimed] [🌐 XX] VLESS-ws | src:0xradikal-all · 1127ms
-  type: vless
-  server: 172.64.150.13
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  network: ws
-  udp: true
-  tls: true
-  server-name: site.check-looks.space
-  client-fingerprint: chrome
-  ws-opts:
-    path: /?Telegram------------
-    headers:
-      Host: site.check-looks.space
-- name: 🟢 [source-claimed] [🇺🇸 US] VLESS-ws | src:0xradikal-all · 1151ms
-  type: vless
-  server: 172.64.150.13
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  network: ws
-  udp: true
-  tls: true
-  server-name: site.check-looks.space
-  client-fingerprint: chrome
-  ws-opts:
-    path: /?Telegram---@MTMVPN---@MTMVPN---@MTMVPN---@MTMVPN
-    headers:
-      Host: site.check-looks.space
-- name: 🟢 [source-claimed] [🇺🇸 US] VLESS-ws | src:0xradikal-all · 1152ms
-  type: vless
-  server: 172.64.150.13
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  network: ws
-  udp: true
-  tls: true
-  server-name: site.check-looks.space
-  client-fingerprint: chrome
-  ws-opts:
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: site.check-looks.space
-- name: 🟢 [OpenRay] 🇰🇿KZ-34 · 1193ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: viber.com
-- name: 🟢 🇩🇪 Germany • TG @RE_S_B · 1219ms
-  type: vless
-  server: 212.135.255.142
-  port: 2083
-  uuid: f49f19c4-2c6c-42c7-8e28-89110daf3198
-  network: grpc
-  udp: true
-  grpc-opts:
-    grpc-service-name: service-b8141146c0a9
-- name: 🟢 [OpenRay] 🇰🇿KZ-35 · 1296ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: google.com
-- name: 🟢 @V2ray_Alpha🐣 5 · 1300ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 3h-kazakhstan1.09vpn.com
-- name: 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 1314ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-- name: 🟢 🇰🇿KZ(AzadNet.t.me) · 1348ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: google.com
-- name: 🟢 🇰🇿 942 - KZ - VMess/WS - 80 · 1389ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 38.107.234.57
-- name: 🟢 By EbraSha ✨ · 1417ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-- name: 🟢 KZ 🇰🇿 | @Raydikalx | 064060 · 1425ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-- name: 🟢 KZ 🇰🇿 | @Raydikalx | 4269 · 1436ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
+      Host: free.nadun.store
 - name: 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 1439ms
   type: vmess
   server: 38.107.234.57
@@ -1176,113 +245,6 @@ proxies:
   udp: true
   ws-opts:
     path: /vmess/
-- name: 🟢 KZ 🇰🇿 | @Raydikalx | 4265 · 1449ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
-- name: 🟢 [OpenRay] 🇫🇮FI-44 · 1461ms
-  type: vmess
-  server: 185.212.149.7
-  port: 52080
-  uuid: ec3c8b97-f308-4fee-aa16-95e2c7595acd
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: http
-  udp: true
-  http-opts:
-    path:
-    - /3x
-- name: 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 1468ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 3h-kazakhstan1.09vpn.com
-- name: 🟢 🇰🇿 哈萨克斯坦 (Kazakhstan) 1403 - aceo · 1489ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-- name: 🟢 🇰🇿KZ(AzadNet.t.me) · 1495ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 38.107.234.57
-- name: 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 1496ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 38.107.234.57
-- name: 🟢 [🇰🇿 KZ] VMess-ws | src:sub-216111b139 · 1499ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-- name: 🟢 [OpenRay] 🇰🇿KZ-8 · 1499ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 38.107.234.57
 - name: 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 1553ms
   type: vmess
   server: 38.107.234.57
@@ -1309,56 +271,6 @@ proxies:
     path: /vmess/
     headers:
       Host: viber.com
-- name: 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 1564ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 38.107.234.57
-- name: 🟢 KZ 🇰🇿 | @Raydikalx | A1421A · 1572ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-- name: 🟢 By EbraSha ⌨️ · 1594ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-- name: 🟢 🇰🇿 哈萨克斯坦 | vmess | 06 · 1601ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
 - name: 🟢 KZ 🇰🇿 | @Raydikalx | AD8D69 · 1619ms
   type: vmess
   server: 38.107.234.57
@@ -1371,60 +283,6 @@ proxies:
   udp: true
   ws-opts:
     path: /vmess/
-- name: 🟢 [🌐 XX] VMess-ws | src:sub-216111b139 · 1651ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-- name: 🟢 @vasl_bashim · 1675ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 38.107.234.57
-- name: 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 1699ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: viber.com
-- name: 🟢 KZ 🇰🇿 | @v2ray_xray_configs | 18bd0 · 1721ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 38.107.234.57
 - name: 🟢 𔒰‎ ＳＥＧＡＲＯ · 1741ms
   type: vmess
   server: 104.18.19.2
@@ -1441,32 +299,6 @@ proxies:
     headers:
       Host: v2ray1.dozapp.xyz
   client-fingerprint: chrome
-- name: 🟢 [🌐 XX] VMess-ws | src:sub-905c42f672 · 1792ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-- name: 🟢 KZ 🇰🇿 | @Raydikalx | 39C8D4 · 1830ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
 - name: 🟢 [🌐 XX] VLESS-xhttp | src:sub-0412351d9b · 1865ms
   type: vless
   server: t4.w-9.de5.net
@@ -1482,279 +314,130 @@ proxies:
   xhttp-opts:
     path: /wlZvv5P7CTbrV2osXoG
     host: t4.w-9.de5.net
-- name: 🟢 [🌐 XX] VMess-ws | src:sub-216111b139 · 1878ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 38.107.234.57
-- name: 🟢 [source-claimed] [🇺🇸 US] VMess-ws | src:0xradikal-all · 1904ms
-  type: vmess
-  server: 104.18.19.2
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
-- name: 🟢 https://t.me/ForceRunVPN-🇰🇿-Almaty-1143ms-Newserverlife LLC · 1961ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 38.107.234.57
-- name: 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 1963ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: google.com
-- name: 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 2008ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: google.com
-- name: 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 2039ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: viber.com
-- name: 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 2041ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-- name: 🟢 🏴‍☠️@FreakConfig · 2044ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 38.107.234.57
-- name: 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 2064ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-- name: 🟢 >>@configV2rayNG · 2146ms
-  type: vmess
-  server: 188.114.96.3
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
-- name: 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 2182ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: google.com
-- name: 🟢 KZ 🇰🇿 | @jojo_config | 5BA69D · 2188ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 38.107.234.57
-- name: 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 2234ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 38.107.234.57
-- name: 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 2237ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: viber.com
-- name: 🟢 [🌐 XX] VLESS-xhttp | src:igareck-vless-full · 2389ms
+- name: 🟢 [🇯🇵 JP] VLESS-ws | src:igareck-vless-full · 2101ms
   type: vless
-  server: v9.x99999999x-i.kdns.fr
+  server: 188.114.99.137
   port: 443
-  uuid: 78790a93-0651-4791-950d-11f9ced6b2c0
-  network: xhttp
-  udp: true
-  tls: true
-  server-name: v9.x99999999x-i.kdns.fr
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  xhttp-opts:
-    path: /XGPPTLPOB596aqYX66up
-    host: v9.x99999999x-i.kdns.fr
-- name: 🟢 @vpnclashfa - 1880 · 2389ms
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   network: ws
   udp: true
+  tls: true
+  server-name: jp3.yohototo.top
   ws-opts:
-    path: /vmess/
+    path: /tyxyws
     headers:
-      Host: 38.107.234.57
-- name: 🟢 188.114.96.3 - By q31r · 2574ms
+      Host: jp3.yohototo.top
+  client-fingerprint: chrome
+- name: 🟢 [🌐 XX] VMess-ws | src:igareck-ss-all · 2248ms
   type: vmess
-  server: 188.114.96.3
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  server: 172.66.0.1
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
   tls: true
   network: ws
   udp: true
-  server-name: v2ray1.dozapp.xyz
+  server-name: vmess.lbw666.dpdns.org
   ws-opts:
-    path: /lMnsZUN4/
+    path: /ws
     headers:
-      Host: v2ray1.dozapp.xyz
+      Host: vmess.lbw666.dpdns.org
   client-fingerprint: chrome
-- name: 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 2574ms
+- name: 🟢 US 🇺🇸 | @jojo_config | 21FE1C · 2256ms
   type: vmess
-  server: 188.114.96.3
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  server: 172.66.0.1
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
   tls: true
   network: ws
   udp: true
-  server-name: v2ray1.dozapp.xyz
+  server-name: vmess.lbw666.dpdns.org
   ws-opts:
-    path: /lMnsZUN4/
+    path: /ws
     headers:
-      Host: v2ray1.dozapp.xyz
+      Host: vmess.lbw666.dpdns.org
   client-fingerprint: chrome
-- name: 🟢 [🌐 XX] VLESS-xhttp | src:pasimand-config · 2640ms
+- name: 🟢 🇽🇽XX(AzadNet.t.me) · 2258ms
+  type: vmess
+  server: 172.66.0.1
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  udp: true
+  server-name: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+  client-fingerprint: chrome
+- name: 🟢 US 🇺🇸 | @Raydikalx | 21FE1C · 2275ms
+  type: vmess
+  server: 172.66.0.1
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  udp: true
+  server-name: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+  client-fingerprint: chrome
+- name: 🟢 [🌐 XX] VMess-ws | src:sub-c5924ffe90 · 2433ms
+  type: vmess
+  server: 172.66.0.1
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  udp: true
+  server-name: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+  client-fingerprint: chrome
+- name: 🟢 🛡️+Белый+список+РФ+#09+•+VLESS+(1818ms) · 2474ms
   type: vless
-  server: 94.241.172.107
+  server: 188.114.99.137
   port: 443
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  network: xhttp
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+  network: ws
   udp: true
   tls: true
-  server-name: 94.241.172.107
+  server-name: abibas.nl.eu.org
+  client-fingerprint: firefox
+  ws-opts:
+    path: /l33tLhx0SFASG4l9FERJ1g
+    headers:
+      Host: abibas.nl.eu.org
+- name: 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 2572ms
+  type: vmess
+  server: 172.66.0.1
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  udp: true
+  server-name: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
   client-fingerprint: chrome
-  skip-cert-verify: true
-  alpn:
-  - h2
-  - http/1.1
-  xhttp-opts:
-    path: /assets/nl02/
 - name: 🟢 🇦🇪 United Arab Emirates - 200.138.37.191 - By q31r · 2689ms
   type: vless
   server: 200.138.37.191
@@ -1790,15 +473,21 @@ proxies:
     public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
     short-id: e1fe01eaac657173
   client-fingerprint: chrome
-- name: '🟢 🇭🇰➜🇳🇱 GidroksiFree #32 | 🔗Каскад | 🔴WIFI | 1776ms | ↓0.0Mbps · 2739ms'
+- name: '🟢 🌀 CYBERPORTAL | White Keys #653 · 2741ms'
   type: vless
-  server: 200.138.37.191
-  port: 2083
-  uuid: 730eb8ee-703a-4796-9794-fab68c82381e
-  network: grpc
+  server: 39fa1bx.nl28.hopnode.icu
+  port: 443
+  uuid: adeaaf7a-bb8c-48d6-b1cc-0645a3a619b6
+  network: xhttp
   udp: true
-  grpc-opts:
-    grpc-service-name: service-a109ab3baa4b
+  tls: true
+  server-name: 39fa1bx.nl28.hopnode.icu
+  reality-opts:
+    public-key: TpvcD7s9psFISYPRU0Psy66p2N5tOz1R6cQfjOGWm0k
+    short-id: a4c729a66fc5a530
+  client-fingerprint: firefox
+  xhttp-opts:
+    path: /c8a61dbaeaf6
 - name: 🟢 US 🇺🇸 | @Raydikalx | C6BB00 · 3091ms
   type: vmess
   server: 104.18.19.2
@@ -1815,249 +504,144 @@ proxies:
     headers:
       Host: v2ray1.dozapp.xyz
   client-fingerprint: chrome
-- name: 🟢 [OpenRay] 🌐XX-502 · 3175ms
+- name: 🟢 [source-claimed] [🇦🇪 AE] VLESS-ws | src:0xradikal-all · 3516ms
+  type: vless
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  network: ws
+  udp: true
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.174.68.188
+- name: 🟢 [🇦🇪 AE] VLESS-ws | src:barabama-merged · 3517ms
+  type: vless
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  network: ws
+  udp: true
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.174.68.188
+- name: '🟢 🌀 CYBERPORTAL | White Keys #685 · 3520ms'
+  type: vless
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  network: ws
+  udp: true
+  ws-opts:
+    path: /vless
+- name: '🟢 🌀 CYBERPORTAL | White Keys #293 · 3528ms'
+  type: vless
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  network: ws
+  udp: true
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.174.68.188
+- name: 🟢 [🇺🇸 US] VMess-ws | src:barabama-merged · 4237ms
   type: vmess
-  server: 188.114.96.3
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  server: 172.66.0.1
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
   tls: true
   network: ws
   udp: true
-  server-name: v2ray1.dozapp.xyz
+  server-name: vmess.lbw666.dpdns.org
   ws-opts:
-    path: /lMnsZUN4/
+    path: /ws
     headers:
-      Host: v2ray1.dozapp.xyz
+      Host: vmess.lbw666.dpdns.org
   client-fingerprint: chrome
-- name: 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 3307ms
+- name: 🟢 US 🇺🇸 | @Raydikalx | 68D797 · 4485ms
   type: vmess
-  server: 188.114.96.3
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  server: 172.66.0.1
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
   tls: true
   network: ws
   udp: true
-  server-name: v2ray1.dozapp.xyz
+  server-name: vmess.lbw666.dpdns.org
   ws-opts:
-    path: /lMnsZUN4/
+    path: /ws
     headers:
-      Host: v2ray1.dozapp.xyz
+      Host: vmess.lbw666.dpdns.org
   client-fingerprint: chrome
-- name: 🟢 CA 🇨🇦 | @Raydikalx | 168CD7 · 3400ms
+- name: 🟢 @fastkanfig | سرور 10 · 4508ms
   type: vmess
-  server: 188.114.96.3
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  server: 172.66.0.1
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
   tls: true
   network: ws
   udp: true
-  server-name: v2ray1.dozapp.xyz
+  server-name: vmess.lbw666.dpdns.org
   ws-opts:
-    path: /lMnsZUN4/
+    path: /ws
     headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
-- name: 🟢 🌐 https://t.me/ConfigsDuke VMESS-XX · 4842ms
-  type: vmess
-  server: 104.18.19.2
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
-- name: 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 4844ms
-  type: vmess
-  server: 104.18.19.2
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
-- name: 🟢 >>@configV2rayNG · 4869ms
-  type: vmess
-  server: 188.114.96.3
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
+      Host: vmess.lbw666.dpdns.org
   client-fingerprint: chrome
 proxy-groups:
 - name: ♻️ Auto
   type: url-test
   proxies:
-  - 🟢 [🌐 XX] VLESS-ws | src:igareck-vless-full · 36ms
-  - 🟢 [🌐 XX] VLESS-ws | src:igareck-vless-full · 38ms
-  - 🟢 [🌐 XX] VLESS-ws | src:igareck-vless-full · 39ms
-  - 🟢 [🇩🇪 DE] VLESS-ws | src:sub-757c8dc370 · 364ms
-  - 🟢 [🇩🇪 DE] VLESS-ws | src:sub-757c8dc370 · 367ms
-  - 🟢 [🇩🇪 DE] VLESS-ws | src:barabama-merged · 378ms
-  - 🟢 [🇩🇪 DE] VLESS-ws | src:sub-757c8dc370 · 380ms
   - '🟢 🌀 CYBERPORTAL | White Keys #186 · 395ms'
-  - 🟢 [🌐 XX] VLESS-xhttp | src:igareck-vless-full · 463ms
-  - 🟢 [OpenRay] 🇫🇮FI-29 · 464ms
+  - 🟢 🇫🇷 France Roubaix | ⏱722ms | ⚡941KB/s | @NamazVPN · 419ms
   - 🟢 Notorgames_0 · 467ms
-  - 🟢 [source-claimed] [socket:passed] [🌐 XX] VLESS-ws | src:0xradikal-all | 6ms ·
-    470ms
-  - 🟢 proxy · 485ms
-  - 🟢 [🇩🇪 DE] VLESS-ws | src:barabama-merged · 600ms
   - 🟢 [🇯🇵 JP] VLESS-ws | src:sub-0412351d9b · 639ms
-  - 🟢 [🌐 XX] VLESS-ws | src:sub-fb9fcd487c · 646ms
-  - 🟢 🇺🇸 United States, St Louis (Downtown) | [BL] · 663ms
-  - 🟢 [🇸🇪 SE] VLESS-ws | src:sub-fb9fcd487c · 668ms
   - 🟢 Notorgames_0 · 724ms
-  - 🟢 By EbraSha 🛸 · 731ms
   - 🟢 [🌐 XX] VMess-ws | src:sub-905c42f672 · 732ms
   - 🟢 [🌐 XX] VMess-ws | src:sub-216111b139 · 761ms
-  - 🟢 [🌐 XX] VMess-ws | src:blueknight-sub · 763ms
-  - 🟢 [🇩🇪 DE] VLESS-ws | src:sub-757c8dc370 · 770ms
-  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇰🇿 Казахстан #152 · 773ms'
-  - 🟢 By EbraSha 🚧 · 773ms
-  - 🟢 [🇰🇿] [vm-no-ws] [261220-091849.553] · 781ms
-  - 🟢 By EbraSha 💎 · 790ms
-  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇰🇿 Казахстан #144 · 809ms'
+  - 🟢 [🌐 XX] VLESS-tcp | src:sub-757c8dc370 · 800ms
+  - 🟢 Rose | 🇸🇪 SE | VLESS | 6589 · 806ms
   - 🟢 [🇩🇪 DE] VLESS-ws | src:blueknight-sub · 812ms
-  - 🟢 🇰🇿KZ-38.107.234.57-1177 · 814ms
-  - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 814ms
-  - 🟢 [🌐 XX] VMess-ws | src:sub-905c42f672 · 816ms
-  - 🟢 [🌐 XX] VMess-ws | src:sub-905c42f672 · 822ms
-  - 🟢 By EbraSha 📀 · 822ms
-  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇰🇿 Казахстан #153 · 826ms'
-  - 🟢 By EbraSha ⛓️ · 826ms
-  - 🟢 [🌐 XX] VMess-ws | src:blueknight-sub · 827ms
-  - 🟢 By EbraSha 👾 · 831ms
-  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇰🇿 Казахстан #155 · 833ms'
   - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 837ms
-  - 🟢 [🌐 XX] VMess-ws | src:blueknight-sub · 843ms
-  - 🟢 [source-claimed] [socket:passed] [🇰🇿 KZ] VMess-ws | src:0xradikal-all | 172ms
-    · 846ms
-  - 🟢 [🇰🇿] [vm-no-ws] [261220-091849.496] · 847ms
   - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 852ms
-  - 🟢 [🌐 XX] VMess-ws | src:sub-905c42f672 · 853ms
-  - 🟢 [🌐 XX] VMess-ws | src:blueknight-sub · 857ms
-  - 🟢 🇸🇬 Сингапур | 🔗 Каскад [#РКП] · 870ms
-  - 🟢 [🌐 XX] VMess-ws | src:sub-905c42f672 · 872ms
-  - 🟢 🌐 https://t.me/ConfigsDuke VMESS-XX · 873ms
-  - 🟢 🇽🇽XX(AzadNet.t.me) · 878ms
-  - 🟢 [🌐 XX] VMess-ws | src:sub-905c42f672 · 885ms
-  - 🟢 By EbraSha 🔋 · 888ms
-  - 🟢 By EbraSha 🛜 · 888ms
-  - 🟢 By EbraSha 🦾 · 891ms
-  - 🟢 [🌐 XX] VMess-ws | src:sub-905c42f672 · 892ms
-  - 🟢 By EbraSha 📱 · 903ms
   - 🟢 [🌐 XX] VMess-ws | src:sub-905c42f672 · 927ms
   - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 946ms
-  - 🟢 By EbraSha 🌀 · 956ms
-  - 🟢 By EbraSha 🕶️ · 957ms
-  - 🟢 By EbraSha ⚔️ · 959ms
-  - 🟢 By EbraSha 🧲 · 960ms
   - 🟢 KZ 🇰🇿 | @Raydikalx | A0A8A9 · 963ms
-  - 🟢 🇰🇿KZ-38.107.234.57-1177 · 965ms
-  - 🟢 By EbraSha 🥷 · 965ms
-  - 🟢 By EbraSha 🕷️ · 1003ms
-  - 🟢 KZ 🇰🇿 | @Raydikalx | 3589 · 1009ms
   - 🟢 🇰🇿KZ(AzadNet.t.me) · 1017ms
-  - 🟢 By EbraSha ⚡ · 1022ms
-  - 🟢 KZ 🇰🇿 | @Raydikalx | 3259 · 1024ms
-  - 🟢 🇭🇰 Hong Kong • TG @RE_S_B · 1025ms
-  - 🟢 [🇯🇵 JP] VLESS-ws | src:sub-42245810b7 · 1041ms
-  - 🟢 [source-claimed] [🌐 XX] VLESS-ws | src:0xradikal-all · 1127ms
-  - 🟢 [source-claimed] [🇺🇸 US] VLESS-ws | src:0xradikal-all · 1151ms
-  - 🟢 [source-claimed] [🇺🇸 US] VLESS-ws | src:0xradikal-all · 1152ms
-  - 🟢 [OpenRay] 🇰🇿KZ-34 · 1193ms
-  - 🟢 🇩🇪 Germany • TG @RE_S_B · 1219ms
-  - 🟢 [OpenRay] 🇰🇿KZ-35 · 1296ms
-  - 🟢 @V2ray_Alpha🐣 5 · 1300ms
-  - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 1314ms
-  - 🟢 🇰🇿KZ(AzadNet.t.me) · 1348ms
-  - 🟢 🇰🇿 942 - KZ - VMess/WS - 80 · 1389ms
-  - 🟢 By EbraSha ✨ · 1417ms
-  - 🟢 KZ 🇰🇿 | @Raydikalx | 064060 · 1425ms
-  - 🟢 KZ 🇰🇿 | @Raydikalx | 4269 · 1436ms
+  - '🟢 🌀 CYBERPORTAL | White Keys #519 · 1211ms'
   - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 1439ms
   - 🟢 KZ 🇰🇿 | @Raydikalx | 064060 · 1442ms
-  - 🟢 KZ 🇰🇿 | @Raydikalx | 4265 · 1449ms
-  - 🟢 [OpenRay] 🇫🇮FI-44 · 1461ms
-  - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 1468ms
-  - 🟢 🇰🇿 哈萨克斯坦 (Kazakhstan) 1403 - aceo · 1489ms
-  - 🟢 🇰🇿KZ(AzadNet.t.me) · 1495ms
-  - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 1496ms
-  - 🟢 [🇰🇿 KZ] VMess-ws | src:sub-216111b139 · 1499ms
-  - 🟢 [OpenRay] 🇰🇿KZ-8 · 1499ms
   - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 1553ms
   - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 1563ms
-  - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 1564ms
-  - 🟢 KZ 🇰🇿 | @Raydikalx | A1421A · 1572ms
-  - 🟢 By EbraSha ⌨️ · 1594ms
-  - 🟢 🇰🇿 哈萨克斯坦 | vmess | 06 · 1601ms
   - 🟢 KZ 🇰🇿 | @Raydikalx | AD8D69 · 1619ms
-  - 🟢 [🌐 XX] VMess-ws | src:sub-216111b139 · 1651ms
-  - 🟢 @vasl_bashim · 1675ms
-  - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 1699ms
-  - 🟢 KZ 🇰🇿 | @v2ray_xray_configs | 18bd0 · 1721ms
   - 🟢 𔒰‎ ＳＥＧＡＲＯ · 1741ms
-  - 🟢 [🌐 XX] VMess-ws | src:sub-905c42f672 · 1792ms
-  - 🟢 KZ 🇰🇿 | @Raydikalx | 39C8D4 · 1830ms
   - 🟢 [🌐 XX] VLESS-xhttp | src:sub-0412351d9b · 1865ms
-  - 🟢 [🌐 XX] VMess-ws | src:sub-216111b139 · 1878ms
-  - 🟢 [source-claimed] [🇺🇸 US] VMess-ws | src:0xradikal-all · 1904ms
-  - 🟢 https://t.me/ForceRunVPN-🇰🇿-Almaty-1143ms-Newserverlife LLC · 1961ms
-  - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 1963ms
-  - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 2008ms
-  - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 2039ms
-  - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 2041ms
-  - 🟢 🏴‍☠️@FreakConfig · 2044ms
-  - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 2064ms
-  - 🟢 >>@configV2rayNG · 2146ms
-  - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 2182ms
-  - 🟢 KZ 🇰🇿 | @jojo_config | 5BA69D · 2188ms
-  - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 2234ms
-  - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 2237ms
-  - 🟢 [🌐 XX] VLESS-xhttp | src:igareck-vless-full · 2389ms
-  - 🟢 @vpnclashfa - 1880 · 2389ms
-  - 🟢 188.114.96.3 - By q31r · 2574ms
-  - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 2574ms
-  - 🟢 [🌐 XX] VLESS-xhttp | src:pasimand-config · 2640ms
+  - 🟢 [🇯🇵 JP] VLESS-ws | src:igareck-vless-full · 2101ms
+  - 🟢 [🌐 XX] VMess-ws | src:igareck-ss-all · 2248ms
+  - 🟢 US 🇺🇸 | @jojo_config | 21FE1C · 2256ms
+  - 🟢 🇽🇽XX(AzadNet.t.me) · 2258ms
+  - 🟢 US 🇺🇸 | @Raydikalx | 21FE1C · 2275ms
+  - 🟢 [🌐 XX] VMess-ws | src:sub-c5924ffe90 · 2433ms
+  - 🟢 🛡️+Белый+список+РФ+#09+•+VLESS+(1818ms) · 2474ms
+  - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 2572ms
   - 🟢 🇦🇪 United Arab Emirates - 200.138.37.191 - By q31r · 2689ms
   - 🟢 Notorgames_0 · 2719ms
   - '🟢 🌀 CYBERPORTAL | White Keys #656 · 2722ms'
-  - '🟢 🇭🇰➜🇳🇱 GidroksiFree #32 | 🔗Каскад | 🔴WIFI | 1776ms | ↓0.0Mbps · 2739ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #653 · 2741ms'
   - 🟢 US 🇺🇸 | @Raydikalx | C6BB00 · 3091ms
-  - 🟢 [OpenRay] 🌐XX-502 · 3175ms
-  - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 3307ms
-  - 🟢 CA 🇨🇦 | @Raydikalx | 168CD7 · 3400ms
-  - 🟢 🌐 https://t.me/ConfigsDuke VMESS-XX · 4842ms
-  - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 4844ms
-  - 🟢 >>@configV2rayNG · 4869ms
+  - 🟢 [source-claimed] [🇦🇪 AE] VLESS-ws | src:0xradikal-all · 3516ms
+  - 🟢 [🇦🇪 AE] VLESS-ws | src:barabama-merged · 3517ms
+  - '🟢 🌀 CYBERPORTAL | White Keys #685 · 3520ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #293 · 3528ms'
+  - 🟢 [🇺🇸 US] VMess-ws | src:barabama-merged · 4237ms
+  - 🟢 US 🇺🇸 | @Raydikalx | 68D797 · 4485ms
+  - 🟢 @fastkanfig | سرور 10 · 4508ms
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -2065,148 +649,49 @@ proxy-groups:
   type: select
   proxies:
   - ♻️ Auto
-  - 🟢 [🌐 XX] VLESS-ws | src:igareck-vless-full · 36ms
-  - 🟢 [🌐 XX] VLESS-ws | src:igareck-vless-full · 38ms
-  - 🟢 [🌐 XX] VLESS-ws | src:igareck-vless-full · 39ms
-  - 🟢 [🇩🇪 DE] VLESS-ws | src:sub-757c8dc370 · 364ms
-  - 🟢 [🇩🇪 DE] VLESS-ws | src:sub-757c8dc370 · 367ms
-  - 🟢 [🇩🇪 DE] VLESS-ws | src:barabama-merged · 378ms
-  - 🟢 [🇩🇪 DE] VLESS-ws | src:sub-757c8dc370 · 380ms
   - '🟢 🌀 CYBERPORTAL | White Keys #186 · 395ms'
-  - 🟢 [🌐 XX] VLESS-xhttp | src:igareck-vless-full · 463ms
-  - 🟢 [OpenRay] 🇫🇮FI-29 · 464ms
+  - 🟢 🇫🇷 France Roubaix | ⏱722ms | ⚡941KB/s | @NamazVPN · 419ms
   - 🟢 Notorgames_0 · 467ms
-  - 🟢 [source-claimed] [socket:passed] [🌐 XX] VLESS-ws | src:0xradikal-all | 6ms ·
-    470ms
-  - 🟢 proxy · 485ms
-  - 🟢 [🇩🇪 DE] VLESS-ws | src:barabama-merged · 600ms
   - 🟢 [🇯🇵 JP] VLESS-ws | src:sub-0412351d9b · 639ms
-  - 🟢 [🌐 XX] VLESS-ws | src:sub-fb9fcd487c · 646ms
-  - 🟢 🇺🇸 United States, St Louis (Downtown) | [BL] · 663ms
-  - 🟢 [🇸🇪 SE] VLESS-ws | src:sub-fb9fcd487c · 668ms
   - 🟢 Notorgames_0 · 724ms
-  - 🟢 By EbraSha 🛸 · 731ms
   - 🟢 [🌐 XX] VMess-ws | src:sub-905c42f672 · 732ms
   - 🟢 [🌐 XX] VMess-ws | src:sub-216111b139 · 761ms
-  - 🟢 [🌐 XX] VMess-ws | src:blueknight-sub · 763ms
-  - 🟢 [🇩🇪 DE] VLESS-ws | src:sub-757c8dc370 · 770ms
-  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇰🇿 Казахстан #152 · 773ms'
-  - 🟢 By EbraSha 🚧 · 773ms
-  - 🟢 [🇰🇿] [vm-no-ws] [261220-091849.553] · 781ms
-  - 🟢 By EbraSha 💎 · 790ms
-  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇰🇿 Казахстан #144 · 809ms'
+  - 🟢 [🌐 XX] VLESS-tcp | src:sub-757c8dc370 · 800ms
+  - 🟢 Rose | 🇸🇪 SE | VLESS | 6589 · 806ms
   - 🟢 [🇩🇪 DE] VLESS-ws | src:blueknight-sub · 812ms
-  - 🟢 🇰🇿KZ-38.107.234.57-1177 · 814ms
-  - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 814ms
-  - 🟢 [🌐 XX] VMess-ws | src:sub-905c42f672 · 816ms
-  - 🟢 [🌐 XX] VMess-ws | src:sub-905c42f672 · 822ms
-  - 🟢 By EbraSha 📀 · 822ms
-  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇰🇿 Казахстан #153 · 826ms'
-  - 🟢 By EbraSha ⛓️ · 826ms
-  - 🟢 [🌐 XX] VMess-ws | src:blueknight-sub · 827ms
-  - 🟢 By EbraSha 👾 · 831ms
-  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇰🇿 Казахстан #155 · 833ms'
   - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 837ms
-  - 🟢 [🌐 XX] VMess-ws | src:blueknight-sub · 843ms
-  - 🟢 [source-claimed] [socket:passed] [🇰🇿 KZ] VMess-ws | src:0xradikal-all | 172ms
-    · 846ms
-  - 🟢 [🇰🇿] [vm-no-ws] [261220-091849.496] · 847ms
   - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 852ms
-  - 🟢 [🌐 XX] VMess-ws | src:sub-905c42f672 · 853ms
-  - 🟢 [🌐 XX] VMess-ws | src:blueknight-sub · 857ms
-  - 🟢 🇸🇬 Сингапур | 🔗 Каскад [#РКП] · 870ms
-  - 🟢 [🌐 XX] VMess-ws | src:sub-905c42f672 · 872ms
-  - 🟢 🌐 https://t.me/ConfigsDuke VMESS-XX · 873ms
-  - 🟢 🇽🇽XX(AzadNet.t.me) · 878ms
-  - 🟢 [🌐 XX] VMess-ws | src:sub-905c42f672 · 885ms
-  - 🟢 By EbraSha 🔋 · 888ms
-  - 🟢 By EbraSha 🛜 · 888ms
-  - 🟢 By EbraSha 🦾 · 891ms
-  - 🟢 [🌐 XX] VMess-ws | src:sub-905c42f672 · 892ms
-  - 🟢 By EbraSha 📱 · 903ms
   - 🟢 [🌐 XX] VMess-ws | src:sub-905c42f672 · 927ms
   - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 946ms
-  - 🟢 By EbraSha 🌀 · 956ms
-  - 🟢 By EbraSha 🕶️ · 957ms
-  - 🟢 By EbraSha ⚔️ · 959ms
-  - 🟢 By EbraSha 🧲 · 960ms
   - 🟢 KZ 🇰🇿 | @Raydikalx | A0A8A9 · 963ms
-  - 🟢 🇰🇿KZ-38.107.234.57-1177 · 965ms
-  - 🟢 By EbraSha 🥷 · 965ms
-  - 🟢 By EbraSha 🕷️ · 1003ms
-  - 🟢 KZ 🇰🇿 | @Raydikalx | 3589 · 1009ms
   - 🟢 🇰🇿KZ(AzadNet.t.me) · 1017ms
-  - 🟢 By EbraSha ⚡ · 1022ms
-  - 🟢 KZ 🇰🇿 | @Raydikalx | 3259 · 1024ms
-  - 🟢 🇭🇰 Hong Kong • TG @RE_S_B · 1025ms
-  - 🟢 [🇯🇵 JP] VLESS-ws | src:sub-42245810b7 · 1041ms
-  - 🟢 [source-claimed] [🌐 XX] VLESS-ws | src:0xradikal-all · 1127ms
-  - 🟢 [source-claimed] [🇺🇸 US] VLESS-ws | src:0xradikal-all · 1151ms
-  - 🟢 [source-claimed] [🇺🇸 US] VLESS-ws | src:0xradikal-all · 1152ms
-  - 🟢 [OpenRay] 🇰🇿KZ-34 · 1193ms
-  - 🟢 🇩🇪 Germany • TG @RE_S_B · 1219ms
-  - 🟢 [OpenRay] 🇰🇿KZ-35 · 1296ms
-  - 🟢 @V2ray_Alpha🐣 5 · 1300ms
-  - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 1314ms
-  - 🟢 🇰🇿KZ(AzadNet.t.me) · 1348ms
-  - 🟢 🇰🇿 942 - KZ - VMess/WS - 80 · 1389ms
-  - 🟢 By EbraSha ✨ · 1417ms
-  - 🟢 KZ 🇰🇿 | @Raydikalx | 064060 · 1425ms
-  - 🟢 KZ 🇰🇿 | @Raydikalx | 4269 · 1436ms
+  - '🟢 🌀 CYBERPORTAL | White Keys #519 · 1211ms'
   - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 1439ms
   - 🟢 KZ 🇰🇿 | @Raydikalx | 064060 · 1442ms
-  - 🟢 KZ 🇰🇿 | @Raydikalx | 4265 · 1449ms
-  - 🟢 [OpenRay] 🇫🇮FI-44 · 1461ms
-  - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 1468ms
-  - 🟢 🇰🇿 哈萨克斯坦 (Kazakhstan) 1403 - aceo · 1489ms
-  - 🟢 🇰🇿KZ(AzadNet.t.me) · 1495ms
-  - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 1496ms
-  - 🟢 [🇰🇿 KZ] VMess-ws | src:sub-216111b139 · 1499ms
-  - 🟢 [OpenRay] 🇰🇿KZ-8 · 1499ms
   - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 1553ms
   - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 1563ms
-  - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 1564ms
-  - 🟢 KZ 🇰🇿 | @Raydikalx | A1421A · 1572ms
-  - 🟢 By EbraSha ⌨️ · 1594ms
-  - 🟢 🇰🇿 哈萨克斯坦 | vmess | 06 · 1601ms
   - 🟢 KZ 🇰🇿 | @Raydikalx | AD8D69 · 1619ms
-  - 🟢 [🌐 XX] VMess-ws | src:sub-216111b139 · 1651ms
-  - 🟢 @vasl_bashim · 1675ms
-  - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 1699ms
-  - 🟢 KZ 🇰🇿 | @v2ray_xray_configs | 18bd0 · 1721ms
   - 🟢 𔒰‎ ＳＥＧＡＲＯ · 1741ms
-  - 🟢 [🌐 XX] VMess-ws | src:sub-905c42f672 · 1792ms
-  - 🟢 KZ 🇰🇿 | @Raydikalx | 39C8D4 · 1830ms
   - 🟢 [🌐 XX] VLESS-xhttp | src:sub-0412351d9b · 1865ms
-  - 🟢 [🌐 XX] VMess-ws | src:sub-216111b139 · 1878ms
-  - 🟢 [source-claimed] [🇺🇸 US] VMess-ws | src:0xradikal-all · 1904ms
-  - 🟢 https://t.me/ForceRunVPN-🇰🇿-Almaty-1143ms-Newserverlife LLC · 1961ms
-  - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 1963ms
-  - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 2008ms
-  - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 2039ms
-  - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 2041ms
-  - 🟢 🏴‍☠️@FreakConfig · 2044ms
-  - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 2064ms
-  - 🟢 >>@configV2rayNG · 2146ms
-  - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 2182ms
-  - 🟢 KZ 🇰🇿 | @jojo_config | 5BA69D · 2188ms
-  - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 2234ms
-  - 🟢 🇰🇿 https://t.me/ConfigsDuke VMESS-KZ · 2237ms
-  - 🟢 [🌐 XX] VLESS-xhttp | src:igareck-vless-full · 2389ms
-  - 🟢 @vpnclashfa - 1880 · 2389ms
-  - 🟢 188.114.96.3 - By q31r · 2574ms
-  - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 2574ms
-  - 🟢 [🌐 XX] VLESS-xhttp | src:pasimand-config · 2640ms
+  - 🟢 [🇯🇵 JP] VLESS-ws | src:igareck-vless-full · 2101ms
+  - 🟢 [🌐 XX] VMess-ws | src:igareck-ss-all · 2248ms
+  - 🟢 US 🇺🇸 | @jojo_config | 21FE1C · 2256ms
+  - 🟢 🇽🇽XX(AzadNet.t.me) · 2258ms
+  - 🟢 US 🇺🇸 | @Raydikalx | 21FE1C · 2275ms
+  - 🟢 [🌐 XX] VMess-ws | src:sub-c5924ffe90 · 2433ms
+  - 🟢 🛡️+Белый+список+РФ+#09+•+VLESS+(1818ms) · 2474ms
+  - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 2572ms
   - 🟢 🇦🇪 United Arab Emirates - 200.138.37.191 - By q31r · 2689ms
   - 🟢 Notorgames_0 · 2719ms
   - '🟢 🌀 CYBERPORTAL | White Keys #656 · 2722ms'
-  - '🟢 🇭🇰➜🇳🇱 GidroksiFree #32 | 🔗Каскад | 🔴WIFI | 1776ms | ↓0.0Mbps · 2739ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #653 · 2741ms'
   - 🟢 US 🇺🇸 | @Raydikalx | C6BB00 · 3091ms
-  - 🟢 [OpenRay] 🌐XX-502 · 3175ms
-  - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 3307ms
-  - 🟢 CA 🇨🇦 | @Raydikalx | 168CD7 · 3400ms
-  - 🟢 🌐 https://t.me/ConfigsDuke VMESS-XX · 4842ms
-  - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 4844ms
-  - 🟢 >>@configV2rayNG · 4869ms
+  - 🟢 [source-claimed] [🇦🇪 AE] VLESS-ws | src:0xradikal-all · 3516ms
+  - 🟢 [🇦🇪 AE] VLESS-ws | src:barabama-merged · 3517ms
+  - '🟢 🌀 CYBERPORTAL | White Keys #685 · 3520ms'
+  - '🟢 🌀 CYBERPORTAL | White Keys #293 · 3528ms'
+  - 🟢 [🇺🇸 US] VMess-ws | src:barabama-merged · 4237ms
+  - 🟢 US 🇺🇸 | @Raydikalx | 68D797 · 4485ms
+  - 🟢 @fastkanfig | سرور 10 · 4508ms
 rules:
 - MATCH,🚀 Proxy
