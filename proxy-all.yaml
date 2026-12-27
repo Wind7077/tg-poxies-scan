@@ -4,20 +4,23 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: 🟢 [🇨🇦 CA] VLESS-ws | src:sub-1df06b94c6 · 241ms
+- name: '🟢 🇧🇷 [VL] Бразилия #9279 | РосТуннель t.me/rjsxrd · 121ms'
   type: vless
-  server: 148.113.196.75
-  port: 8443
-  uuid: 08f96221-9b7b-4e6f-8ffe-aee8b9c9b504
+  server: 104.19.173.68
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   network: ws
   udp: true
   tls: true
-  server-name: ov-canada1.09vpn.com
-  skip-cert-verify: true
+  server-name: xx.jimobenpao.com
+  alpn:
+  - http/1.1
   ws-opts:
-    path: /vless/
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
   client-fingerprint: chrome
-- name: '🟢 🌀 CYBERPORTAL | White Keys #1082 t.me/rjsxrd · 336ms'
+- name: 🟢 🇸🇬 · 132ms
   type: vless
   server: 104.17.136.107
   port: 443
@@ -33,6 +36,84 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
+- name: '🟢 🇲🇽 [VL] Мексика #7976 | РосТуннель t.me/rjsxrd · 133ms'
+  type: vless
+  server: 104.18.94.238
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  network: ws
+  udp: true
+  tls: true
+  server-name: xx.jimobenpao.com
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: '🟢 Channel id: @ShadowProxy66-219 🇩🇪 🇯🇵 🇸🇬 🇺🇸 · 154ms'
+  type: vless
+  server: www.pcmag.com
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  network: ws
+  udp: true
+  tls: true
+  server-name: xx.jimobenpao.com
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🟢 [🇨🇦 CA] VLESS-ws | src:sub-1df06b94c6 · 241ms
+  type: vless
+  server: 148.113.196.75
+  port: 8443
+  uuid: 08f96221-9b7b-4e6f-8ffe-aee8b9c9b504
+  network: ws
+  udp: true
+  tls: true
+  server-name: ov-canada1.09vpn.com
+  skip-cert-verify: true
+  ws-opts:
+    path: /vless/
+  client-fingerprint: chrome
+- name: 🟢 [🌐 XX] VLESS-ws | src:sub-ea35dcb436 · 284ms
+  type: vless
+  server: 148.113.196.75
+  port: 8443
+  uuid: 08f96221-9b7b-4e6f-8ffe-aee8b9c9b504
+  network: ws
+  udp: true
+  tls: true
+  server-name: www.speedtest.com
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  ws-opts:
+    path: /vless/
+- name: 🟢 [🇦🇺 AU] VLESS-ws | src:heliataromi-confighub-mixed · 511ms
+  type: vless
+  server: 203.57.51.177
+  port: 8443
+  uuid: cc6d1712-d08a-4462-b468-772f3aa772d9
+  network: ws
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: 203.57.51.177
+- name: 🟢 [🇦🇺 AU] VLESS-ws | src:whitedns-base64 · 512ms
+  type: vless
+  server: 203.57.51.177
+  port: 8443
+  uuid: cc6d1712-d08a-4462-b468-772f3aa772d9
+  network: ws
+  udp: true
+  ws-opts:
+    path: /
 - name: 🟢 [🇦🇺 AU] VLESS-ws | src:automergepublicnodes-list · 630ms
   type: vless
   server: 203.57.51.177
@@ -44,35 +125,6 @@ proxies:
     path: /
     headers:
       Host: 203.57.51.177
-- name: '🟢 0149 | 🇦🇺 Australia | VLESS | 📺 YT | TG: @YoutubeUnBlockRu · 631ms'
-  type: vless
-  server: 203.57.51.177
-  port: 8443
-  uuid: cc6d1712-d08a-4462-b468-772f3aa772d9
-  network: ws
-  udp: true
-  ws-opts:
-    path: /
-- name: 🟢 🇦🇺 | @WhiteDNS | AU19|1.3MB/s|DNSOK|GPT⁺-AU · 632ms
-  type: vless
-  server: 203.57.51.177
-  port: 8443
-  uuid: cc6d1712-d08a-4462-b468-772f3aa772d9
-  network: ws
-  udp: true
-  ws-opts:
-    path: /
-    headers:
-      Host: 203.57.51.177
-- name: 🟢 🇦🇺 | @WhiteDNS | AU15|1.2MB/s|DNSOK|GPT⁺-AU · 635ms
-  type: vless
-  server: 203.57.51.177
-  port: 8443
-  uuid: cc6d1712-d08a-4462-b468-772f3aa772d9
-  network: ws
-  udp: true
-  ws-opts:
-    path: /
 - name: '🟢 🌀 CYBERPORTAL | White Keys #386 t.me/rjsxrd · 674ms'
   type: vless
   server: 188.114.99.137
@@ -181,22 +233,121 @@ proxies:
     path: /put
     headers:
       Host: ds6fb3q8fg3nh.cloudfront.net
-- name: '🟢 🇲🇽 [VL] Мексика #10596 | РосТуннель t.me/rjsxrd · 3365ms'
+- name: 🟢 [🇩🇪 DE] VLESS-ws | src:sub-757c8dc370 · 1957ms
   type: vless
-  server: 104.18.94.238
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  server: 104.24.0.1
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
   network: ws
   udp: true
-  tls: true
-  server-name: xx.jimobenpao.com
-  client-fingerprint: chrome
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 2057ms
+  type: vless
+  server: 104.24.0.1
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  udp: true
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: 🟢 🌐 https://t.me/ConfigsDuke VLESS-XX · 2060ms
+  type: vless
+  server: 104.24.0.1
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  udp: true
   alpn:
   - http/1.1
   ws-opts:
-    path: /
+    path: /rain1226
     headers:
-      Host: xx.jimobenpao.com
+      Host: eu02.123450908.xyz
+- name: 🟢 [OpenRay] 🌐XX-688 · 3169ms
+  type: vmess
+  server: 172.67.161.144
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  udp: true
+  server-name: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+  client-fingerprint: chrome
+- name: 🟢 🌐 VMESS-WS-TLS | 172.67.161.144:8443 | AUTH:6300ms · 3171ms
+  type: vmess
+  server: 172.67.161.144
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  udp: true
+  server-name: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+  client-fingerprint: chrome
+- name: 🟢 [🇺🇸 US] VMess-ws | src:barry-far-all · 3172ms
+  type: vmess
+  server: 172.67.161.144
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  udp: true
+  server-name: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+  client-fingerprint: chrome
+- name: 🟢 🇺🇸251517 | ⚡️Telegram = t.me/SOSkeyNET · 3503ms
+  type: vmess
+  server: 172.67.161.144
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  udp: true
+  server-name: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+  client-fingerprint: chrome
+- name: 🟢 [🌐 XX] VMess-ws | src:igareck-ss-all · 3716ms
+  type: vmess
+  server: 172.67.161.144
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  udp: true
+  server-name: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+  client-fingerprint: chrome
 - name: 🟢 [🌐 XX] VMess-ws | src:igareck-ss-all · 3792ms
   type: vmess
   server: 172.67.161.144
@@ -213,7 +364,7 @@ proxies:
     headers:
       Host: v2ray1.dozapp.xyz
   client-fingerprint: chrome
-- name: 🟢 [OpenRay] 🌐XX-643 · 3793ms
+- name: '🟢 0765 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu · 3804ms'
   type: vmess
   server: 172.67.161.144
   port: 8443
@@ -246,22 +397,6 @@ proxies:
       Host: v2ray1.dozapp.xyz
   client-fingerprint: chrome
 - name: 🟢 🇺🇸251517 | ⚡️Telegram = @GalaxyMVPN · 3999ms
-  type: vmess
-  server: 172.67.161.144
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
-- name: 🟢 🇺🇸 United States, St Louis (Downtown) | [BL] · 4052ms
   type: vmess
   server: 172.67.161.144
   port: 8443
@@ -373,22 +508,6 @@ proxies:
     headers:
       Host: v2ray1.dozapp.xyz
   client-fingerprint: chrome
-- name: '🟢 Channel id: @ShadowProxy66-606 🇺🇸 · 4096ms'
-  type: vmess
-  server: 172.67.161.144
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
 - name: 🟢 >>@configV2rayNG · 4215ms
   type: vmess
   server: 172.67.161.144
@@ -405,6 +524,28 @@ proxies:
     headers:
       Host: v2ray1.dozapp.xyz
   client-fingerprint: chrome
+- name: 🟢 [🇩🇪 DE] VLESS-ws | src:sub-757c8dc370 · 4223ms
+  type: vless
+  server: 104.19.45.195
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  udp: true
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: 🟢 [🇩🇪 DE] VLESS-ws | src:sub-757c8dc370 · 4224ms
+  type: vless
+  server: 104.19.45.195
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  udp: true
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
 - name: 🟢 >>@configV2rayNG · 4224ms
   type: vmess
   server: 172.67.161.144
@@ -421,6 +562,17 @@ proxies:
     headers:
       Host: v2ray1.dozapp.xyz
   client-fingerprint: chrome
+- name: 🟢 🌐 https://t.me/ConfigsDuke VLESS-XX · 4225ms
+  type: vless
+  server: 104.19.45.195
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  udp: true
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
 - name: 🟢 🌐 https://t.me/ConfigsDuke VMESS-XX · 4235ms
   type: vmess
   server: 172.67.161.144
@@ -454,22 +606,6 @@ proxies:
       Host: v2ray1.dozapp.xyz
   client-fingerprint: chrome
 - name: 🟢 🇺🇸 USA | VMESS | WS • TLS 91 · 4280ms
-  type: vmess
-  server: 172.67.161.144
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
-- name: 🟢 🇺🇸251517 | ⚡️Telegram = t.me/SOSkeyNET · 4286ms
   type: vmess
   server: 172.67.161.144
   port: 8443
@@ -613,71 +749,7 @@ proxies:
     headers:
       Host: v2ray1.dozapp.xyz
   client-fingerprint: chrome
-- name: 🟢 🌐 https://t.me/ConfigsDuke VMESS-XX · 4519ms
-  type: vmess
-  server: 172.67.161.144
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
-- name: 🟢 ZikkOVpnBot | نامحدود ماهی ۲۰۰ت · 4562ms
-  type: vmess
-  server: 172.67.161.144
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
-- name: 🟢 🇺🇸 United States of America • 5379.2ms • mrdevmohamed · 4579ms
-  type: vmess
-  server: 172.67.161.144
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
-- name: '🟢 0708 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu · 4615ms'
-  type: vmess
-  server: 172.67.161.144
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
-- name: 🟢 🇺🇸 United States, St Louis (Downtown) | [BL] · 4635ms
+- name: 🟢 𔒰‎ ＳＥＧＡＲＯ · 4540ms
   type: vmess
   server: 172.67.161.144
   port: 8443
@@ -709,39 +781,7 @@ proxies:
     headers:
       Host: v2ray1.dozapp.xyz
   client-fingerprint: chrome
-- name: 🟢 @vpnclashfa - 4781 · 4637ms
-  type: vmess
-  server: 172.67.161.144
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
 - name: 🟢 US 🇺🇸 | @Raydikalx | E5ABBA · 4788ms
-  type: vmess
-  server: 172.67.161.144
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
-- name: 🟢 🇺🇸 United States, St Louis (Downtown) | [BL] · 4803ms
   type: vmess
   server: 172.67.161.144
   port: 8443
@@ -761,12 +801,15 @@ proxy-groups:
 - name: ♻️ Auto
   type: url-test
   proxies:
+  - '🟢 🇧🇷 [VL] Бразилия #9279 | РосТуннель t.me/rjsxrd · 121ms'
+  - 🟢 🇸🇬 · 132ms
+  - '🟢 🇲🇽 [VL] Мексика #7976 | РосТуннель t.me/rjsxrd · 133ms'
+  - '🟢 Channel id: @ShadowProxy66-219 🇩🇪 🇯🇵 🇸🇬 🇺🇸 · 154ms'
   - 🟢 [🇨🇦 CA] VLESS-ws | src:sub-1df06b94c6 · 241ms
-  - '🟢 🌀 CYBERPORTAL | White Keys #1082 t.me/rjsxrd · 336ms'
+  - 🟢 [🌐 XX] VLESS-ws | src:sub-ea35dcb436 · 284ms
+  - 🟢 [🇦🇺 AU] VLESS-ws | src:heliataromi-confighub-mixed · 511ms
+  - 🟢 [🇦🇺 AU] VLESS-ws | src:whitedns-base64 · 512ms
   - 🟢 [🇦🇺 AU] VLESS-ws | src:automergepublicnodes-list · 630ms
-  - '🟢 0149 | 🇦🇺 Australia | VLESS | 📺 YT | TG: @YoutubeUnBlockRu · 631ms'
-  - 🟢 🇦🇺 | @WhiteDNS | AU19|1.3MB/s|DNSOK|GPT⁺-AU · 632ms
-  - 🟢 🇦🇺 | @WhiteDNS | AU15|1.2MB/s|DNSOK|GPT⁺-AU · 635ms
   - '🟢 🌀 CYBERPORTAL | White Keys #386 t.me/rjsxrd · 674ms'
   - 🟢 [🌐 XX] VLESS-ws | src:heliataromi-confighub-mixed · 727ms
   - 🟢 🇩🇪 | @WhiteDNS | DE802|6.4MB/s|DNSOK|GPT⁺-DE · 747ms
@@ -775,25 +818,32 @@ proxy-groups:
   - '🟢 🌀 CYBERPORTAL | White Keys #1887 · 1012ms'
   - 🟢 🇺🇸 United States - 18.238.217.109 - By q31r · 1156ms
   - 🟢 [🌐 XX] VLESS-ws | src:sub-f8cf64fbe7 · 1266ms
-  - '🟢 🇲🇽 [VL] Мексика #10596 | РосТуннель t.me/rjsxrd · 3365ms'
+  - 🟢 [🇩🇪 DE] VLESS-ws | src:sub-757c8dc370 · 1957ms
+  - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 2057ms
+  - 🟢 🌐 https://t.me/ConfigsDuke VLESS-XX · 2060ms
+  - 🟢 [OpenRay] 🌐XX-688 · 3169ms
+  - 🟢 🌐 VMESS-WS-TLS | 172.67.161.144:8443 | AUTH:6300ms · 3171ms
+  - 🟢 [🇺🇸 US] VMess-ws | src:barry-far-all · 3172ms
+  - 🟢 🇺🇸251517 | ⚡️Telegram = t.me/SOSkeyNET · 3503ms
+  - 🟢 [🌐 XX] VMess-ws | src:igareck-ss-all · 3716ms
   - 🟢 [🌐 XX] VMess-ws | src:igareck-ss-all · 3792ms
-  - 🟢 [OpenRay] 🌐XX-643 · 3793ms
+  - '🟢 0765 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu · 3804ms'
   - 🟢 🇽🇽XX(AzadNet.t.me) · 3986ms
   - 🟢 🇺🇸251517 | ⚡️Telegram = @GalaxyMVPN · 3999ms
-  - 🟢 🇺🇸 United States, St Louis (Downtown) | [BL] · 4052ms
   - 🟢 [🌐 XX] VMess-ws | src:blueknight-sub · 4053ms
   - 🟢 [🌐 XX] VMess-ws | src:solispirit-all · 4055ms
   - 🟢 [🌐 XX] VMess-ws | src:sub-c5924ffe90 · 4065ms
   - 🟢 US 🇺🇸 | @jojo_config | E5ABBA · 4080ms
   - 🟢 [🇺🇸 US] VMess-ws | src:0xradikal-all · 4085ms
   - 🟢 ConfigV2RayNG · 4090ms
-  - '🟢 Channel id: @ShadowProxy66-606 🇺🇸 · 4096ms'
   - 🟢 >>@configV2rayNG · 4215ms
+  - 🟢 [🇩🇪 DE] VLESS-ws | src:sub-757c8dc370 · 4223ms
+  - 🟢 [🇩🇪 DE] VLESS-ws | src:sub-757c8dc370 · 4224ms
   - 🟢 >>@configV2rayNG · 4224ms
+  - 🟢 🌐 https://t.me/ConfigsDuke VLESS-XX · 4225ms
   - 🟢 🌐 https://t.me/ConfigsDuke VMESS-XX · 4235ms
   - 🟢 🇽🇽XX(AzadNet.t.me) · 4272ms
   - 🟢 🇺🇸 USA | VMESS | WS • TLS 91 · 4280ms
-  - 🟢 🇺🇸251517 | ⚡️Telegram = t.me/SOSkeyNET · 4286ms
   - 🟢 نتورلد تو تلگرام جستجو کنید · 4288ms
   - 🟢 🇺🇸251517 | ⚡️Telegram = t.me/SOSkeyNET · 4291ms
   - 🟢 4Nika-278f59cf10 · 4300ms
@@ -802,15 +852,9 @@ proxy-groups:
   - 🟢 [🌐 XX] VMess-ws | src:igareck-ss-all · 4345ms
   - 🟢 [🌐 XX] VMess-ws | src:sub-216111b139 · 4361ms
   - 🟢 >>@v2nodes · 4364ms
-  - 🟢 🌐 https://t.me/ConfigsDuke VMESS-XX · 4519ms
-  - 🟢 ZikkOVpnBot | نامحدود ماهی ۲۰۰ت · 4562ms
-  - 🟢 🇺🇸 United States of America • 5379.2ms • mrdevmohamed · 4579ms
-  - '🟢 0708 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu · 4615ms'
-  - 🟢 🇺🇸 United States, St Louis (Downtown) | [BL] · 4635ms
+  - 🟢 𔒰‎ ＳＥＧＡＲＯ · 4540ms
   - 🟢 US 🇺🇸 | @Raydikalx | E5ABBA · 4636ms
-  - 🟢 @vpnclashfa - 4781 · 4637ms
   - 🟢 US 🇺🇸 | @Raydikalx | E5ABBA · 4788ms
-  - 🟢 🇺🇸 United States, St Louis (Downtown) | [BL] · 4803ms
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -818,12 +862,15 @@ proxy-groups:
   type: select
   proxies:
   - ♻️ Auto
+  - '🟢 🇧🇷 [VL] Бразилия #9279 | РосТуннель t.me/rjsxrd · 121ms'
+  - 🟢 🇸🇬 · 132ms
+  - '🟢 🇲🇽 [VL] Мексика #7976 | РосТуннель t.me/rjsxrd · 133ms'
+  - '🟢 Channel id: @ShadowProxy66-219 🇩🇪 🇯🇵 🇸🇬 🇺🇸 · 154ms'
   - 🟢 [🇨🇦 CA] VLESS-ws | src:sub-1df06b94c6 · 241ms
-  - '🟢 🌀 CYBERPORTAL | White Keys #1082 t.me/rjsxrd · 336ms'
+  - 🟢 [🌐 XX] VLESS-ws | src:sub-ea35dcb436 · 284ms
+  - 🟢 [🇦🇺 AU] VLESS-ws | src:heliataromi-confighub-mixed · 511ms
+  - 🟢 [🇦🇺 AU] VLESS-ws | src:whitedns-base64 · 512ms
   - 🟢 [🇦🇺 AU] VLESS-ws | src:automergepublicnodes-list · 630ms
-  - '🟢 0149 | 🇦🇺 Australia | VLESS | 📺 YT | TG: @YoutubeUnBlockRu · 631ms'
-  - 🟢 🇦🇺 | @WhiteDNS | AU19|1.3MB/s|DNSOK|GPT⁺-AU · 632ms
-  - 🟢 🇦🇺 | @WhiteDNS | AU15|1.2MB/s|DNSOK|GPT⁺-AU · 635ms
   - '🟢 🌀 CYBERPORTAL | White Keys #386 t.me/rjsxrd · 674ms'
   - 🟢 [🌐 XX] VLESS-ws | src:heliataromi-confighub-mixed · 727ms
   - 🟢 🇩🇪 | @WhiteDNS | DE802|6.4MB/s|DNSOK|GPT⁺-DE · 747ms
@@ -832,25 +879,32 @@ proxy-groups:
   - '🟢 🌀 CYBERPORTAL | White Keys #1887 · 1012ms'
   - 🟢 🇺🇸 United States - 18.238.217.109 - By q31r · 1156ms
   - 🟢 [🌐 XX] VLESS-ws | src:sub-f8cf64fbe7 · 1266ms
-  - '🟢 🇲🇽 [VL] Мексика #10596 | РосТуннель t.me/rjsxrd · 3365ms'
+  - 🟢 [🇩🇪 DE] VLESS-ws | src:sub-757c8dc370 · 1957ms
+  - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 2057ms
+  - 🟢 🌐 https://t.me/ConfigsDuke VLESS-XX · 2060ms
+  - 🟢 [OpenRay] 🌐XX-688 · 3169ms
+  - 🟢 🌐 VMESS-WS-TLS | 172.67.161.144:8443 | AUTH:6300ms · 3171ms
+  - 🟢 [🇺🇸 US] VMess-ws | src:barry-far-all · 3172ms
+  - 🟢 🇺🇸251517 | ⚡️Telegram = t.me/SOSkeyNET · 3503ms
+  - 🟢 [🌐 XX] VMess-ws | src:igareck-ss-all · 3716ms
   - 🟢 [🌐 XX] VMess-ws | src:igareck-ss-all · 3792ms
-  - 🟢 [OpenRay] 🌐XX-643 · 3793ms
+  - '🟢 0765 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu · 3804ms'
   - 🟢 🇽🇽XX(AzadNet.t.me) · 3986ms
   - 🟢 🇺🇸251517 | ⚡️Telegram = @GalaxyMVPN · 3999ms
-  - 🟢 🇺🇸 United States, St Louis (Downtown) | [BL] · 4052ms
   - 🟢 [🌐 XX] VMess-ws | src:blueknight-sub · 4053ms
   - 🟢 [🌐 XX] VMess-ws | src:solispirit-all · 4055ms
   - 🟢 [🌐 XX] VMess-ws | src:sub-c5924ffe90 · 4065ms
   - 🟢 US 🇺🇸 | @jojo_config | E5ABBA · 4080ms
   - 🟢 [🇺🇸 US] VMess-ws | src:0xradikal-all · 4085ms
   - 🟢 ConfigV2RayNG · 4090ms
-  - '🟢 Channel id: @ShadowProxy66-606 🇺🇸 · 4096ms'
   - 🟢 >>@configV2rayNG · 4215ms
+  - 🟢 [🇩🇪 DE] VLESS-ws | src:sub-757c8dc370 · 4223ms
+  - 🟢 [🇩🇪 DE] VLESS-ws | src:sub-757c8dc370 · 4224ms
   - 🟢 >>@configV2rayNG · 4224ms
+  - 🟢 🌐 https://t.me/ConfigsDuke VLESS-XX · 4225ms
   - 🟢 🌐 https://t.me/ConfigsDuke VMESS-XX · 4235ms
   - 🟢 🇽🇽XX(AzadNet.t.me) · 4272ms
   - 🟢 🇺🇸 USA | VMESS | WS • TLS 91 · 4280ms
-  - 🟢 🇺🇸251517 | ⚡️Telegram = t.me/SOSkeyNET · 4286ms
   - 🟢 نتورلد تو تلگرام جستجو کنید · 4288ms
   - 🟢 🇺🇸251517 | ⚡️Telegram = t.me/SOSkeyNET · 4291ms
   - 🟢 4Nika-278f59cf10 · 4300ms
@@ -859,14 +913,8 @@ proxy-groups:
   - 🟢 [🌐 XX] VMess-ws | src:igareck-ss-all · 4345ms
   - 🟢 [🌐 XX] VMess-ws | src:sub-216111b139 · 4361ms
   - 🟢 >>@v2nodes · 4364ms
-  - 🟢 🌐 https://t.me/ConfigsDuke VMESS-XX · 4519ms
-  - 🟢 ZikkOVpnBot | نامحدود ماهی ۲۰۰ت · 4562ms
-  - 🟢 🇺🇸 United States of America • 5379.2ms • mrdevmohamed · 4579ms
-  - '🟢 0708 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu · 4615ms'
-  - 🟢 🇺🇸 United States, St Louis (Downtown) | [BL] · 4635ms
+  - 🟢 𔒰‎ ＳＥＧＡＲＯ · 4540ms
   - 🟢 US 🇺🇸 | @Raydikalx | E5ABBA · 4636ms
-  - 🟢 @vpnclashfa - 4781 · 4637ms
   - 🟢 US 🇺🇸 | @Raydikalx | E5ABBA · 4788ms
-  - 🟢 🇺🇸 United States, St Louis (Downtown) | [BL] · 4803ms
 rules:
 - MATCH,🚀 Proxy
