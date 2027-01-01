@@ -4,20 +4,6 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 37ms
-  type: vless
-  server: 172.64.229.3
-  port: 2053
-  uuid: 24916ad0-847d-4522-9e17-f4347dee57fd
-  network: ws
-  udp: true
-  tls: true
-  server-name: kv.074167.xyz
-  client-fingerprint: random
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: kv.074167.xyz
 - name: 🟢 VLESS-104.19.47.188 · 41ms
   type: vless
   server: 104.19.47.188
@@ -33,34 +19,6 @@ proxies:
     headers:
       Host: go.iranfree.de5.net
   client-fingerprint: chrome
-- name: 🟢 [🌐 XX] VLESS-ws | src:sub-4dea008b8e · 44ms
-  type: vless
-  server: 104.19.47.188
-  port: 8443
-  uuid: 56e4896e-90a9-4fe0-8480-90d3d68b9928
-  network: ws
-  udp: true
-  tls: true
-  server-name: go.iranfree.de5.net
-  client-fingerprint: firefox
-  ws-opts:
-    path: /
-    headers:
-      Host: go.iranfree.de5.net
-- name: 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 46ms
-  type: vless
-  server: 172.67.67.118
-  port: 2083
-  uuid: 24916ad0-847d-4522-9e17-f4347dee57fd
-  network: ws
-  udp: true
-  tls: true
-  server-name: kv.074167.xyz
-  client-fingerprint: random
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: kv.074167.xyz
 - name: 🟢 4Jadi-4601525d92 · 49ms
   type: vless
   server: 104.25.140.242
@@ -103,20 +61,6 @@ proxies:
     path: /ef76a487a3a6a1fb?ed=2560
     headers:
       Host: micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev
-- name: 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 54ms
-  type: vless
-  server: 172.64.152.9
-  port: 2096
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  network: ws
-  udp: true
-  tls: true
-  server-name: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
 - name: 🟢 4Nika-c414bf41b5 · 54ms
   type: vless
   server: 172.67.235.78
@@ -131,20 +75,6 @@ proxies:
     path: /1e0b190b5bbf9d36?ed=2560
     headers:
       Host: web-flow-263808-gw.poryya22o.workers.dev
-- name: 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 57ms
-  type: vless
-  server: 172.67.67.182
-  port: 2083
-  uuid: 24916ad0-847d-4522-9e17-f4347dee57fd
-  network: ws
-  udp: true
-  tls: true
-  server-name: kv.074167.xyz
-  client-fingerprint: random
-  ws-opts:
-    path: /
-    headers:
-      Host: kv.074167.xyz
 - name: 🟢 🇺🇸US_3100|2.4MB/s|B004-260618 [b0ae46d0f41d] · 59ms
   type: vless
   server: 172.64.152.9
@@ -173,34 +103,6 @@ proxies:
     path: /?ed
     headers:
       Host: powered-by-surena.configfarsi695fce27aa549.workers.dev
-- name: 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 63ms
-  type: vless
-  server: 172.64.152.87
-  port: 443
-  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
-  network: ws
-  udp: true
-  tls: true
-  server-name: powered-by-surena.configfarsi695fce27aa549.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /?ed
-    headers:
-      Host: powered-by-surena.configfarsi695fce27aa549.workers.dev
-- name: 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 64ms
-  type: vless
-  server: 104.17.44.17
-  port: 443
-  uuid: d37a75db-76b6-4db8-b213-0d5b044d138d
-  network: ws
-  udp: true
-  tls: true
-  server-name: top-e4s.pages.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /fp=unsafe
-    headers:
-      Host: top-e4s.pages.dev
 - name: 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 65ms
   type: vless
   server: 172.67.72.129
@@ -215,34 +117,6 @@ proxies:
     path: /
     headers:
       Host: cc20i5h7zc50yf204nto2kaw6dw6pn7l.pages.dev
-- name: 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 66ms
-  type: vless
-  server: 172.64.150.235
-  port: 443
-  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
-  network: ws
-  udp: true
-  tls: true
-  server-name: powered-by-surena.configfarsi695fce27aa549.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /?ed
-    headers:
-      Host: powered-by-surena.configfarsi695fce27aa549.workers.dev
-- name: 🟢 🌐 Anycast-IP | 🇨🇦 🇮🇶 🇯🇵 🇸🇪 | [BL] · 67ms
-  type: vless
-  server: 172.66.129.144
-  port: 2053
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  network: ws
-  udp: true
-  tls: true
-  server-name: hhh-73a.pages.dev
-  ws-opts:
-    path: /items/proxyip=proxyip.jp.cmliussss.net?ed=2560
-    headers:
-      Host: hhh-73a.pages.dev
-  client-fingerprint: chrome
 - name: 🟢 🇺🇸US_3106|2.7MB/s|B004-260618 [b66ad58c4bfb] · 68ms
   type: vless
   server: 172.66.129.144
@@ -258,20 +132,6 @@ proxies:
     headers:
       Host: hhh-73a.pages.dev
 - name: 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 68ms
-  type: vless
-  server: 172.66.129.144
-  port: 2053
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  network: ws
-  udp: true
-  tls: true
-  server-name: hhh-73a.pages.dev
-  ws-opts:
-    path: /items/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560fp=chrome
-    headers:
-      Host: hhh-73a.pages.dev
-  client-fingerprint: chrome
-- name: '🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 68ms #2'
   type: vless
   server: 172.67.235.78
   port: 443
@@ -299,38 +159,6 @@ proxies:
     path: /
     headers:
       Host: mohammad38526.pages.dev
-- name: 🟢 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮 | [BL] · 68ms
-  type: vless
-  server: 104.25.140.242
-  port: 443
-  uuid: ccf77c73-e06f-4bca-8fa7-08806ada8360
-  network: ws
-  udp: true
-  tls: true
-  server-name: micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /ef76a487a3a6a1fb
-    headers:
-      Host: micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev
-    max-early-data: 2560
-    early-data-header-name: Sec-WebSocket-Protocol
-- name: 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 69ms
-  type: vless
-  server: 104.19.149.171
-  port: 2096
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  network: ws
-  udp: true
-  tls: true
-  server-name: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
 - name: 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 71ms
   type: vless
   server: 104.19.47.188
@@ -345,106 +173,6 @@ proxies:
     path: /
     headers:
       Host: go.iranfree.de5.net
-- name: 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 73ms
-  type: vless
-  server: 172.64.152.209
-  port: 443
-  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
-  network: ws
-  udp: true
-  tls: true
-  server-name: vp58.cc.cd
-  client-fingerprint: chrome
-  ws-opts:
-    path: /Telegram馃嚚馃嚦+@VPNine1
-    headers:
-      Host: vp58.cc.cd
-- name: 🟢 🌐 Anycast-IP | 🇨🇦 🇮🇶 🇯🇵 🇸🇪 | [BL] · 73ms
-  type: vless
-  server: 172.66.129.144
-  port: 2053
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  network: ws
-  udp: true
-  tls: true
-  server-name: hhh-73a.pages.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /items/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-    headers:
-      Host: hhh-73a.pages.dev
-- name: 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 75ms
-  type: vless
-  server: 172.67.130.187
-  port: 2053
-  uuid: 2b8738de-1af5-4267-b101-c05707769ed4
-  network: ws
-  udp: true
-  tls: true
-  server-name: fans.liverpool.qzz.io
-  client-fingerprint: chrome
-  ws-opts:
-    path: /eyJqdW5rIjoiZXlpMnFWRURmWkp5ZCIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
-    headers:
-      Host: fans.liverpool.qzz.io
-- name: 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 75ms
-  type: vless
-  server: 162.159.236.48
-  port: 2083
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  network: ws
-  udp: true
-  tls: true
-  server-name: 162.159.236.48
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
-- name: '🟢 🇨🇳 [VL] Китай #1426 | РосТуннель t.me/rjsxrd · 76ms'
-  type: vless
-  server: 172.67.235.78
-  port: 443
-  uuid: 775c9d67-2ef3-47e8-8e23-656b68333da8
-  network: ws
-  udp: true
-  tls: true
-  server-name: web-flow-263808-gw.poryya22o.workers.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /1e0b190b5bbf9d36
-    headers:
-      Host: web-flow-263808-gw.poryya22o.workers.dev
-- name: 🟢 [🌐 XX] VLESS-ws | src:sub-4dea008b8e · 78ms
-  type: vless
-  server: 172.64.152.209
-  port: 2053
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  network: ws
-  udp: true
-  tls: true
-  server-name: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
-- name: 🟢 [🌐 XX] VLESS-ws | src:sub-1df06b94c6 · 79ms
-  type: vless
-  server: 172.67.130.187
-  port: 2053
-  uuid: 2b8738de-1af5-4267-b101-c05707769ed4
-  network: ws
-  udp: true
-  tls: true
-  server-name: FaNs.livErpoOl.qZZ.io
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /eyJqdW5rIjoiZXlpMnFWRURmWkp5ZCIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
-    headers:
-      Host: fans.liverpool.qzz.io
 - name: 🟢 🇺🇸 United States - 172.66.1.12 - By q31r · 79ms
   type: vless
   server: 172.66.1.12
@@ -459,20 +187,6 @@ proxies:
     path: /
     headers:
       Host: vp21.cc.cd
-- name: 🟢 4Nika-a316792b94 · 79ms
-  type: vless
-  server: 104.17.129.74
-  port: 2096
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  network: ws
-  udp: true
-  tls: true
-  server-name: mohammad38526.pages.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: mohammad38526.pages.dev
 - name: 🟢 CA 🇨🇦 | @Raydikalx | 74F899 · 82ms
   type: vless
   server: 104.19.34.35
@@ -487,34 +201,6 @@ proxies:
     path: /edu/zh/page
     headers:
       Host: d39333476.pages.dev
-- name: 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 83ms
-  type: vless
-  server: 172.66.1.12
-  port: 2053
-  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
-  network: ws
-  udp: true
-  tls: true
-  server-name: vp21.cc.cd
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: vp21.cc.cd
-- name: 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 85ms
-  type: vless
-  server: 172.66.1.12
-  port: 2053
-  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
-  network: ws
-  udp: true
-  tls: true
-  server-name: vp21.cc.cd
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: vp21.cc.cd
 - name: '🟢 🇸🇬 新加坡 | SGP #2 · 87ms'
   type: vless
   server: 172.64.153.187
@@ -529,36 +215,6 @@ proxies:
     path: /
     headers:
       Host: dfdgxdf.pages.dev
-- name: '🟢 🇸🇪 [VL] Швеция #1240 | РосТуннель t.me/rjsxrd · 88ms'
-  type: vless
-  server: 188.114.98.5
-  port: 443
-  uuid: c3647117-baf4-4072-a872-fc762fc24ec9
-  network: ws
-  udp: true
-  tls: true
-  server-name: cdn-edge-2fba99-gw.eng-ops-7084b7.workers.dev
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /9ea36182644d0f1f
-    headers:
-      Host: cdn-edge-2fba99-gw.eng-ops-7084b7.workers.dev
-- name: 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 88ms
-  type: vless
-  server: 172.67.251.198
-  port: 2096
-  uuid: 40a6146d-c4e3-4e2d-87e4-ab5ad161ecce
-  network: ws
-  udp: true
-  tls: true
-  server-name: shshjsidi.pages.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: shshjsidi.pages.dev
 - name: 🟢 🇺🇸US_3123|3.2MB/s|B004-260618 [d8bbfd89e911] · 92ms
   type: vless
   server: 104.17.129.74
@@ -587,20 +243,6 @@ proxies:
     headers:
       Host: top-e4s.pages.dev
   client-fingerprint: chrome
-- name: '🟢 🇺🇸 [VL] США #9822 | РосТуннель t.me/rjsxrd · 102ms'
-  type: vless
-  server: 104.16.4.179
-  port: 2053
-  uuid: 0b99b2cb-feb2-4e04-8d19-c3dd63aa2421
-  network: ws
-  udp: true
-  tls: true
-  server-name: subgift-cst.pages.dev
-  client-fingerprint: firefox
-  ws-opts:
-    path: /t.me-SubGift
-    headers:
-      Host: subgift-cst.pages.dev
 - name: 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 104ms
   type: vless
   server: 188.114.98.5
@@ -635,27 +277,6 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 🇺🇸 https://t.me/ConfigsDuke VMESS-US · 120ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: '🟢 0156 | 🇺🇸 United States | [797ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg ·
-    121ms'
-  type: vmess
-  server: 66.154.101.91
-  port: 2083
-  uuid: e0b310f1-df35-4b2a-8953-0e49e661ecb8
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
 - name: 🟢 🇺🇸 USA | VMESS | TCP 275 · 121ms
   type: vmess
   server: 66.154.101.91
@@ -676,178 +297,7 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 121ms
-  type: vmess
-  server: 66.154.101.91
-  port: 2083
-  uuid: e0b310f1-df35-4b2a-8953-0e49e661ecb8
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇨🇦 Canada • 410.7ms • mrdevmohamed · 123ms
-  type: vmess
-  server: 66.154.101.91
-  port: 2083
-  uuid: e0b310f1-df35-4b2a-8953-0e49e661ecb8
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
 - name: 🟢 🇺🇸 https://t.me/ConfigsDuke VMESS-US · 123ms
-  type: vmess
-  server: 66.154.101.91
-  port: 2083
-  uuid: e0b310f1-df35-4b2a-8953-0e49e661ecb8
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 v2rayngvpn-5555 · 123ms
-  type: vmess
-  server: 66.154.101.91
-  port: 2083
-  uuid: e0b310f1-df35-4b2a-8953-0e49e661ecb8
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 124ms
-  type: vless
-  server: 188.114.96.9
-  port: 443
-  uuid: 2e305ebe-f6e6-4689-b32f-cd04ab5ff541
-  network: ws
-  udp: true
-  tls: true
-  server-name: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /vl/9yvcoLdzdOXLUYfH7r5gwJhu1CHrj
-    headers:
-      Host: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
-- name: 🟢 [OpenRay] 🇨🇦CA-56 · 124ms
-  type: vmess
-  server: 66.154.101.91
-  port: 2083
-  uuid: e0b310f1-df35-4b2a-8953-0e49e661ecb8
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇺🇸 https://t.me/ConfigsDuke VMESS-US · 124ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇺🇸US_56|1.4MB/s|A004-260618 · 124ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇺🇸US_139|1.4MB/s|M003-260806 · 124ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇺🇸US_268|1.3MB/s|A004-260618 · 124ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 US 🇺🇸 | @Raydikalx | 101269 · 125ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 [1824][US][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-31][2026-12-31
-    · 126ms
-  type: vless
-  server: 188.114.96.9
-  port: 443
-  uuid: 2e305ebe-f6e6-4689-b32f-cd04ab5ff541
-  network: ws
-  udp: true
-  tls: true
-  server-name: IdB8ONMVbntuYT5t7t6cEJfw8vLrb.paGEs.DeV
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /vl/9yvcoLdzdOXLUYfH7r5gwJhu1CHrj
-    headers:
-      Host: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
-- name: 🟢 𔒰‎ ＳＥＧＡＲＯ · 126ms
-  type: vmess
-  server: 66.154.101.91
-  port: 2083
-  uuid: e0b310f1-df35-4b2a-8953-0e49e661ecb8
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 4Jadi-276d434fe9 · 126ms
-  type: vmess
-  server: 66.154.101.91
-  port: 2083
-  uuid: e0b310f1-df35-4b2a-8953-0e49e661ecb8
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇺🇸 https://t.me/ConfigsDuke VMESS-US · 126ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 [2032][US][0][VMESS][None][v2rayngvpn][2026-12-27][2026-12-31 04:05] · 127ms
-  type: vmess
-  server: 66.154.101.91
-  port: 2083
-  uuid: e0b310f1-df35-4b2a-8953-0e49e661ecb8
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇺🇸 United States | ⏱3923ms | ⚡172KB/s | @NamazVPN · 127ms
   type: vmess
   server: 66.154.101.91
   port: 2083
@@ -867,48 +317,7 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 [🇺🇸 US] VMess-tcp | src:pasimand-config · 129ms
-  type: vmess
-  server: 66.154.101.91
-  port: 2083
-  uuid: e0b310f1-df35-4b2a-8953-0e49e661ecb8
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 [🇺🇸 US] VMess-tcp | src:shabane-merged · 129ms
-  type: vmess
-  server: 66.154.101.91
-  port: 2083
-  uuid: e0b310f1-df35-4b2a-8953-0e49e661ecb8
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: '🟢 0154 | 🇺🇸 United States | [794ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg ·
-    129ms'
-  type: vmess
-  server: 66.154.101.91
-  port: 2083
-  uuid: e0b310f1-df35-4b2a-8953-0e49e661ecb8
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
 - name: 🟢 🇺🇸 USA | VMESS | TCP 219 · 129ms
-  type: vmess
-  server: 66.154.101.91
-  port: 2083
-  uuid: e0b310f1-df35-4b2a-8953-0e49e661ecb8
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 [🇨🇦 CA] VMess-tcp | src:barry-far-all · 130ms
   type: vmess
   server: 66.154.101.91
   port: 2083
@@ -932,16 +341,6 @@ proxies:
     path: /9ea36182644d0f1f?ed=2560
     headers:
       Host: cdn-edge-2fba99-gw.eng-ops-7084b7.workers.dev
-- name: 🟢 @NetBazChannel · 130ms
-  type: vmess
-  server: 66.154.101.91
-  port: 2083
-  uuid: e0b310f1-df35-4b2a-8953-0e49e661ecb8
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
 - name: 🟢 🇺🇸US_2350|1.1MB/s|B007-260618 · 132ms
   type: vmess
   server: 66.154.101.91
@@ -962,296 +361,6 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 🇺🇸US_2444|1.3MB/s|A004-260618 · 133ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇺🇸 https://t.me/ConfigsDuke VMESS-US · 135ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: none
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇺🇸 https://t.me/ConfigsDuke VMESS-US · 137ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇺🇸US_11|1.3MB/s|B007-260618 · 137ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇺🇸US_145|1.3MB/s|A004-260618 · 137ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 CA 🇨🇦 | @jojo_config | 3E46DE · 138ms
-  type: vmess
-  server: 66.154.101.91
-  port: 2083
-  uuid: e0b310f1-df35-4b2a-8953-0e49e661ecb8
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇺🇸US_5|1.7MB/s|A004-260618 · 138ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 CA 🇨🇦 | @Raydikalx | 3E46DE · 139ms
-  type: vmess
-  server: 66.154.101.91
-  port: 2083
-  uuid: e0b310f1-df35-4b2a-8953-0e49e661ecb8
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 @monix_shop8 🇨🇦 · 140ms
-  type: vmess
-  server: 66.154.101.91
-  port: 2083
-  uuid: e0b310f1-df35-4b2a-8953-0e49e661ecb8
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇺🇸US_103|1.6MB/s|A004-260618 · 140ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇺🇸US_178|1.8MB/s|A004-260618 · 141ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 @B2Hub · 142ms
-  type: vmess
-  server: 66.154.101.91
-  port: 2083
-  uuid: e0b310f1-df35-4b2a-8953-0e49e661ecb8
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 @monix_shop8 🇨🇦 · 142ms
-  type: vmess
-  server: 66.154.101.91
-  port: 2083
-  uuid: e0b310f1-df35-4b2a-8953-0e49e661ecb8
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: '🟢 @B2Hub · 142ms #2'
-  type: vmess
-  server: 66.154.101.91
-  port: 2083
-  uuid: e0b310f1-df35-4b2a-8953-0e49e661ecb8
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇺🇸US_1480|1.7MB/s|M003-260806 · 142ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 CA 🇨🇦 | @Raydikalx | F1A49E · 143ms
-  type: vmess
-  server: 66.154.101.91
-  port: 2083
-  uuid: e0b310f1-df35-4b2a-8953-0e49e661ecb8
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇺🇸US_110|1.7MB/s|A004-260618 · 143ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇺🇸US_1763|1.2MB/s|A004-260618 · 143ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇺🇸US_292|1.6MB/s|A004-260618 · 143ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 @vpnclashfa - 3897 · 144ms
-  type: vmess
-  server: 66.154.101.91
-  port: 2083
-  uuid: e0b310f1-df35-4b2a-8953-0e49e661ecb8
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇺🇸 https://t.me/ConfigsDuke VMESS-US · 145ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇺🇸 https://t.me/ConfigsDuke VMESS-US · 146ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 US🇺🇸 | 84.17.41.2-18000 | 75.2ms · 146ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: none
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇺🇸US_24|1.3MB/s|A004-260618 · 147ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇺🇸US_25|1.8MB/s|A004-260618 · 147ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 148ms
-  type: vmess
-  server: 66.154.101.91
-  port: 2083
-  uuid: e0b310f1-df35-4b2a-8953-0e49e661ecb8
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇺🇸US_53|1.7MB/s|A004-260618 · 148ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇺🇸US_1956|1.3MB/s|A004-260618 · 149ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 [2281][US][0][VMESS][None][None][Unknown][Unknown] · 152ms
-  type: vmess
-  server: 66.154.101.91
-  port: 2083
-  uuid: e0b310f1-df35-4b2a-8953-0e49e661ecb8
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
 - name: 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 154ms
   type: vless
   server: 104.21.73.135
@@ -1263,104 +372,6 @@ proxies:
     path: /api/ws
     headers:
       Host: web-app-ji3j1z.app-wuuhuw.workers.dev
-- name: 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 154ms
-  type: vless
-  server: 172.64.155.155
-  port: 2083
-  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
-  network: ws
-  udp: true
-  tls: true
-  server-name: edge.yzkvm.top
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: edge.yzkvm.top
-- name: 🟢 🇺🇸 https://t.me/ConfigsDuke VMESS-US · 155ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇺🇸US_34|1.6MB/s|M003-260806 · 155ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇺🇸US_83|1.3MB/s|A004-260618 · 156ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇺🇸 https://t.me/ConfigsDuke VMESS-US · 157ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇺🇸US_132|1.3MB/s|A004-260618 · 157ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇺🇸US_25|1.7MB/s|A004-260618 · 157ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 160ms
-  type: vless
-  server: 104.17.44.17
-  port: 443
-  uuid: d37a75db-76b6-4db8-b213-0d5b044d138d
-  network: ws
-  udp: true
-  tls: true
-  server-name: 104.17.44.17
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: top-e4s.pages.dev
-- name: 🟢 🇺🇸US_141|1.3MB/s|B004-260618 · 160ms
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
 - name: 🟢 🌐 Anycast-IP | 🇺🇸 | [BL] · 186ms
   type: vmess
   server: 188.114.99.137
@@ -1394,22 +405,6 @@ proxies:
       Host: vmess.lbw666.dpdns.org
   client-fingerprint: chrome
 - name: 🟢 vmess-2025739214 · 192ms
-  type: vmess
-  server: 188.114.99.137
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-  client-fingerprint: chrome
-- name: 🟢 [🌐 XX] VMess-ws | src:igareck-ss-all · 222ms
   type: vmess
   server: 188.114.99.137
   port: 443
@@ -1460,6 +455,22 @@ proxies:
   udp: true
   ws-opts:
     path: /arki?ed=2048
+- name: 🟢 🇺🇸 United States, Santa Clara | [BL] · 308ms
+  type: vmess
+  server: 104.17.147.22
+  port: 2083
+  uuid: c9bb9389-6109-46e1-84d6-3f1e0cd27dd8
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  udp: true
+  server-name: ws.mm22.top
+  ws-opts:
+    path: /vmess
+    headers:
+      Host: ws.mm22.top
+  client-fingerprint: chrome
 - name: 🟢 🇨🇱 Чили — Курико 👻 - @Raydikalx · 322ms
   type: vmess
   server: 170.239.86.176
@@ -1472,22 +483,6 @@ proxies:
   udp: true
   ws-opts:
     path: /arki?ed=2048
-- name: 🟢 🌐 Anycast-IP | 🇺🇸 | [BL] · 341ms
-  type: vmess
-  server: 188.114.99.137
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-  client-fingerprint: chrome
 - name: 🟢 [🌐 XX] VMess-ws | src:igareck-ss-all · 363ms
   type: vmess
   server: 188.114.99.137
@@ -1551,6 +546,326 @@ proxies:
     path: /rain1226
     headers:
       Host: eu02.123450908.xyz
+- name: 🟢 >>@V2rayNG3::XX · 398ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 🇸🇬 1133 - SG - VMess - 18000 · 398ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 [🇸🇬 SG] VMess-tcp | src:sub-757c8dc370 · 400ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 GH_v2rayng-5740 · 400ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 https://t.me/ForceRunVPN-🇸🇬-Singapore-669ms-Datacamp Limited · 401ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 🇩🇪 Germany • 684.8ms • mrdevmohamed · 401ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 [🇸🇬 SG] VMess-tcp | src:sub-757c8dc370 · 402ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 [🌐 XX] VMess-tcp | src:pasimand-config · 402ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 🇩🇪 Germany • 638.6ms • mrdevmohamed · 402ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 🇸🇬255272 | ⚡️Telegram = t.me/SOSkeyNET · 402ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 402ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 @𝐅𝐫𝐞𝐞𝐋𝐚𝐧𝐝𝟖 🔥9 · 402ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 🇸🇬255272 | ⚡️Telegram = t.me/SOSkeyNET · 403ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 [2256][SG][0][VMESS][None][None][Unknown][Unknown] · 403ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 [OpenRay] 🇸🇬SG-166 · 403ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 🇸🇬 AetrisVPN · 403ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: '🟢 Channel : @Daily_Configs · 403ms'
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 🆔v2ray1_ng 🔓 VM-TCP-N/A ❔ XX 200ms · 403ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 🇸🇬255272 | ⚡️Telegram = t.me/SOSkeyNET · 404ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 [OpenRay] 🇸🇬SG-75 · 404ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 [OpenRay] 🇸🇬SG-216 · 404ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 🇩🇪 Germany • 641.7ms • mrdevmohamed · 404ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 v2ray1_ng-5741 · 404ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 🇸🇬 新加坡 | vmess | 51 · 405ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 Telegram:@v2rayng3 · 406ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 SG 🇸🇬 ┇ VMESS-TCP-NTLS - Datacamp Limited ┇ 149.88.23.207 · 406ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: '🟢 Channel : @Daily_Configs · 407ms'
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 SG 🇸🇬 | @Raydikalx | CE47F7 · 408ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 [🇸🇬 SG] VMess-tcp | src:barry-far-all · 409ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 🇸🇬 新加坡 (Singapore) 1802 - aceo · 411ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 [🌐 XX] VMess-raw | src:sub-905c42f672 · 414ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 🇸🇬 SG · Singapore · Vmess · 669ms | 811 · 418ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
 - name: 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 440ms
   type: vmess
   server: 149.88.23.207
@@ -1602,6 +917,16 @@ proxies:
   network: tcp
   udp: true
 - name: 🟢 By EbraSha 👾 · 441ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #164 · 442ms'
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -1721,26 +1046,6 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 SG 🇸🇬 | @Raydikalx | CE47F7 · 442ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #164 · 442ms'
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
 - name: 🟢 vmess-1873127534 · 442ms
   type: vmess
   server: 149.88.23.207
@@ -1791,6 +1096,36 @@ proxies:
   tls: false
   network: tcp
   udp: true
+- name: 🟢 [🇸🇬] [vm-no-ra] [261222-142506.840] · 443ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 [🇸🇬] [vm-no-ra] [261222-142506.931] · 443ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 4Jadi-d920f2013c · 443ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
 - name: 🟢 @FarazV2ray · 443ms
   type: vmess
   server: 149.88.23.207
@@ -1812,62 +1147,6 @@ proxies:
   network: tcp
   udp: true
 - name: '🟢 🔥Join+Telegram:@Farah_VPN🟣 · 443ms #2'
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 [🇸🇬] [vm-no-ra] [261222-142506.840] · 443ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 [🇸🇬] [vm-no-ra] [261222-142506.931] · 443ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 [OpenRay] 🇸🇬SG-211 · 443ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 [OpenRay] 🌐XX-866 · 443ms
-  type: vmess
-  server: 188.114.99.137
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-  client-fingerprint: chrome
-- name: 🟢 4Jadi-d920f2013c · 443ms
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -1908,6 +1187,16 @@ proxies:
   network: tcp
   udp: true
 - name: 🟢 🇸🇬255272 | ⚡️Telegram = @GalaxyMVPN · 443ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 443ms
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -2047,16 +1336,6 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 443ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
 - name: 🟢 vmess-1863422776 · 443ms
   type: vmess
   server: 149.88.23.207
@@ -2157,7 +1436,7 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 444ms
+- name: 🟢 4Jadi-1cd5273b3b · 444ms
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -2167,7 +1446,7 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 4Jadi-1cd5273b3b · 444ms
+- name: 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 444ms
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -2218,6 +1497,16 @@ proxies:
   network: tcp
   udp: true
 - name: 🟢 🇸🇬SG-🚀@VPNine1 · 444ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 444ms
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -2327,7 +1616,7 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 444ms
+- name: 🟢 以色列 002 · 444ms
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -2358,36 +1647,6 @@ proxies:
   network: tcp
   udp: true
 - name: 🟢 vmess-2075874594 · 444ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 GH_v2rayng-5829 · 444ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 free1_vpn-5830 · 444ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 以色列 002 · 444ms
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -2428,6 +1687,16 @@ proxies:
   network: tcp
   udp: true
 - name: '🟢 Singapore · 444ms #2'
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #161 · 445ms'
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -2507,26 +1776,6 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 https://t.me/ForceRunVPN-🇸🇬-Singapore-605ms-Datacamp Limited · 445ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 445ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
 - name: 🟢 [🇸🇬] [vm-no-ra] [261222-142506.794] · 445ms
   type: vmess
   server: 149.88.23.207
@@ -2538,6 +1787,16 @@ proxies:
   network: tcp
   udp: true
 - name: 🟢 4Sarina-01d5fa0cd2 · 445ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 445ms
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -2587,7 +1846,7 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 SG 🇸🇬 | @jojo_config | CE47F7 · 445ms
+- name: 🟢 >>@freeland8 · 445ms
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -2597,7 +1856,47 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 >>@freeland8 · 445ms
+- name: 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 445ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 445ms #2'
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 445ms #3'
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 445ms #4'
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 SG 🇸🇬 | @jojo_config | CE47F7 · 445ms
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -2817,67 +2116,7 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 445ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 445ms #2'
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 445ms #3'
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 445ms #4'
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
 - name: 🟢 vmess-2014571695 · 445ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇸🇬 SG · Singapore · Vmess · 491ms | 478 · 445ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #161 · 445ms'
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -2927,16 +2166,6 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 [🇸🇬 SG] VMess-tcp | src:sub-7a13c5ecd0 · 446ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
 - name: 🟢 [🇸🇬 SG] VMess-tcp | src:sub-4437d1843b · 446ms
   type: vmess
   server: 149.88.23.207
@@ -2968,16 +2197,6 @@ proxies:
   network: tcp
   udp: true
 - name: 🟢 [🌐 XX] VMess-tcp | src:au1rxx-v2ray-b64 · 446ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 [🇸🇬 SG] VMess-tcp | src:page-424fe00af7 · 446ms
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -3027,23 +2246,13 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 >>@V2rayNG3::XX · 446ms
+- name: 🟢 4FreeIran-37b432bad9 · 446ms
   type: vmess
   server: 149.88.23.207
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 @FarazV2ray · 446ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
+  cipher: none
   tls: false
   network: tcp
   udp: true
@@ -3067,23 +2276,13 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 [OpenRay] 🇸🇬SG-162 · 446ms
+- name: 🟢 🇸🇬255272 | ⚡️Telegram = t.me/SOSkeyNET · 446ms
   type: vmess
   server: 149.88.23.207
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 4FreeIran-37b432bad9 · 446ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: none
   tls: false
   network: tcp
   udp: true
@@ -3117,7 +2316,7 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 SG 🇸🇬 | @jojo_config | FF69D9 · 446ms
+- name: 🟢 >>@V2rayNG3::XX · 446ms
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -3127,7 +2326,37 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 🇸🇬255272 | ⚡️Telegram = t.me/SOSkeyNET · 446ms
+- name: 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 446ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: none
+  tls: false
+  network: tcp
+  udp: true
+- name: '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 446ms #2'
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 446ms #3'
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 SG 🇸🇬 | @jojo_config | FF69D9 · 446ms
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -3347,36 +2576,6 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 446ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: none
-  tls: false
-  network: tcp
-  udp: true
-- name: '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 446ms #2'
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 446ms #3'
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
 - name: 🟢 vmess-2076108514 · 446ms
   type: vmess
   server: 149.88.23.207
@@ -3417,16 +2616,6 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 [🌐 XX] VMess-tcp | src:barry-far-all · 447ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
 - name: 🟢 [🇸🇬 SG] VMess-tcp | src:sub-905c42f672 · 447ms
   type: vmess
   server: 149.88.23.207
@@ -3447,16 +2636,6 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 FREE-SG-au-a1c4d8 · 447ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
 - name: 🟢 [🇸🇬] [vm-no-ra] [261222-142506.885] · 447ms
   type: vmess
   server: 149.88.23.207
@@ -3467,7 +2646,7 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 [OpenRay] 🇸🇬SG-74 · 447ms
+- name: 🟢 >>@V2rayNG3 · 447ms
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -3477,17 +2656,7 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 🇸🇬 新加坡 | vmess | 14 · 447ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 Config 3 - @lebertad · 447ms
+- name: 🟢 FREE-SG-au-a1c4d8 · 447ms
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -3507,7 +2676,7 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 SG 🇸🇬 | @jojo_config | 4692CE · 447ms
+- name: 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 447ms
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -3517,7 +2686,37 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 >>@V2rayNG3 · 447ms
+- name: '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 447ms #2'
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 447ms #3'
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 447ms #4'
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 SG 🇸🇬 | @jojo_config | 4692CE · 447ms
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -3697,46 +2896,6 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 447ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 447ms #2'
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 447ms #3'
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 447ms #4'
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
 - name: 🟢 🆔v2ray1_ng 🔓 VM-TCP-N/A ❔ XX 219ms · 447ms
   type: vmess
   server: 149.88.23.207
@@ -3791,6 +2950,16 @@ proxies:
     path: /
     headers:
       Host: v9-eim.pages.dev
+- name: 🟢 𔒰‎ ＳＥＧＡＲＯ · 448ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
 - name: 🟢 SG 🇸🇬 | @Raydikalx | 4692CE · 448ms
   type: vmess
   server: 149.88.23.207
@@ -3821,16 +2990,6 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 𔒰‎ ＳＥＧＡＲＯ · 448ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
 - name: 🟢 Singapore · 448ms
   type: vmess
   server: 149.88.23.207
@@ -3852,6 +3011,36 @@ proxies:
   network: tcp
   udp: true
 - name: 🟢 🇸🇬 Singapore | VMESS | TCP 02 · 448ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 448ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 448ms #2'
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 448ms #3'
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -4021,36 +3210,6 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 448ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 448ms #2'
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 448ms #3'
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
 - name: 🟢 🇸🇬SG(AzadNet.t.me) · 448ms
   type: vmess
   server: 149.88.23.207
@@ -4071,7 +3230,17 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 [🇸🇬 SG] VMess-tcp | src:page-424fe00af7 · 449ms
+- name: '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #162 · 449ms'
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #163 · 449ms'
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -4142,6 +3311,16 @@ proxies:
   network: tcp
   udp: true
 - name: 🟢 🇸🇬 Singapore | VMESS | TCP 05 · 449ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 449ms
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -4341,16 +3520,6 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 449ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
 - name: 🟢 🇸🇬SG(AzadNet.t.me) · 449ms
   type: vmess
   server: 149.88.23.207
@@ -4362,36 +3531,6 @@ proxies:
   network: tcp
   udp: true
 - name: 🟢 https://t.me/ForceRunVPN-🇸🇬-Singapore-654ms-Datacamp Limited · 449ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 NotorVPN 🇸🇬 VMess · 4311 · 449ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: none
-  tls: false
-  network: tcp
-  udp: true
-- name: '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #162 · 449ms'
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #163 · 449ms'
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -4502,6 +3641,46 @@ proxies:
   network: tcp
   udp: true
 - name: 🟢 >>@v2ray1_ng · 450ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 450ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 450ms #2'
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 450ms #3'
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 450ms #4'
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -4661,56 +3840,6 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 @proxy_online_net · 450ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 450ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 450ms #2'
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 450ms #3'
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 450ms #4'
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
 - name: 🟢 Singapore · 450ms
   type: vmess
   server: 149.88.23.207
@@ -4781,27 +3910,7 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: '🟢 Telegram:@v2rayng3 · 451ms #2'
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
 - name: 🟢 4FreeIran-207ef59865 · 451ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🇩🇪 Germany • 703.9ms • mrdevmohamed · 451ms
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -4822,6 +3931,26 @@ proxies:
   network: tcp
   udp: true
 - name: 🟢 新加坡22 · 451ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 451ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 451ms #2'
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -4901,26 +4030,6 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 451ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 451ms #2'
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
 - name: 🟢 vmess-1842087184 · 451ms
   type: vmess
   server: 149.88.23.207
@@ -4971,6 +4080,16 @@ proxies:
   tls: false
   network: tcp
   udp: true
+- name: '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #165 · 452ms'
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
 - name: 🟢 [🌐 XX] VMess-tcp | src:sub-1c4e8c8bb3 · 452ms
   type: vmess
   server: 149.88.23.207
@@ -5002,16 +4121,6 @@ proxies:
   network: tcp
   udp: true
 - name: '🟢 [🌐 XX] VMess-tcp | src:sub-905c42f672 · 452ms #2'
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 >>@V2rayNG3::XX · 452ms
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -5181,16 +4290,6 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #165 · 452ms'
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
 - name: 🟢 @proxy_online_net · 452ms
   type: vmess
   server: 149.88.23.207
@@ -5237,6 +4336,26 @@ proxies:
   tls: false
   network: tcp
   udp: true
+- name: 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 453ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 453ms #2'
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
 - name: 🟢 🇸🇬 71 - SG - VMess - 18000 · 453ms
   type: vmess
   server: 149.88.23.207
@@ -5267,26 +4386,6 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 453ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 453ms #2'
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
 - name: 🟢 🇸🇬 371 - SG - VMess - 18000 · 453ms
   type: vmess
   server: 149.88.23.207
@@ -5297,27 +4396,17 @@ proxies:
   tls: false
   network: tcp
   udp: true
+- name: '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #160 · 454ms'
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
 - name: 🟢 [🇸🇬] [vm-no-ra] [261222-142506.749] · 454ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 By EbraSha 🌪️ · 454ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 By EbraSha 👑 · 454ms
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -5353,7 +4442,17 @@ proxies:
     headers:
       Host: vmess.lbw666.dpdns.org
   client-fingerprint: chrome
-- name: '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #160 · 454ms'
+- name: 🟢 By EbraSha 🌪️ · 454ms
+  type: vmess
+  server: 149.88.23.207
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: tcp
+  udp: true
+- name: 🟢 By EbraSha 👑 · 454ms
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -5447,16 +4546,6 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 🇩🇪 Germany • 730ms • mrdevmohamed · 456ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
 - name: 🟢 🇸🇬 245 - SG - VMess - 18000 · 456ms
   type: vmess
   server: 149.88.23.207
@@ -5488,16 +4577,6 @@ proxies:
   network: tcp
   udp: true
 - name: 🟢 By EbraSha 🌐 · 457ms
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-- name: 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 457ms
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -5547,22 +4626,6 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: 🟢 🌐 Anycast-IP | 🇺🇸 | [BL] · 464ms
-  type: vmess
-  server: 188.114.99.137
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-  client-fingerprint: chrome
 - name: 🟢 US 🇺🇸 | @Raydikalx | D446C3 · 465ms
   type: vmess
   server: 188.114.99.137
@@ -5595,17 +4658,6 @@ proxies:
     headers:
       Host: vmess.lbw666.dpdns.org
   client-fingerprint: chrome
-- name: 🟢 proxy-82 · 466ms
-  type: vless
-  server: 95.163.211.245
-  port: 80
-  uuid: 42c9a9fb-e628-4c33-804a-f97cb022fd80
-  network: ws
-  udp: true
-  ws-opts:
-    path: /
-    headers:
-      Host: 95.163.211.245
 - name: 🟢 🇽🇽XX(AzadNet.t.me) · 467ms
   type: vmess
   server: 188.114.99.137
@@ -5622,24 +4674,6 @@ proxies:
     headers:
       Host: vmess.lbw666.dpdns.org
   client-fingerprint: chrome
-- name: 🟢 🇹🇷_Турция_❄️_📶_🌨️ · 468ms
-  type: vless
-  server: 95.163.211.245
-  port: 80
-  uuid: 42c9a9fb-e628-4c33-804a-f97cb022fd80
-  network: ws
-  udp: true
-  ws-opts:
-    path: /
-- name: '🟢 🇷🇺➜🇩🇪 GidroksiFree #1 | 🔗Каскад | 🔴WIFI | 657ms | ↓0.0Mbps · 469ms'
-  type: vless
-  server: 95.163.211.245
-  port: 80
-  uuid: 42c9a9fb-e628-4c33-804a-f97cb022fd80
-  network: ws
-  udp: true
-  ws-opts:
-    path: /
 - name: 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 469ms
   type: vless
   server: 217.217.235.15
@@ -5706,24 +4740,6 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: '🟢 🇩🇪 LTE - Обход глушилок #64 · 484ms'
-  type: vless
-  server: 95.163.211.245
-  port: 80
-  uuid: 42c9a9fb-e628-4c33-804a-f97cb022fd80
-  network: ws
-  udp: true
-  ws-opts:
-    path: /
-- name: 🟢 QuorConnect 🇳🇱 · 486ms
-  type: vless
-  server: 95.163.211.245
-  port: 80
-  uuid: 42c9a9fb-e628-4c33-804a-f97cb022fd80
-  network: ws
-  udp: true
-  ws-opts:
-    path: /
 - name: 🟢 vmess-1827161063 · 487ms
   type: vmess
   server: 149.88.23.207
@@ -5735,22 +4751,6 @@ proxies:
   network: tcp
   udp: true
 - name: 🟢 4FreeIran-b0c4dd1c6b · 497ms
-  type: vmess
-  server: 188.114.99.137
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-  client-fingerprint: chrome
-- name: 🟢 4FreeIran-531243b4e5 · 501ms
   type: vmess
   server: 188.114.99.137
   port: 443
@@ -5780,38 +4780,6 @@ proxies:
     path: /
     headers:
       Host: v5-4b5.pages.dev
-- name: '🟢 Channel id: @ShadowProxy66-113 🇺🇸 · 533ms'
-  type: vmess
-  server: 188.114.99.137
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-  client-fingerprint: chrome
-- name: 🟢 🇺🇸 США 4829 · 533ms
-  type: vmess
-  server: 188.114.99.137
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-  client-fingerprint: chrome
 - name: 🟢 🇺🇸 United States, Chicago | 🌐 | [BL] · 534ms
   type: vmess
   server: 188.114.99.137
@@ -5870,6 +4838,20 @@ proxies:
     path: /proxyip=147.90.229.229,147.90.229.226,146.185.156.65,2.56.212.172,81.22.132.136,188.226.164.231,188.226.171.114,77.83.85.158
     headers:
       Host: xinlove.pages.dev
+- name: '🟢 🌀 CYBERPORTAL | White Keys #2005 t.me/rjsxrd · 723ms'
+  type: vless
+  server: 104.21.70.228
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  network: ws
+  udp: true
+  tls: true
+  server-name: jp3.yohototo.top
+  client-fingerprint: firefox
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
 - name: 🟢 🔒 · 726ms
   type: vless
   server: 104.21.73.135
@@ -5881,22 +4863,6 @@ proxies:
     path: /api/ws
     headers:
       Host: web-app-ji3j1z.app-wuuhuw.workers.dev
-- name: 🟢 SUB12 🇭🇰 154 · 825ms
-  type: vmess
-  server: 47.242.90.33
-  port: 8566
-  uuid: 213c7cab-7214-4dbd-bb39-3fc149c6787a
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: ven.spread-dev.com
-  ws-opts:
-    path: /b27d73a/
-    headers:
-      Host: ven.spread-dev.com
-  client-fingerprint: chrome
 - name: 🟢 [🇰🇷 KR] VLESS-ws | src:automergepublicnodes-list · 858ms
   type: vless
   server: 152.67.211.114
@@ -5912,52 +4878,6 @@ proxies:
     path: /flow=
     headers:
       Host: firefly-free-nodes-91k.pages.dev
-- name: '🟢 🇩🇪 56 • германия • обход #3 · 868ms'
-  type: vless
-  server: static.cloud.api.nexusme.cc
-  port: 443
-  uuid: b4cdf0ca-e01d-4ab5-9ec9-27d9402be256
-  network: ws
-  udp: true
-  tls: true
-  server-name: static.cloud.api.nexusme.cc
-  client-fingerprint: firefox
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /ws/notify/817522358
-    headers:
-      Host: static.cloud.api.nexusme.cc
-- name: 🟢 [🌐 XX] VLESS-ws | src:sub-1c4e8c8bb3 · 872ms
-  type: vless
-  server: 152.67.211.114
-  port: 58337
-  uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
-  network: ws
-  udp: true
-  tls: true
-  server-name: firefly-free-nodes-91k.pages.dev
-  skip-cert-verify: true
-  ws-opts:
-    path: /flow=fp=firefox
-    headers:
-      Host: firefly-free-nodes-91k.pages.dev
-  client-fingerprint: chrome
-- name: 🟢 [🌐 XX] VLESS-ws | src:ripaojiedian-freenode · 893ms
-  type: vless
-  server: 152.67.211.114
-  port: 58337
-  uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
-  network: ws
-  udp: true
-  tls: true
-  server-name: firefly-free-nodes-91k.pages.dev
-  client-fingerprint: firefox
-  skip-cert-verify: true
-  ws-opts:
-    path: /
-    headers:
-      Host: firefly-free-nodes-91k.pages.dev
 - name: 🟢 🇺🇸 United States - 18.238.217.32 - By q31r · 913ms
   type: vless
   server: 18.238.217.32
@@ -5969,22 +4889,6 @@ proxies:
     path: /put
     headers:
       Host: ds6fb3q8fg3nh.cloudfront.net
-- name: 🟢 US44 · 1015ms
-  type: vmess
-  server: 104.26.0.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
 - name: 🟢 SG · 1037ms
   type: vless
   server: specialforces.asia
@@ -5997,6 +4901,44 @@ proxies:
   client-fingerprint: chrome
   alpn:
   - h2
+  ws-opts:
+    path: /
+- name: 🟢 node_all_283 · 1038ms
+  type: vless
+  server: 95.163.211.245
+  port: 80
+  uuid: 42c9a9fb-e628-4c33-804a-f97cb022fd80
+  network: ws
+  udp: true
+  ws-opts:
+    path: /
+- name: 🟢 QuorConnect 🇨🇿 · 1050ms
+  type: vless
+  server: 95.163.211.245
+  port: 80
+  uuid: 42c9a9fb-e628-4c33-804a-f97cb022fd80
+  network: ws
+  udp: true
+  ws-opts:
+    path: /
+- name: 🟢 🌐 Anycast-IP | 🇩🇪 🇹🇷 [*CIDR] VK · 1051ms
+  type: vless
+  server: 95.163.211.245
+  port: 80
+  uuid: 42c9a9fb-e628-4c33-804a-f97cb022fd80
+  network: ws
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: 95.163.211.245
+- name: '🟢 🇩🇪 LTE - Обход глушилок #59 · 1063ms'
+  type: vless
+  server: 95.163.211.245
+  port: 80
+  uuid: 42c9a9fb-e628-4c33-804a-f97cb022fd80
+  network: ws
+  udp: true
   ws-opts:
     path: /
 - name: 🟢 🇸🇬 Singapore Singapore (Outram) | ⏱1718ms | ⚡282KB/s | @NamazVPN · 1101ms
@@ -6013,25 +4955,25 @@ proxies:
   - h2
   ws-opts:
     path: /
-- name: 🟢 4Mohsen-2eedd3b79c · 1476ms
+- name: 🟢 [OpenRay] 🌐XX-1309 · 1348ms
   type: vmess
-  server: 104.17.77.77
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  server: 104.17.147.22
+  port: 2083
+  uuid: c9bb9389-6109-46e1-84d6-3f1e0cd27dd8
   alterId: 0
-  cipher: none
+  cipher: auto
   tls: true
   network: ws
   udp: true
-  server-name: v2ray1.dozapp.xyz
+  server-name: ws.mm22.top
   ws-opts:
-    path: /lMnsZUN4/
+    path: /vmess
     headers:
-      Host: v2ray1.dozapp.xyz
+      Host: ws.mm22.top
   client-fingerprint: chrome
-- name: 🟢 🇽🇽XX(AzadNet.t.me) · 1686ms
+- name: 🟢 [OpenRay] 🌐XX-893 · 1475ms
   type: vmess
-  server: 104.17.77.77
+  server: 104.21.91.53
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -6045,6 +4987,47 @@ proxies:
     headers:
       Host: v2ray1.dozapp.xyz
   client-fingerprint: chrome
+- name: 🟢 SUB22 🇧🇪 19 · 1479ms
+  type: vmess
+  server: 104.21.91.53
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  udp: true
+  server-name: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+  client-fingerprint: chrome
+- name: 🟢 🇺🇸 United States, St Louis (Downtown) | [BL] · 1480ms
+  type: vmess
+  server: 104.21.91.53
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  udp: true
+  server-name: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+  client-fingerprint: chrome
+- name: '🟢 🌀 CYBERPORTAL | CIDR White Checked RU | 🇩🇪 Германия · 🇹🇷 Турция #14 · 1483ms'
+  type: vless
+  server: 95.163.211.245
+  port: 80
+  uuid: 42c9a9fb-e628-4c33-804a-f97cb022fd80
+  network: ws
+  udp: true
+  ws-opts:
+    path: /
 - name: '🟢 🌀 CYBERPORTAL | White Keys #2052 t.me/rjsxrd · 1892ms'
   type: vless
   server: 188.114.99.137
@@ -6059,9 +5042,9 @@ proxies:
     path: /l33tLhx0SFASG4l9FERJ1g
     headers:
       Host: abibas.nl.eu.org
-- name: 🟢 US 🇺🇸 | @Raydikalx | AC3ED6 · 2094ms
+- name: 🟢 [OpenRay] 🌐XX-856 · 2140ms
   type: vmess
-  server: 188.114.99.137
+  server: 104.21.91.53
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -6075,9 +5058,9 @@ proxies:
     headers:
       Host: v2ray1.dozapp.xyz
   client-fingerprint: chrome
-- name: 🟢 [🌐 XX] VMess-ws | src:sub-1df06b94c6 · 2101ms
+- name: 🟢 4Kian-6582ff7c79 · 2766ms
   type: vmess
-  server: 188.114.99.137
+  server: 104.21.91.53
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -6091,9 +5074,9 @@ proxies:
     headers:
       Host: v2ray1.dozapp.xyz
   client-fingerprint: chrome
-- name: 🟢 [🌐 XX] VMess-ws | src:blueknight-sub · 2179ms
+- name: '🟢 Channel id: @ShadowProxy66-1889 🇺🇸 · 2838ms'
   type: vmess
-  server: 188.114.99.137
+  server: 104.21.91.53
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -6107,273 +5090,50 @@ proxies:
     headers:
       Host: v2ray1.dozapp.xyz
   client-fingerprint: chrome
-- name: 🟢 [🌐 XX] VMess-ws | src:sub-216111b139 · 2420ms
-  type: vmess
-  server: 104.17.77.77
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
-- name: 🟢 [🌐 XX] VMess-ws | src:sub-216111b139 · 2426ms
-  type: vmess
-  server: 104.17.77.77
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
-- name: 🟢 [🌐 XX] VMess-ws | src:hidashimora-22 · 2436ms
-  type: vmess
-  server: 104.17.77.77
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: none
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
-- name: 🟢 [🌐 XX] VMess-ws | src:sub-216111b139 · 2492ms
-  type: vmess
-  server: 104.17.77.77
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
-- name: 🟢 🌐 https://t.me/ConfigsDuke VMESS-XX · 2629ms
-  type: vmess
-  server: 188.114.99.137
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
-- name: '🟢 4766. VMESS | SNI: v2ray1.dozapp.xyz | TG: @wlrustg · 2823ms'
-  type: vmess
-  server: 104.17.77.77
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: none
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
-- name: 🟢 🌐 https://t.me/ConfigsDuke VMESS-XX · 2839ms
-  type: vmess
-  server: 104.17.77.77
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
-- name: 🟢 🇨🇦 Canada (сервер) | 🇩🇪 Germany (выход 2a01:4f8:c010:24b7::1) | @RaViraNet
-    t.me/rjsxrd · 2926ms
+- name: 🟢 [source-claimed] [🌐 XX] VLESS-ws | src:0xradikal-all · 3429ms
   type: vless
-  server: 188.114.97.6
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  server: 104.18.41.190
+  port: 2096
+  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
   network: ws
   udp: true
   tls: true
-  server-name: site.check-looks.space
+  server-name: specialforces.asia
   client-fingerprint: chrome
+  alpn:
+  - h2
   ws-opts:
-    path: /
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     headers:
-      Host: site.check-looks.space
-- name: 🟢 [9812][US][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-31][2026-12-31
-    · 2937ms
+      Host: specialforces.asia
+- name: '🟢 🇺🇸 United States | TG: @HardVpn_robot t.me/rjsxrd · 3507ms'
   type: vless
-  server: 188.114.97.6
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  server: 188.114.99.137
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   network: ws
   udp: true
   tls: true
-  server-name: site.check-looks.space
+  server-name: jp3.yohototo.top
   client-fingerprint: chrome
   ws-opts:
-    path: /?
+    path: /tyxyws
     headers:
-      Host: site.check-looks.space
-- name: 🟢 🇨🇦 Canada (сервер) | 🇩🇪 Germany (выход 2a01:4f8:c010:24b7::1) | @RaViraNet
-    t.me/rjsxrd · 2939ms
+      Host: jp3.yohototo.top
+- name: 🟢 🇨🇭 Switzerland - 194.147.173.117 - By q31r · 3523ms
   type: vless
-  server: 188.114.97.6
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  server: 194.147.173.117
+  port: 443
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
   network: ws
   udp: true
   tls: true
-  server-name: site.check-looks.space
-  ws-opts:
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: site.check-looks.space
+  server-name: uk1.connectsuite.org
   client-fingerprint: chrome
-- name: '🟢 🌀 CYBERPORTAL | White Keys #1252 t.me/rjsxrd · 2939ms'
-  type: vless
-  server: 188.114.97.6
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  network: ws
-  udp: true
-  tls: true
-  server-name: site.check-looks.space
   ws-opts:
-    path: /
+    path: /cdn-cgi/ws
     headers:
-      Host: site.check-looks.space
-  client-fingerprint: chrome
-- name: 🟢 [🌐 XX] VMess-ws | src:sub-216111b139 · 3332ms
-  type: vmess
-  server: 104.17.77.77
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
-- name: 🟢 >>@FreakConfig · 3402ms
-  type: vmess
-  server: 104.17.77.77
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: none
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
-- name: 🟢 >>@v2nodes · 3562ms
-  type: vmess
-  server: 104.17.77.77
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: none
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
-- name: 🟢 🌐 https://t.me/ConfigsDuke VMESS-XX · 3567ms
-  type: vmess
-  server: 104.17.77.77
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
-- name: 🟢 >>@v2ray1_ng · 3598ms
-  type: vmess
-  server: 104.17.77.77
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
-- name: 🟢 >>@v2ray1_ng · 4005ms
-  type: vmess
-  server: 104.17.77.77
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
+      Host: uk1.connectsuite.org
 - name: 🟢 CA 🇨🇦 | @Raydikalx | 738F81 · 4342ms
   type: vmess
   server: 104.21.91.53
@@ -6454,21 +5214,53 @@ proxies:
     headers:
       Host: v2ray1.dozapp.xyz
   client-fingerprint: chrome
-- name: 🟢 🌐 https://t.me/ConfigsDuke VMESS-XX · 4568ms
+- name: 🟢 [OpenRay] 🌐XX-907 · 4462ms
   type: vmess
-  server: 104.26.0.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  server: 188.114.99.137
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
   tls: true
   network: ws
   udp: true
-  server-name: v2ray1.dozapp.xyz
+  server-name: vmess.lbw666.dpdns.org
   ws-opts:
-    path: /lMnsZUN4/
+    path: /ws
     headers:
-      Host: v2ray1.dozapp.xyz
+      Host: vmess.lbw666.dpdns.org
+  client-fingerprint: chrome
+- name: 🟢 SUB22 🌐 243 · 4563ms
+  type: vmess
+  server: 188.114.99.137
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  udp: true
+  server-name: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+  client-fingerprint: chrome
+- name: 🟢 🇪🇺 AetrisVPN · 4568ms
+  type: vmess
+  server: 188.114.99.137
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: ws
+  udp: true
+  server-name: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
   client-fingerprint: chrome
 - name: 🟢 🇽🇽XX(AzadNet.t.me) · 4613ms
   type: vmess
@@ -6518,41 +5310,23 @@ proxies:
     headers:
       Host: v2ray1.dozapp.xyz
   client-fingerprint: chrome
-- name: 🟢 [OpenRay] 🌐XX-856 · 4644ms
-  type: vmess
-  server: 104.21.91.53
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
+- name: 🟢 [source-claimed] [🌐 XX] VLESS-ws | src:0xradikal-all · 4823ms
+  type: vless
+  server: 104.21.70.228
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   network: ws
   udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
+  tls: true
+  server-name: jp3.yohototo.top
   client-fingerprint: chrome
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
 - name: 🟢 🌐 https://t.me/ConfigsDuke VMESS-XX · 4918ms
   type: vmess
   server: 104.21.91.53
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  server-name: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
-- name: 🟢 [🌐 XX] VMess-ws | src:sub-216111b139 · 4928ms
-  type: vmess
-  server: 104.17.77.77
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -6618,142 +5392,87 @@ proxy-groups:
 - name: ♻️ Auto
   type: url-test
   proxies:
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 37ms
   - 🟢 VLESS-104.19.47.188 · 41ms
-  - 🟢 [🌐 XX] VLESS-ws | src:sub-4dea008b8e · 44ms
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 46ms
   - 🟢 4Jadi-4601525d92 · 49ms
   - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 50ms
   - '🟢 🇰🇷 [VL] Южная Корея #581 | РосТуннель t.me/rjsxrd · 54ms'
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 54ms
   - 🟢 4Nika-c414bf41b5 · 54ms
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 57ms
   - 🟢 🇺🇸US_3100|2.4MB/s|B004-260618 [b0ae46d0f41d] · 59ms
   - 🟢 [🌐 XX] VLESS-ws | src:collector-ui-configs · 61ms
-  - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 63ms
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 64ms
   - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 65ms
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 66ms
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇮🇶 🇯🇵 🇸🇪 | [BL] · 67ms
   - 🟢 🇺🇸US_3106|2.7MB/s|B004-260618 [b66ad58c4bfb] · 68ms
   - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 68ms
-  - '🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 68ms #2'
   - 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 68ms
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮 | [BL] · 68ms
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 69ms
   - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 71ms
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 73ms
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇮🇶 🇯🇵 🇸🇪 | [BL] · 73ms
-  - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 75ms
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 75ms
-  - '🟢 🇨🇳 [VL] Китай #1426 | РосТуннель t.me/rjsxrd · 76ms'
-  - 🟢 [🌐 XX] VLESS-ws | src:sub-4dea008b8e · 78ms
-  - 🟢 [🌐 XX] VLESS-ws | src:sub-1df06b94c6 · 79ms
   - 🟢 🇺🇸 United States - 172.66.1.12 - By q31r · 79ms
-  - 🟢 4Nika-a316792b94 · 79ms
   - 🟢 CA 🇨🇦 | @Raydikalx | 74F899 · 82ms
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 83ms
-  - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 85ms
   - '🟢 🇸🇬 新加坡 | SGP #2 · 87ms'
-  - '🟢 🇸🇪 [VL] Швеция #1240 | РосТуннель t.me/rjsxrd · 88ms'
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 88ms
   - 🟢 🇺🇸US_3123|3.2MB/s|B004-260618 [d8bbfd89e911] · 92ms
   - 🟢 🌐 VLESS-WS-TLS | 104.17.44.17:443 | AUTH:180ms · 98ms
-  - '🟢 🇺🇸 [VL] США #9822 | РосТуннель t.me/rjsxrd · 102ms'
   - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 104ms
   - 🟢 美国806 · 108ms
   - 🟢 🇺🇸 USA | VMESS | TCP 281 · 110ms
-  - 🟢 🇺🇸 https://t.me/ConfigsDuke VMESS-US · 120ms
-  - '🟢 0156 | 🇺🇸 United States | [797ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg · 121ms'
   - 🟢 🇺🇸 USA | VMESS | TCP 275 · 121ms
   - 🟢 🇺🇸 USA | VMESS | TCP 168 · 121ms
-  - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 121ms
-  - 🟢 🇨🇦 Canada • 410.7ms • mrdevmohamed · 123ms
   - 🟢 🇺🇸 https://t.me/ConfigsDuke VMESS-US · 123ms
-  - 🟢 v2rayngvpn-5555 · 123ms
-  - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 124ms
-  - 🟢 [OpenRay] 🇨🇦CA-56 · 124ms
-  - 🟢 🇺🇸 https://t.me/ConfigsDuke VMESS-US · 124ms
-  - 🟢 🇺🇸US_56|1.4MB/s|A004-260618 · 124ms
-  - 🟢 🇺🇸US_139|1.4MB/s|M003-260806 · 124ms
-  - 🟢 🇺🇸US_268|1.3MB/s|A004-260618 · 124ms
-  - 🟢 US 🇺🇸 | @Raydikalx | 101269 · 125ms
-  - 🟢 [1824][US][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-31][2026-12-31
-    · 126ms
-  - 🟢 𔒰‎ ＳＥＧＡＲＯ · 126ms
-  - 🟢 4Jadi-276d434fe9 · 126ms
-  - 🟢 🇺🇸 https://t.me/ConfigsDuke VMESS-US · 126ms
-  - 🟢 [2032][US][0][VMESS][None][v2rayngvpn][2026-12-27][2026-12-31 04:05] · 127ms
-  - 🟢 🇺🇸 United States | ⏱3923ms | ⚡172KB/s | @NamazVPN · 127ms
   - 🟢 [source-claimed] [🇨🇦 CA] VMess-tcp | src:0xradikal-all · 128ms
-  - 🟢 [🇺🇸 US] VMess-tcp | src:pasimand-config · 129ms
-  - 🟢 [🇺🇸 US] VMess-tcp | src:shabane-merged · 129ms
-  - '🟢 0154 | 🇺🇸 United States | [794ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg · 129ms'
   - 🟢 🇺🇸 USA | VMESS | TCP 219 · 129ms
-  - 🟢 [🇨🇦 CA] VMess-tcp | src:barry-far-all · 130ms
   - 🟢 4Sarina-37e6ac10ae · 130ms
-  - 🟢 @NetBazChannel · 130ms
   - 🟢 🇺🇸US_2350|1.1MB/s|B007-260618 · 132ms
   - 🟢 美国806 · 133ms
-  - 🟢 🇺🇸US_2444|1.3MB/s|A004-260618 · 133ms
-  - 🟢 🇺🇸 https://t.me/ConfigsDuke VMESS-US · 135ms
-  - 🟢 🇺🇸 https://t.me/ConfigsDuke VMESS-US · 137ms
-  - 🟢 🇺🇸US_11|1.3MB/s|B007-260618 · 137ms
-  - 🟢 🇺🇸US_145|1.3MB/s|A004-260618 · 137ms
-  - 🟢 CA 🇨🇦 | @jojo_config | 3E46DE · 138ms
-  - 🟢 🇺🇸US_5|1.7MB/s|A004-260618 · 138ms
-  - 🟢 CA 🇨🇦 | @Raydikalx | 3E46DE · 139ms
-  - 🟢 @monix_shop8 🇨🇦 · 140ms
-  - 🟢 🇺🇸US_103|1.6MB/s|A004-260618 · 140ms
-  - 🟢 🇺🇸US_178|1.8MB/s|A004-260618 · 141ms
-  - 🟢 @B2Hub · 142ms
-  - 🟢 @monix_shop8 🇨🇦 · 142ms
-  - '🟢 @B2Hub · 142ms #2'
-  - 🟢 🇺🇸US_1480|1.7MB/s|M003-260806 · 142ms
-  - 🟢 CA 🇨🇦 | @Raydikalx | F1A49E · 143ms
-  - 🟢 🇺🇸US_110|1.7MB/s|A004-260618 · 143ms
-  - 🟢 🇺🇸US_1763|1.2MB/s|A004-260618 · 143ms
-  - 🟢 🇺🇸US_292|1.6MB/s|A004-260618 · 143ms
-  - 🟢 @vpnclashfa - 3897 · 144ms
-  - 🟢 🇺🇸 https://t.me/ConfigsDuke VMESS-US · 145ms
-  - 🟢 🇺🇸 https://t.me/ConfigsDuke VMESS-US · 146ms
-  - 🟢 US🇺🇸 | 84.17.41.2-18000 | 75.2ms · 146ms
-  - 🟢 🇺🇸US_24|1.3MB/s|A004-260618 · 147ms
-  - 🟢 🇺🇸US_25|1.8MB/s|A004-260618 · 147ms
-  - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 148ms
-  - 🟢 🇺🇸US_53|1.7MB/s|A004-260618 · 148ms
-  - 🟢 🇺🇸US_1956|1.3MB/s|A004-260618 · 149ms
-  - 🟢 [2281][US][0][VMESS][None][None][Unknown][Unknown] · 152ms
   - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 154ms
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 154ms
-  - 🟢 🇺🇸 https://t.me/ConfigsDuke VMESS-US · 155ms
-  - 🟢 🇺🇸US_34|1.6MB/s|M003-260806 · 155ms
-  - 🟢 🇺🇸US_83|1.3MB/s|A004-260618 · 156ms
-  - 🟢 🇺🇸 https://t.me/ConfigsDuke VMESS-US · 157ms
-  - 🟢 🇺🇸US_132|1.3MB/s|A004-260618 · 157ms
-  - 🟢 🇺🇸US_25|1.7MB/s|A004-260618 · 157ms
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 160ms
-  - 🟢 🇺🇸US_141|1.3MB/s|B004-260618 · 160ms
   - 🟢 🌐 Anycast-IP | 🇺🇸 | [BL] · 186ms
   - 🟢 [🇺🇸 US] VMess-ws | src:sub-757c8dc370 · 191ms
   - 🟢 vmess-2025739214 · 192ms
-  - 🟢 [🌐 XX] VMess-ws | src:igareck-ss-all · 222ms
   - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 226ms
   - 🟢 CL 🇨🇱 | @Raydikalx | D0A559 · 288ms
   - 🟢 [🇨🇱 CL] VMess-ws | src:sub-757c8dc370 · 292ms
+  - 🟢 🇺🇸 United States, Santa Clara | [BL] · 308ms
   - 🟢 🇨🇱 Чили — Курико 👻 - @Raydikalx · 322ms
-  - 🟢 🌐 Anycast-IP | 🇺🇸 | [BL] · 341ms
   - 🟢 [🌐 XX] VMess-ws | src:igareck-ss-all · 363ms
   - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 379ms
   - 🟢 [🇩🇪 DE] VLESS-ws | src:sub-757c8dc370 · 385ms
   - 🟢 [🇩🇪 DE] VLESS-ws | src:leon406-subcrawler-vless · 385ms
   - 🟢 [🇩🇪 DE] VLESS-ws | src:sub-757c8dc370 · 390ms
+  - 🟢 >>@V2rayNG3::XX · 398ms
+  - 🟢 🇸🇬 1133 - SG - VMess - 18000 · 398ms
+  - 🟢 [🇸🇬 SG] VMess-tcp | src:sub-757c8dc370 · 400ms
+  - 🟢 GH_v2rayng-5740 · 400ms
+  - 🟢 https://t.me/ForceRunVPN-🇸🇬-Singapore-669ms-Datacamp Limited · 401ms
+  - 🟢 🇩🇪 Germany • 684.8ms • mrdevmohamed · 401ms
+  - 🟢 [🇸🇬 SG] VMess-tcp | src:sub-757c8dc370 · 402ms
+  - 🟢 [🌐 XX] VMess-tcp | src:pasimand-config · 402ms
+  - 🟢 🇩🇪 Germany • 638.6ms • mrdevmohamed · 402ms
+  - 🟢 🇸🇬255272 | ⚡️Telegram = t.me/SOSkeyNET · 402ms
+  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 402ms
+  - 🟢 @𝐅𝐫𝐞𝐞𝐋𝐚𝐧𝐝𝟖 🔥9 · 402ms
+  - 🟢 🇸🇬255272 | ⚡️Telegram = t.me/SOSkeyNET · 403ms
+  - 🟢 [2256][SG][0][VMESS][None][None][Unknown][Unknown] · 403ms
+  - 🟢 [OpenRay] 🇸🇬SG-166 · 403ms
+  - 🟢 🇸🇬 AetrisVPN · 403ms
+  - '🟢 Channel : @Daily_Configs · 403ms'
+  - 🟢 🆔v2ray1_ng 🔓 VM-TCP-N/A ❔ XX 200ms · 403ms
+  - 🟢 🇸🇬255272 | ⚡️Telegram = t.me/SOSkeyNET · 404ms
+  - 🟢 [OpenRay] 🇸🇬SG-75 · 404ms
+  - 🟢 [OpenRay] 🇸🇬SG-216 · 404ms
+  - 🟢 🇩🇪 Germany • 641.7ms • mrdevmohamed · 404ms
+  - 🟢 v2ray1_ng-5741 · 404ms
+  - 🟢 🇸🇬 新加坡 | vmess | 51 · 405ms
+  - 🟢 Telegram:@v2rayng3 · 406ms
+  - 🟢 SG 🇸🇬 ┇ VMESS-TCP-NTLS - Datacamp Limited ┇ 149.88.23.207 · 406ms
+  - '🟢 Channel : @Daily_Configs · 407ms'
+  - 🟢 SG 🇸🇬 | @Raydikalx | CE47F7 · 408ms
+  - 🟢 [🇸🇬 SG] VMess-tcp | src:barry-far-all · 409ms
+  - 🟢 🇸🇬 新加坡 (Singapore) 1802 - aceo · 411ms
+  - 🟢 [🌐 XX] VMess-raw | src:sub-905c42f672 · 414ms
+  - 🟢 🇸🇬 SG · Singapore · Vmess · 669ms | 811 · 418ms
   - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 440ms
   - 🟢 🇸🇬 524 - SG - VMess - 18000 · 441ms
   - 🟢 By EbraSha 🧩 · 441ms
   - 🟢 Global 🌐 | @Raydikalx | 2630 · 441ms
   - 🟢 ✨ @NamiraConfigs | ❤️ وصل شدی جوین شو | ⚡ | 🇸🇬 · 441ms
   - 🟢 By EbraSha 👾 · 441ms
+  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #164 · 442ms'
   - 🟢 [🌐 XX] VMess-tcp | src:au1rxx-v2ray-b64 · 442ms
   - 🟢 4Kian-b76ed3f4e4 · 442ms
   - 🟢 SG 🇸🇬 | @Raydikalx | FF69D9 · 442ms
@@ -6765,25 +5484,22 @@ proxy-groups:
   - 🟢 By EbraSha 📶 · 442ms
   - 🟢 🇸🇬SG(AzadNet.t.me) · 442ms
   - 🟢 vmess-2051806150 · 442ms
-  - 🟢 SG 🇸🇬 | @Raydikalx | CE47F7 · 442ms
-  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #164 · 442ms'
   - 🟢 vmess-1873127534 · 442ms
   - 🟢 [🌐 XX] VMess-tcp | src:blueknight-sub · 443ms
   - '🟢 [🌐 XX] VMess-tcp | src:blueknight-sub · 443ms #2'
   - 🟢 [🇸🇬 SG] VMess-tcp | src:blueknight-sub · 443ms
   - 🟢 [🌐 XX] VMess-tcp | src:sub-905c42f672 · 443ms
+  - 🟢 [🇸🇬] [vm-no-ra] [261222-142506.840] · 443ms
+  - 🟢 [🇸🇬] [vm-no-ra] [261222-142506.931] · 443ms
+  - 🟢 4Jadi-d920f2013c · 443ms
   - 🟢 @FarazV2ray · 443ms
   - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 443ms
   - '🟢 🔥Join+Telegram:@Farah_VPN🟣 · 443ms #2'
-  - 🟢 [🇸🇬] [vm-no-ra] [261222-142506.840] · 443ms
-  - 🟢 [🇸🇬] [vm-no-ra] [261222-142506.931] · 443ms
-  - 🟢 [OpenRay] 🇸🇬SG-211 · 443ms
-  - 🟢 [OpenRay] 🌐XX-866 · 443ms
-  - 🟢 4Jadi-d920f2013c · 443ms
   - 🟢 Singapore · 443ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 24 · 443ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 04 · 443ms
   - 🟢 🇸🇬255272 | ⚡️Telegram = @GalaxyMVPN · 443ms
+  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 443ms
   - 🟢 🇸🇬 273 - SG - VMess - 18000 · 443ms
   - 🟢 🇸🇬 51 - SG - VMess - 18000 · 443ms
   - 🟢 🇸🇬 67 - SG - VMess - 18000 · 443ms
@@ -6797,7 +5513,6 @@ proxy-groups:
   - 🟢 By EbraSha 🚧 · 443ms
   - 🟢 By EbraSha 💎 · 443ms
   - 🟢 By EbraSha 🛰️ · 443ms
-  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 443ms
   - 🟢 vmess-1863422776 · 443ms
   - '🟢 Singapore · 443ms #2'
   - 🟢 🇸🇬 [BL] Сервер 681 · 443ms
@@ -6808,13 +5523,14 @@ proxy-groups:
   - 🟢 [🌐 XX] VMess-tcp | src:au1rxx-v2ray-b64 · 444ms
   - 🟢 [🇸🇬 SG] VMess-raw | src:sub-757c8dc370 · 444ms
   - 🟢 [🌐 XX] VMess-tcp | src:sub-905c42f672 · 444ms
-  - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 444ms
   - 🟢 4Jadi-1cd5273b3b · 444ms
+  - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 444ms
   - 🟢 Singapore · 444ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 17 · 444ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 22 · 444ms
   - 🟢 >>@v2nodes · 444ms
   - 🟢 🇸🇬SG-🚀@VPNine1 · 444ms
+  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 444ms
   - 🟢 🇸🇬 53 - SG - VMess - 18000 · 444ms
   - 🟢 🇸🇬 140 - SG - VMess - 18000 · 444ms
   - 🟢 By EbraSha 🔌 · 444ms
@@ -6825,17 +5541,15 @@ proxy-groups:
   - 🟢 By EbraSha 🌑 · 444ms
   - 🟢 By EbraSha 🦾 · 444ms
   - 🟢 SG 🇸🇬 | @Raydikalx | FF69D9 · 444ms
-  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 444ms
+  - 🟢 以色列 002 · 444ms
   - 🟢 🇸🇬SG(AzadNet.t.me) · 444ms
   - '🟢 🇸🇬SG(AzadNet.t.me) · 444ms #2'
   - 🟢 vmess-2075874594 · 444ms
-  - 🟢 GH_v2rayng-5829 · 444ms
-  - 🟢 free1_vpn-5830 · 444ms
-  - 🟢 以色列 002 · 444ms
   - 🟢 vmess-1871754031 · 444ms
   - 🟢 🌐 VMESS | 149.88.23.207:18000 | AUTH:769ms · 444ms
   - 🟢 SG 🇸🇬 | @Raydikalx | 4DD190 · 444ms
   - '🟢 Singapore · 444ms #2'
+  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #161 · 445ms'
   - 🟢 [🌐 XX] VMess-tcp | src:blueknight-sub · 445ms
   - 🟢 [🇸🇬 SG] VMess-raw | src:sub-905c42f672 · 445ms
   - '🟢 [🇸🇬 SG] VMess-raw | src:sub-905c42f672 · 445ms #2'
@@ -6843,16 +5557,19 @@ proxy-groups:
   - 🟢 [🇸🇬 SG] VMess-tcp | src:sub-905c42f672 · 445ms
   - 🟢 [🇸🇬 SG] VMess-tcp | src:au1rxx-v2ray-b64 · 445ms
   - 🟢 [🌐 XX] VMess-tcp | src:sub-905c42f672 · 445ms
-  - 🟢 https://t.me/ForceRunVPN-🇸🇬-Singapore-605ms-Datacamp Limited · 445ms
-  - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 445ms
   - 🟢 [🇸🇬] [vm-no-ra] [261222-142506.794] · 445ms
   - 🟢 4Sarina-01d5fa0cd2 · 445ms
+  - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 445ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 09 · 445ms
   - 🟢 🇸🇬 Singapore | VMESS | RAW 06 · 445ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 15 · 445ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 19 · 445ms
-  - 🟢 SG 🇸🇬 | @jojo_config | CE47F7 · 445ms
   - 🟢 >>@freeland8 · 445ms
+  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 445ms
+  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 445ms #2'
+  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 445ms #3'
+  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 445ms #4'
+  - 🟢 SG 🇸🇬 | @jojo_config | CE47F7 · 445ms
   - 🟢 🇸🇬 199 - SG - VMess - 18000 · 445ms
   - 🟢 🇸🇬 275 - SG - VMess - 18000 · 445ms
   - 🟢 🇸🇬 68 - SG - VMess - 18000 · 445ms
@@ -6874,38 +5591,31 @@ proxy-groups:
   - 🟢 By EbraSha 🌀 · 445ms
   - '🟢 By EbraSha 🎯 · 445ms #2'
   - 🟢 By EbraSha 🧲 · 445ms
-  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 445ms
-  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 445ms #2'
-  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 445ms #3'
-  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 445ms #4'
   - 🟢 vmess-2014571695 · 445ms
-  - 🟢 🇸🇬 SG · Singapore · Vmess · 491ms | 478 · 445ms
-  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #161 · 445ms'
   - 🟢 vmess-2170397951 · 445ms
   - 🟢 Singapore · 445ms
   - 🟢 [🌐 XX] VMess-tcp | src:blueknight-sub · 446ms
   - '🟢 [🌐 XX] VMess-tcp | src:blueknight-sub · 446ms #2'
-  - 🟢 [🇸🇬 SG] VMess-tcp | src:sub-7a13c5ecd0 · 446ms
   - 🟢 [🇸🇬 SG] VMess-tcp | src:sub-4437d1843b · 446ms
   - 🟢 [🌐 XX] VMess-tcp | src:sub-216111b139 · 446ms
   - 🟢 [🌐 XX] VMess-raw | src:sub-905c42f672 · 446ms
   - 🟢 [🌐 XX] VMess-tcp | src:au1rxx-v2ray-b64 · 446ms
-  - 🟢 [🇸🇬 SG] VMess-tcp | src:page-424fe00af7 · 446ms
   - 🟢 [🇸🇬 SG] VMess-tcp | src:sub-905c42f672 · 446ms
   - 🟢 [🇸🇬 SG] VMess-tcp | src:au1rxx-v2ray-b64 · 446ms
   - '🟢 [🌐 XX] VMess-raw | src:sub-905c42f672 · 446ms #2'
   - 🟢 [🌐 XX] VMess-tcp | src:sub-0412351d9b · 446ms
-  - 🟢 >>@V2rayNG3::XX · 446ms
-  - 🟢 @FarazV2ray · 446ms
+  - 🟢 4FreeIran-37b432bad9 · 446ms
   - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 446ms
   - 🟢 [OpenRay] 🇸🇬SG-38 · 446ms
-  - 🟢 [OpenRay] 🇸🇬SG-162 · 446ms
-  - 🟢 4FreeIran-37b432bad9 · 446ms
+  - 🟢 🇸🇬255272 | ⚡️Telegram = t.me/SOSkeyNET · 446ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 28 · 446ms
   - 🟢 🇸🇬 Singapore | VMESS | RAW 09 · 446ms
   - 🟢 🇸🇬 Singapore | VMESS | RAW 02 · 446ms
+  - 🟢 >>@V2rayNG3::XX · 446ms
+  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 446ms
+  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 446ms #2'
+  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 446ms #3'
   - 🟢 SG 🇸🇬 | @jojo_config | FF69D9 · 446ms
-  - 🟢 🇸🇬255272 | ⚡️Telegram = t.me/SOSkeyNET · 446ms
   - 🟢 🇸🇬 29 - SG - VMess - 18000 · 446ms
   - 🟢 🇸🇬 34 - SG - VMess - 18000 · 446ms
   - 🟢 🇸🇬 445 - SG - VMess - 18000 · 446ms
@@ -6927,24 +5637,21 @@ proxy-groups:
   - '🟢 By EbraSha 🦇 · 446ms #2'
   - 🟢 By EbraSha 🛜 · 446ms
   - 🟢 By EbraSha 🧪 · 446ms
-  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 446ms
-  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 446ms #2'
-  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 446ms #3'
   - 🟢 vmess-2076108514 · 446ms
   - 🟢 vmess-2072453313 · 446ms
   - 🟢 vmess-1854337864 · 446ms
   - 🟢 [🌐 XX] VMess-tcp | src:blueknight-sub · 447ms
-  - 🟢 [🌐 XX] VMess-tcp | src:barry-far-all · 447ms
   - 🟢 [🇸🇬 SG] VMess-tcp | src:sub-905c42f672 · 447ms
   - 🟢 [🌐 XX] VMess-tcp | src:au1rxx-v2ray-b64 · 447ms
-  - 🟢 FREE-SG-au-a1c4d8 · 447ms
   - 🟢 [🇸🇬] [vm-no-ra] [261222-142506.885] · 447ms
-  - 🟢 [OpenRay] 🇸🇬SG-74 · 447ms
-  - 🟢 🇸🇬 新加坡 | vmess | 14 · 447ms
-  - 🟢 Config 3 - @lebertad · 447ms
-  - 🟢 新加坡22 · 447ms
-  - 🟢 SG 🇸🇬 | @jojo_config | 4692CE · 447ms
   - 🟢 >>@V2rayNG3 · 447ms
+  - 🟢 FREE-SG-au-a1c4d8 · 447ms
+  - 🟢 新加坡22 · 447ms
+  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 447ms
+  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 447ms #2'
+  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 447ms #3'
+  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 447ms #4'
+  - 🟢 SG 🇸🇬 | @jojo_config | 4692CE · 447ms
   - 🟢 [OpenRay] 🇸🇬 SG-649 ⚡ By EbraSha · 447ms
   - 🟢 🇸🇬 50 - SG - VMess - 18000 · 447ms
   - 🟢 🇸🇬 116 - SG - VMess - 18000 · 447ms
@@ -6962,22 +5669,21 @@ proxy-groups:
   - 🟢 By EbraSha 🔮 · 447ms
   - 🟢 By EbraSha 📀 · 447ms
   - '🟢 By EbraSha 🧨 · 447ms #2'
-  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 447ms
-  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 447ms #2'
-  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 447ms #3'
-  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 447ms #4'
   - 🟢 🆔v2ray1_ng 🔓 VM-TCP-N/A ❔ XX 219ms · 447ms
   - 🟢 Singapore · 447ms
   - '🟢 Singapore · 447ms #2'
   - 🟢 [source-claimed] [🇸🇬 SG] VMess-tcp | src:0xradikal-all · 448ms
   - 🟢 🌐 Anycast-IP | 🇨🇦 🇨🇿 | [BL] · 448ms
+  - 🟢 𔒰‎ ＳＥＧＡＲＯ · 448ms
   - 🟢 SG 🇸🇬 | @Raydikalx | 4692CE · 448ms
   - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 448ms
   - 🟢 🇸🇬_新加坡 · 448ms
-  - 🟢 𔒰‎ ＳＥＧＡＲＯ · 448ms
   - 🟢 Singapore · 448ms
   - 🟢 🇸🇬 Singapore | VMESS | RAW 08 · 448ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 02 · 448ms
+  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 448ms
+  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 448ms #2'
+  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 448ms #3'
   - 🟢 🇸🇬 167 - SG - VMess - 18000 · 448ms
   - 🟢 🇸🇬 54 - SG - VMess - 18000 · 448ms
   - 🟢 By EbraSha 🪖 · 448ms
@@ -6994,12 +5700,10 @@ proxy-groups:
   - 🟢 By EbraSha 🕶️ · 448ms
   - '🟢 🔥Join+Telegram:@Farah_VPN🟣 · 448ms #2'
   - 🟢 @nekopingbot_9879 · 448ms
-  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 448ms
-  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 448ms #2'
-  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 448ms #3'
   - 🟢 🇸🇬SG(AzadNet.t.me) · 448ms
   - '🟢 10085. VMESS | SNI: ww11.levikogjgfdd.ir | TG: @wlrustg · 448ms'
-  - 🟢 [🇸🇬 SG] VMess-tcp | src:page-424fe00af7 · 449ms
+  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #162 · 449ms'
+  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #163 · 449ms'
   - 🟢 [🇸🇬 SG] VMess-tcp | src:sub-905c42f672 · 449ms
   - 🟢 [🇸🇬 SG] VMess-tcp | src:sub-0412351d9b · 449ms
   - 🟢 [🇸🇬] [vm-no-ra] [261222-142506.703] · 449ms
@@ -7007,6 +5711,7 @@ proxy-groups:
   - 🟢 🇸🇬 Singapore | VMESS | RAW 04 · 449ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 13 · 449ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 05 · 449ms
+  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 449ms
   - 🟢 🇸🇬 273 - SG - VMess - 18000 · 449ms
   - 🟢 🇸🇬 48 - SG - VMess - 18000 · 449ms
   - 🟢 🇸🇬 42 - SG - VMess - 18000 · 449ms
@@ -7026,12 +5731,8 @@ proxy-groups:
   - 🟢 By EbraSha 🔐 · 449ms
   - 🟢 By EbraSha 📱 · 449ms
   - 🟢 By EbraSha 🚀 · 449ms
-  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 449ms
   - 🟢 🇸🇬SG(AzadNet.t.me) · 449ms
   - 🟢 https://t.me/ForceRunVPN-🇸🇬-Singapore-654ms-Datacamp Limited · 449ms
-  - 🟢 NotorVPN 🇸🇬 VMess · 4311 · 449ms
-  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #162 · 449ms'
-  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #163 · 449ms'
   - '🟢 10084. VMESS | SNI: 149.88.23.207 | TG: @wlrustg · 449ms'
   - 🟢 Singapore · 449ms
   - 🟢 [🇸🇬 SG] VMess-tcp | src:arshiacomplus-extractor · 450ms
@@ -7043,6 +5744,10 @@ proxy-groups:
   - 🟢 🇸🇬 Singapore | VMESS | TCP 23 · 450ms
   - 🟢 >>@v2rayngvpn · 450ms
   - 🟢 >>@v2ray1_ng · 450ms
+  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 450ms
+  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 450ms #2'
+  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 450ms #3'
+  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 450ms #4'
   - 🟢 🇸🇬 165 - SG - VMess - 18000 · 450ms
   - 🟢 🇸🇬 31 - SG - VMess - 18000 · 450ms
   - 🟢 🇸🇬 488 - SG - VMess - 18000 · 450ms
@@ -7058,11 +5763,6 @@ proxy-groups:
   - 🟢 By EbraSha 🕹️ · 450ms
   - 🟢 By EbraSha 🛸 · 450ms
   - 🟢 By EbraSha 🦇 · 450ms
-  - 🟢 @proxy_online_net · 450ms
-  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 450ms
-  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 450ms #2'
-  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 450ms #3'
-  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 450ms #4'
   - 🟢 Singapore · 450ms
   - '🟢 Singapore · 450ms #2'
   - 🟢 [🌐 XX] VMess-tcp | src:blueknight-sub · 451ms
@@ -7070,11 +5770,11 @@ proxy-groups:
   - '🟢 [🌐 XX] VMess-tcp | src:blueknight-sub · 451ms #3'
   - 🟢 [🌐 XX] VMess-tcp | src:sub-0412351d9b · 451ms
   - 🟢 Telegram:@v2rayng3 · 451ms
-  - '🟢 Telegram:@v2rayng3 · 451ms #2'
   - 🟢 4FreeIran-207ef59865 · 451ms
-  - 🟢 🇩🇪 Germany • 703.9ms • mrdevmohamed · 451ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 06 · 451ms
   - 🟢 新加坡22 · 451ms
+  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 451ms
+  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 451ms #2'
   - 🟢 🇸🇬 92 - SG - VMess - 18000 · 451ms
   - 🟢 🇸🇬 21 - SG - VMess - 18000 · 451ms
   - 🟢 👉🆔@v2ray_configs_pool📡🇸🇬®️Singapore©️Singapore🅿️ping:182.13ms · 451ms
@@ -7082,18 +5782,16 @@ proxy-groups:
   - 🟢 By EbraSha 🧿 · 451ms
   - 🟢 By EbraSha 🌌 · 451ms
   - 🟢 By EbraSha 🐉 · 451ms
-  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 451ms
-  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 451ms #2'
   - 🟢 vmess-1842087184 · 451ms
   - 🟢 vmess-1853342713 · 451ms
   - 🟢 vmess-1853333212 · 451ms
   - 🟢 Singapore · 451ms
   - '🟢 Singapore · 451ms #2'
+  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #165 · 452ms'
   - 🟢 [🌐 XX] VMess-tcp | src:sub-1c4e8c8bb3 · 452ms
   - 🟢 [source-claimed] [🇸🇬 SG] VMess-tcp | src:4n0nymou3-all · 452ms
   - 🟢 [🌐 XX] VMess-tcp | src:sub-905c42f672 · 452ms
   - '🟢 [🌐 XX] VMess-tcp | src:sub-905c42f672 · 452ms #2'
-  - 🟢 >>@V2rayNG3::XX · 452ms
   - 🟢 Singapore · 452ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 25 · 452ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 27 · 452ms
@@ -7110,23 +5808,22 @@ proxy-groups:
   - 🟢 SG 🇸🇬 | @Raydikalx | 4692CE · 452ms
   - 🟢 By EbraSha 🚧 · 452ms
   - 🟢 🇸🇬 1143 - SG - VMess - 18000 · 452ms
-  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #165 · 452ms'
   - 🟢 @proxy_online_net · 452ms
   - 🟢 US 🇺🇸 | @v2ray_xray_configs | 978aa · 453ms
   - 🟢 4Nika-c1d97c9d06 · 453ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 26 · 453ms
+  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 453ms
+  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 453ms #2'
   - 🟢 🇸🇬 71 - SG - VMess - 18000 · 453ms
   - 🟢 🇸🇬 852 - SG - VMess - 18000 · 453ms
   - 🟢 By EbraSha 🗿 · 453ms
-  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 453ms
-  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 453ms #2'
   - 🟢 🇸🇬 371 - SG - VMess - 18000 · 453ms
+  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #160 · 454ms'
   - 🟢 [🇸🇬] [vm-no-ra] [261222-142506.749] · 454ms
-  - 🟢 By EbraSha 🌪️ · 454ms
-  - 🟢 By EbraSha 👑 · 454ms
   - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 454ms
   - 🟢 🌐 https://t.me/ConfigsDuke VMESS-XX · 454ms
-  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #160 · 454ms'
+  - 🟢 By EbraSha 🌪️ · 454ms
+  - 🟢 By EbraSha 👑 · 454ms
   - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 455ms
   - 🟢 [🌐 XX] VMess-tcp | src:sub-905c42f672 · 455ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 18 · 455ms
@@ -7135,88 +5832,64 @@ proxy-groups:
   - 🟢 By EbraSha 🐺 · 455ms
   - 🟢 [🌐 XX] VMess-raw | src:au1rxx-v2ray-b64 · 456ms
   - 🟢 [🌐 XX] VMess-tcp | src:sub-905c42f672 · 456ms
-  - 🟢 🇩🇪 Germany • 730ms • mrdevmohamed · 456ms
   - 🟢 🇸🇬 245 - SG - VMess - 18000 · 456ms
   - 🟢 By EbraSha 🔮 · 456ms
   - 🟢 [OpenRay] 🇸🇬 SG-726 ⚡ By EbraSha · 456ms
   - 🟢 By EbraSha 🌐 · 457ms
-  - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 457ms
   - 🟢 [🌐 XX] VMess-tcp | src:sub-905c42f672 · 458ms
   - '🟢 [🌐 XX] VMess-tcp | src:sub-905c42f672 · 458ms #2'
   - 🟢 Singapore · 458ms
   - 🟢 vmess-2075874594 · 463ms
-  - 🟢 🌐 Anycast-IP | 🇺🇸 | [BL] · 464ms
   - 🟢 US 🇺🇸 | @Raydikalx | D446C3 · 465ms
   - 🟢 🇺🇸 USA | VMESS | WS • TLS 80 · 466ms
-  - 🟢 proxy-82 · 466ms
   - 🟢 🇽🇽XX(AzadNet.t.me) · 467ms
-  - 🟢 🇹🇷_Турция_❄️_📶_🌨️ · 468ms
-  - '🟢 🇷🇺➜🇩🇪 GidroksiFree #1 | 🔗Каскад | 🔴WIFI | 657ms | ↓0.0Mbps · 469ms'
   - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 469ms
   - 🟢 🇺🇸 United States, Chicago | 🌐 | [BL] · 472ms
   - 🟢 🌐 https://t.me/ConfigsDuke VMESS-XX · 472ms
   - 🟢 vmess-1827954165 · 474ms
   - 🟢 vmess-1828395418 · 476ms
-  - '🟢 🇩🇪 LTE - Обход глушилок #64 · 484ms'
-  - 🟢 QuorConnect 🇳🇱 · 486ms
   - 🟢 vmess-1827161063 · 487ms
   - 🟢 4FreeIran-b0c4dd1c6b · 497ms
-  - 🟢 4FreeIran-531243b4e5 · 501ms
   - 🟢 US美国(mibei77.com 米贝节点分享) · 530ms
-  - '🟢 Channel id: @ShadowProxy66-113 🇺🇸 · 533ms'
-  - 🟢 🇺🇸 США 4829 · 533ms
   - 🟢 🇺🇸 United States, Chicago | 🌐 | [BL] · 534ms
   - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 536ms
   - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 659ms
   - 🟢 🇯🇵 日本 | JPN · 703ms
+  - '🟢 🌀 CYBERPORTAL | White Keys #2005 t.me/rjsxrd · 723ms'
   - 🟢 🔒 · 726ms
-  - 🟢 SUB12 🇭🇰 154 · 825ms
   - 🟢 [🇰🇷 KR] VLESS-ws | src:automergepublicnodes-list · 858ms
-  - '🟢 🇩🇪 56 • германия • обход #3 · 868ms'
-  - 🟢 [🌐 XX] VLESS-ws | src:sub-1c4e8c8bb3 · 872ms
-  - 🟢 [🌐 XX] VLESS-ws | src:ripaojiedian-freenode · 893ms
   - 🟢 🇺🇸 United States - 18.238.217.32 - By q31r · 913ms
-  - 🟢 US44 · 1015ms
   - 🟢 SG · 1037ms
+  - 🟢 node_all_283 · 1038ms
+  - 🟢 QuorConnect 🇨🇿 · 1050ms
+  - 🟢 🌐 Anycast-IP | 🇩🇪 🇹🇷 [*CIDR] VK · 1051ms
+  - '🟢 🇩🇪 LTE - Обход глушилок #59 · 1063ms'
   - 🟢 🇸🇬 Singapore Singapore (Outram) | ⏱1718ms | ⚡282KB/s | @NamazVPN · 1101ms
-  - 🟢 4Mohsen-2eedd3b79c · 1476ms
-  - 🟢 🇽🇽XX(AzadNet.t.me) · 1686ms
+  - 🟢 [OpenRay] 🌐XX-1309 · 1348ms
+  - 🟢 [OpenRay] 🌐XX-893 · 1475ms
+  - 🟢 SUB22 🇧🇪 19 · 1479ms
+  - 🟢 🇺🇸 United States, St Louis (Downtown) | [BL] · 1480ms
+  - '🟢 🌀 CYBERPORTAL | CIDR White Checked RU | 🇩🇪 Германия · 🇹🇷 Турция #14 · 1483ms'
   - '🟢 🌀 CYBERPORTAL | White Keys #2052 t.me/rjsxrd · 1892ms'
-  - 🟢 US 🇺🇸 | @Raydikalx | AC3ED6 · 2094ms
-  - 🟢 [🌐 XX] VMess-ws | src:sub-1df06b94c6 · 2101ms
-  - 🟢 [🌐 XX] VMess-ws | src:blueknight-sub · 2179ms
-  - 🟢 [🌐 XX] VMess-ws | src:sub-216111b139 · 2420ms
-  - 🟢 [🌐 XX] VMess-ws | src:sub-216111b139 · 2426ms
-  - 🟢 [🌐 XX] VMess-ws | src:hidashimora-22 · 2436ms
-  - 🟢 [🌐 XX] VMess-ws | src:sub-216111b139 · 2492ms
-  - 🟢 🌐 https://t.me/ConfigsDuke VMESS-XX · 2629ms
-  - '🟢 4766. VMESS | SNI: v2ray1.dozapp.xyz | TG: @wlrustg · 2823ms'
-  - 🟢 🌐 https://t.me/ConfigsDuke VMESS-XX · 2839ms
-  - 🟢 🇨🇦 Canada (сервер) | 🇩🇪 Germany (выход 2a01:4f8:c010:24b7::1) | @RaViraNet t.me/rjsxrd
-    · 2926ms
-  - 🟢 [9812][US][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-31][2026-12-31
-    · 2937ms
-  - 🟢 🇨🇦 Canada (сервер) | 🇩🇪 Germany (выход 2a01:4f8:c010:24b7::1) | @RaViraNet t.me/rjsxrd
-    · 2939ms
-  - '🟢 🌀 CYBERPORTAL | White Keys #1252 t.me/rjsxrd · 2939ms'
-  - 🟢 [🌐 XX] VMess-ws | src:sub-216111b139 · 3332ms
-  - 🟢 >>@FreakConfig · 3402ms
-  - 🟢 >>@v2nodes · 3562ms
-  - 🟢 🌐 https://t.me/ConfigsDuke VMESS-XX · 3567ms
-  - 🟢 >>@v2ray1_ng · 3598ms
-  - 🟢 >>@v2ray1_ng · 4005ms
+  - 🟢 [OpenRay] 🌐XX-856 · 2140ms
+  - 🟢 4Kian-6582ff7c79 · 2766ms
+  - '🟢 Channel id: @ShadowProxy66-1889 🇺🇸 · 2838ms'
+  - 🟢 [source-claimed] [🌐 XX] VLESS-ws | src:0xradikal-all · 3429ms
+  - '🟢 🇺🇸 United States | TG: @HardVpn_robot t.me/rjsxrd · 3507ms'
+  - 🟢 🇨🇭 Switzerland - 194.147.173.117 - By q31r · 3523ms
   - 🟢 CA 🇨🇦 | @Raydikalx | 738F81 · 4342ms
   - 🟢 🇺🇸 USA | VMESS | WS • TLS 98 · 4348ms
   - 🟢 IRAN_V2PING@ · 4354ms
   - 🟢 >>@configV2rayNG · 4361ms
   - 🟢 [🌐 XX] VMess-ws | src:blueknight-sub · 4379ms
-  - 🟢 🌐 https://t.me/ConfigsDuke VMESS-XX · 4568ms
+  - 🟢 [OpenRay] 🌐XX-907 · 4462ms
+  - 🟢 SUB22 🌐 243 · 4563ms
+  - 🟢 🇪🇺 AetrisVPN · 4568ms
   - 🟢 🇽🇽XX(AzadNet.t.me) · 4613ms
   - 🟢 🇽🇽XX(AzadNet.t.me) · 4614ms
   - 🟢 🌐 VMESS-WS-TLS | 104.21.91.53:8443 | AUTH:5525ms · 4614ms
-  - 🟢 [OpenRay] 🌐XX-856 · 4644ms
+  - 🟢 [source-claimed] [🌐 XX] VLESS-ws | src:0xradikal-all · 4823ms
   - 🟢 🌐 https://t.me/ConfigsDuke VMESS-XX · 4918ms
-  - 🟢 [🌐 XX] VMess-ws | src:sub-216111b139 · 4928ms
   - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 4937ms
   - 🟢 [OpenRay] 🌐XX-803 · 4938ms
   - 🟢 [🌐 XX] VMess-ws | src:blueknight-sub · 4939ms
@@ -7227,142 +5900,87 @@ proxy-groups:
   type: select
   proxies:
   - ♻️ Auto
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 37ms
   - 🟢 VLESS-104.19.47.188 · 41ms
-  - 🟢 [🌐 XX] VLESS-ws | src:sub-4dea008b8e · 44ms
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 46ms
   - 🟢 4Jadi-4601525d92 · 49ms
   - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 50ms
   - '🟢 🇰🇷 [VL] Южная Корея #581 | РосТуннель t.me/rjsxrd · 54ms'
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 54ms
   - 🟢 4Nika-c414bf41b5 · 54ms
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 57ms
   - 🟢 🇺🇸US_3100|2.4MB/s|B004-260618 [b0ae46d0f41d] · 59ms
   - 🟢 [🌐 XX] VLESS-ws | src:collector-ui-configs · 61ms
-  - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 63ms
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 64ms
   - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 65ms
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 66ms
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇮🇶 🇯🇵 🇸🇪 | [BL] · 67ms
   - 🟢 🇺🇸US_3106|2.7MB/s|B004-260618 [b66ad58c4bfb] · 68ms
   - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 68ms
-  - '🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 68ms #2'
   - 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 68ms
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇩🇪 🇫🇮 | [BL] · 68ms
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 69ms
   - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 71ms
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 73ms
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇮🇶 🇯🇵 🇸🇪 | [BL] · 73ms
-  - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 75ms
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 75ms
-  - '🟢 🇨🇳 [VL] Китай #1426 | РосТуннель t.me/rjsxrd · 76ms'
-  - 🟢 [🌐 XX] VLESS-ws | src:sub-4dea008b8e · 78ms
-  - 🟢 [🌐 XX] VLESS-ws | src:sub-1df06b94c6 · 79ms
   - 🟢 🇺🇸 United States - 172.66.1.12 - By q31r · 79ms
-  - 🟢 4Nika-a316792b94 · 79ms
   - 🟢 CA 🇨🇦 | @Raydikalx | 74F899 · 82ms
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 83ms
-  - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 85ms
   - '🟢 🇸🇬 新加坡 | SGP #2 · 87ms'
-  - '🟢 🇸🇪 [VL] Швеция #1240 | РосТуннель t.me/rjsxrd · 88ms'
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 88ms
   - 🟢 🇺🇸US_3123|3.2MB/s|B004-260618 [d8bbfd89e911] · 92ms
   - 🟢 🌐 VLESS-WS-TLS | 104.17.44.17:443 | AUTH:180ms · 98ms
-  - '🟢 🇺🇸 [VL] США #9822 | РосТуннель t.me/rjsxrd · 102ms'
   - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 104ms
   - 🟢 美国806 · 108ms
   - 🟢 🇺🇸 USA | VMESS | TCP 281 · 110ms
-  - 🟢 🇺🇸 https://t.me/ConfigsDuke VMESS-US · 120ms
-  - '🟢 0156 | 🇺🇸 United States | [797ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg · 121ms'
   - 🟢 🇺🇸 USA | VMESS | TCP 275 · 121ms
   - 🟢 🇺🇸 USA | VMESS | TCP 168 · 121ms
-  - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 121ms
-  - 🟢 🇨🇦 Canada • 410.7ms • mrdevmohamed · 123ms
   - 🟢 🇺🇸 https://t.me/ConfigsDuke VMESS-US · 123ms
-  - 🟢 v2rayngvpn-5555 · 123ms
-  - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 124ms
-  - 🟢 [OpenRay] 🇨🇦CA-56 · 124ms
-  - 🟢 🇺🇸 https://t.me/ConfigsDuke VMESS-US · 124ms
-  - 🟢 🇺🇸US_56|1.4MB/s|A004-260618 · 124ms
-  - 🟢 🇺🇸US_139|1.4MB/s|M003-260806 · 124ms
-  - 🟢 🇺🇸US_268|1.3MB/s|A004-260618 · 124ms
-  - 🟢 US 🇺🇸 | @Raydikalx | 101269 · 125ms
-  - 🟢 [1824][US][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-31][2026-12-31
-    · 126ms
-  - 🟢 𔒰‎ ＳＥＧＡＲＯ · 126ms
-  - 🟢 4Jadi-276d434fe9 · 126ms
-  - 🟢 🇺🇸 https://t.me/ConfigsDuke VMESS-US · 126ms
-  - 🟢 [2032][US][0][VMESS][None][v2rayngvpn][2026-12-27][2026-12-31 04:05] · 127ms
-  - 🟢 🇺🇸 United States | ⏱3923ms | ⚡172KB/s | @NamazVPN · 127ms
   - 🟢 [source-claimed] [🇨🇦 CA] VMess-tcp | src:0xradikal-all · 128ms
-  - 🟢 [🇺🇸 US] VMess-tcp | src:pasimand-config · 129ms
-  - 🟢 [🇺🇸 US] VMess-tcp | src:shabane-merged · 129ms
-  - '🟢 0154 | 🇺🇸 United States | [794ms0.0mbps] | 🏴 Black | TG: @FlareFeedtg · 129ms'
   - 🟢 🇺🇸 USA | VMESS | TCP 219 · 129ms
-  - 🟢 [🇨🇦 CA] VMess-tcp | src:barry-far-all · 130ms
   - 🟢 4Sarina-37e6ac10ae · 130ms
-  - 🟢 @NetBazChannel · 130ms
   - 🟢 🇺🇸US_2350|1.1MB/s|B007-260618 · 132ms
   - 🟢 美国806 · 133ms
-  - 🟢 🇺🇸US_2444|1.3MB/s|A004-260618 · 133ms
-  - 🟢 🇺🇸 https://t.me/ConfigsDuke VMESS-US · 135ms
-  - 🟢 🇺🇸 https://t.me/ConfigsDuke VMESS-US · 137ms
-  - 🟢 🇺🇸US_11|1.3MB/s|B007-260618 · 137ms
-  - 🟢 🇺🇸US_145|1.3MB/s|A004-260618 · 137ms
-  - 🟢 CA 🇨🇦 | @jojo_config | 3E46DE · 138ms
-  - 🟢 🇺🇸US_5|1.7MB/s|A004-260618 · 138ms
-  - 🟢 CA 🇨🇦 | @Raydikalx | 3E46DE · 139ms
-  - 🟢 @monix_shop8 🇨🇦 · 140ms
-  - 🟢 🇺🇸US_103|1.6MB/s|A004-260618 · 140ms
-  - 🟢 🇺🇸US_178|1.8MB/s|A004-260618 · 141ms
-  - 🟢 @B2Hub · 142ms
-  - 🟢 @monix_shop8 🇨🇦 · 142ms
-  - '🟢 @B2Hub · 142ms #2'
-  - 🟢 🇺🇸US_1480|1.7MB/s|M003-260806 · 142ms
-  - 🟢 CA 🇨🇦 | @Raydikalx | F1A49E · 143ms
-  - 🟢 🇺🇸US_110|1.7MB/s|A004-260618 · 143ms
-  - 🟢 🇺🇸US_1763|1.2MB/s|A004-260618 · 143ms
-  - 🟢 🇺🇸US_292|1.6MB/s|A004-260618 · 143ms
-  - 🟢 @vpnclashfa - 3897 · 144ms
-  - 🟢 🇺🇸 https://t.me/ConfigsDuke VMESS-US · 145ms
-  - 🟢 🇺🇸 https://t.me/ConfigsDuke VMESS-US · 146ms
-  - 🟢 US🇺🇸 | 84.17.41.2-18000 | 75.2ms · 146ms
-  - 🟢 🇺🇸US_24|1.3MB/s|A004-260618 · 147ms
-  - 🟢 🇺🇸US_25|1.8MB/s|A004-260618 · 147ms
-  - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 148ms
-  - 🟢 🇺🇸US_53|1.7MB/s|A004-260618 · 148ms
-  - 🟢 🇺🇸US_1956|1.3MB/s|A004-260618 · 149ms
-  - 🟢 [2281][US][0][VMESS][None][None][Unknown][Unknown] · 152ms
   - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 154ms
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 154ms
-  - 🟢 🇺🇸 https://t.me/ConfigsDuke VMESS-US · 155ms
-  - 🟢 🇺🇸US_34|1.6MB/s|M003-260806 · 155ms
-  - 🟢 🇺🇸US_83|1.3MB/s|A004-260618 · 156ms
-  - 🟢 🇺🇸 https://t.me/ConfigsDuke VMESS-US · 157ms
-  - 🟢 🇺🇸US_132|1.3MB/s|A004-260618 · 157ms
-  - 🟢 🇺🇸US_25|1.7MB/s|A004-260618 · 157ms
-  - 🟢 🌐 Anycast-IP | 🇨🇦 🇫🇮 | [BL] · 160ms
-  - 🟢 🇺🇸US_141|1.3MB/s|B004-260618 · 160ms
   - 🟢 🌐 Anycast-IP | 🇺🇸 | [BL] · 186ms
   - 🟢 [🇺🇸 US] VMess-ws | src:sub-757c8dc370 · 191ms
   - 🟢 vmess-2025739214 · 192ms
-  - 🟢 [🌐 XX] VMess-ws | src:igareck-ss-all · 222ms
   - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 226ms
   - 🟢 CL 🇨🇱 | @Raydikalx | D0A559 · 288ms
   - 🟢 [🇨🇱 CL] VMess-ws | src:sub-757c8dc370 · 292ms
+  - 🟢 🇺🇸 United States, Santa Clara | [BL] · 308ms
   - 🟢 🇨🇱 Чили — Курико 👻 - @Raydikalx · 322ms
-  - 🟢 🌐 Anycast-IP | 🇺🇸 | [BL] · 341ms
   - 🟢 [🌐 XX] VMess-ws | src:igareck-ss-all · 363ms
   - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 379ms
   - 🟢 [🇩🇪 DE] VLESS-ws | src:sub-757c8dc370 · 385ms
   - 🟢 [🇩🇪 DE] VLESS-ws | src:leon406-subcrawler-vless · 385ms
   - 🟢 [🇩🇪 DE] VLESS-ws | src:sub-757c8dc370 · 390ms
+  - 🟢 >>@V2rayNG3::XX · 398ms
+  - 🟢 🇸🇬 1133 - SG - VMess - 18000 · 398ms
+  - 🟢 [🇸🇬 SG] VMess-tcp | src:sub-757c8dc370 · 400ms
+  - 🟢 GH_v2rayng-5740 · 400ms
+  - 🟢 https://t.me/ForceRunVPN-🇸🇬-Singapore-669ms-Datacamp Limited · 401ms
+  - 🟢 🇩🇪 Germany • 684.8ms • mrdevmohamed · 401ms
+  - 🟢 [🇸🇬 SG] VMess-tcp | src:sub-757c8dc370 · 402ms
+  - 🟢 [🌐 XX] VMess-tcp | src:pasimand-config · 402ms
+  - 🟢 🇩🇪 Germany • 638.6ms • mrdevmohamed · 402ms
+  - 🟢 🇸🇬255272 | ⚡️Telegram = t.me/SOSkeyNET · 402ms
+  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 402ms
+  - 🟢 @𝐅𝐫𝐞𝐞𝐋𝐚𝐧𝐝𝟖 🔥9 · 402ms
+  - 🟢 🇸🇬255272 | ⚡️Telegram = t.me/SOSkeyNET · 403ms
+  - 🟢 [2256][SG][0][VMESS][None][None][Unknown][Unknown] · 403ms
+  - 🟢 [OpenRay] 🇸🇬SG-166 · 403ms
+  - 🟢 🇸🇬 AetrisVPN · 403ms
+  - '🟢 Channel : @Daily_Configs · 403ms'
+  - 🟢 🆔v2ray1_ng 🔓 VM-TCP-N/A ❔ XX 200ms · 403ms
+  - 🟢 🇸🇬255272 | ⚡️Telegram = t.me/SOSkeyNET · 404ms
+  - 🟢 [OpenRay] 🇸🇬SG-75 · 404ms
+  - 🟢 [OpenRay] 🇸🇬SG-216 · 404ms
+  - 🟢 🇩🇪 Germany • 641.7ms • mrdevmohamed · 404ms
+  - 🟢 v2ray1_ng-5741 · 404ms
+  - 🟢 🇸🇬 新加坡 | vmess | 51 · 405ms
+  - 🟢 Telegram:@v2rayng3 · 406ms
+  - 🟢 SG 🇸🇬 ┇ VMESS-TCP-NTLS - Datacamp Limited ┇ 149.88.23.207 · 406ms
+  - '🟢 Channel : @Daily_Configs · 407ms'
+  - 🟢 SG 🇸🇬 | @Raydikalx | CE47F7 · 408ms
+  - 🟢 [🇸🇬 SG] VMess-tcp | src:barry-far-all · 409ms
+  - 🟢 🇸🇬 新加坡 (Singapore) 1802 - aceo · 411ms
+  - 🟢 [🌐 XX] VMess-raw | src:sub-905c42f672 · 414ms
+  - 🟢 🇸🇬 SG · Singapore · Vmess · 669ms | 811 · 418ms
   - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 440ms
   - 🟢 🇸🇬 524 - SG - VMess - 18000 · 441ms
   - 🟢 By EbraSha 🧩 · 441ms
   - 🟢 Global 🌐 | @Raydikalx | 2630 · 441ms
   - 🟢 ✨ @NamiraConfigs | ❤️ وصل شدی جوین شو | ⚡ | 🇸🇬 · 441ms
   - 🟢 By EbraSha 👾 · 441ms
+  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #164 · 442ms'
   - 🟢 [🌐 XX] VMess-tcp | src:au1rxx-v2ray-b64 · 442ms
   - 🟢 4Kian-b76ed3f4e4 · 442ms
   - 🟢 SG 🇸🇬 | @Raydikalx | FF69D9 · 442ms
@@ -7374,25 +5992,22 @@ proxy-groups:
   - 🟢 By EbraSha 📶 · 442ms
   - 🟢 🇸🇬SG(AzadNet.t.me) · 442ms
   - 🟢 vmess-2051806150 · 442ms
-  - 🟢 SG 🇸🇬 | @Raydikalx | CE47F7 · 442ms
-  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #164 · 442ms'
   - 🟢 vmess-1873127534 · 442ms
   - 🟢 [🌐 XX] VMess-tcp | src:blueknight-sub · 443ms
   - '🟢 [🌐 XX] VMess-tcp | src:blueknight-sub · 443ms #2'
   - 🟢 [🇸🇬 SG] VMess-tcp | src:blueknight-sub · 443ms
   - 🟢 [🌐 XX] VMess-tcp | src:sub-905c42f672 · 443ms
+  - 🟢 [🇸🇬] [vm-no-ra] [261222-142506.840] · 443ms
+  - 🟢 [🇸🇬] [vm-no-ra] [261222-142506.931] · 443ms
+  - 🟢 4Jadi-d920f2013c · 443ms
   - 🟢 @FarazV2ray · 443ms
   - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 443ms
   - '🟢 🔥Join+Telegram:@Farah_VPN🟣 · 443ms #2'
-  - 🟢 [🇸🇬] [vm-no-ra] [261222-142506.840] · 443ms
-  - 🟢 [🇸🇬] [vm-no-ra] [261222-142506.931] · 443ms
-  - 🟢 [OpenRay] 🇸🇬SG-211 · 443ms
-  - 🟢 [OpenRay] 🌐XX-866 · 443ms
-  - 🟢 4Jadi-d920f2013c · 443ms
   - 🟢 Singapore · 443ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 24 · 443ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 04 · 443ms
   - 🟢 🇸🇬255272 | ⚡️Telegram = @GalaxyMVPN · 443ms
+  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 443ms
   - 🟢 🇸🇬 273 - SG - VMess - 18000 · 443ms
   - 🟢 🇸🇬 51 - SG - VMess - 18000 · 443ms
   - 🟢 🇸🇬 67 - SG - VMess - 18000 · 443ms
@@ -7406,7 +6021,6 @@ proxy-groups:
   - 🟢 By EbraSha 🚧 · 443ms
   - 🟢 By EbraSha 💎 · 443ms
   - 🟢 By EbraSha 🛰️ · 443ms
-  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 443ms
   - 🟢 vmess-1863422776 · 443ms
   - '🟢 Singapore · 443ms #2'
   - 🟢 🇸🇬 [BL] Сервер 681 · 443ms
@@ -7417,13 +6031,14 @@ proxy-groups:
   - 🟢 [🌐 XX] VMess-tcp | src:au1rxx-v2ray-b64 · 444ms
   - 🟢 [🇸🇬 SG] VMess-raw | src:sub-757c8dc370 · 444ms
   - 🟢 [🌐 XX] VMess-tcp | src:sub-905c42f672 · 444ms
-  - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 444ms
   - 🟢 4Jadi-1cd5273b3b · 444ms
+  - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 444ms
   - 🟢 Singapore · 444ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 17 · 444ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 22 · 444ms
   - 🟢 >>@v2nodes · 444ms
   - 🟢 🇸🇬SG-🚀@VPNine1 · 444ms
+  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 444ms
   - 🟢 🇸🇬 53 - SG - VMess - 18000 · 444ms
   - 🟢 🇸🇬 140 - SG - VMess - 18000 · 444ms
   - 🟢 By EbraSha 🔌 · 444ms
@@ -7434,17 +6049,15 @@ proxy-groups:
   - 🟢 By EbraSha 🌑 · 444ms
   - 🟢 By EbraSha 🦾 · 444ms
   - 🟢 SG 🇸🇬 | @Raydikalx | FF69D9 · 444ms
-  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 444ms
+  - 🟢 以色列 002 · 444ms
   - 🟢 🇸🇬SG(AzadNet.t.me) · 444ms
   - '🟢 🇸🇬SG(AzadNet.t.me) · 444ms #2'
   - 🟢 vmess-2075874594 · 444ms
-  - 🟢 GH_v2rayng-5829 · 444ms
-  - 🟢 free1_vpn-5830 · 444ms
-  - 🟢 以色列 002 · 444ms
   - 🟢 vmess-1871754031 · 444ms
   - 🟢 🌐 VMESS | 149.88.23.207:18000 | AUTH:769ms · 444ms
   - 🟢 SG 🇸🇬 | @Raydikalx | 4DD190 · 444ms
   - '🟢 Singapore · 444ms #2'
+  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #161 · 445ms'
   - 🟢 [🌐 XX] VMess-tcp | src:blueknight-sub · 445ms
   - 🟢 [🇸🇬 SG] VMess-raw | src:sub-905c42f672 · 445ms
   - '🟢 [🇸🇬 SG] VMess-raw | src:sub-905c42f672 · 445ms #2'
@@ -7452,16 +6065,19 @@ proxy-groups:
   - 🟢 [🇸🇬 SG] VMess-tcp | src:sub-905c42f672 · 445ms
   - 🟢 [🇸🇬 SG] VMess-tcp | src:au1rxx-v2ray-b64 · 445ms
   - 🟢 [🌐 XX] VMess-tcp | src:sub-905c42f672 · 445ms
-  - 🟢 https://t.me/ForceRunVPN-🇸🇬-Singapore-605ms-Datacamp Limited · 445ms
-  - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 445ms
   - 🟢 [🇸🇬] [vm-no-ra] [261222-142506.794] · 445ms
   - 🟢 4Sarina-01d5fa0cd2 · 445ms
+  - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 445ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 09 · 445ms
   - 🟢 🇸🇬 Singapore | VMESS | RAW 06 · 445ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 15 · 445ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 19 · 445ms
-  - 🟢 SG 🇸🇬 | @jojo_config | CE47F7 · 445ms
   - 🟢 >>@freeland8 · 445ms
+  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 445ms
+  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 445ms #2'
+  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 445ms #3'
+  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 445ms #4'
+  - 🟢 SG 🇸🇬 | @jojo_config | CE47F7 · 445ms
   - 🟢 🇸🇬 199 - SG - VMess - 18000 · 445ms
   - 🟢 🇸🇬 275 - SG - VMess - 18000 · 445ms
   - 🟢 🇸🇬 68 - SG - VMess - 18000 · 445ms
@@ -7483,38 +6099,31 @@ proxy-groups:
   - 🟢 By EbraSha 🌀 · 445ms
   - '🟢 By EbraSha 🎯 · 445ms #2'
   - 🟢 By EbraSha 🧲 · 445ms
-  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 445ms
-  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 445ms #2'
-  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 445ms #3'
-  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 445ms #4'
   - 🟢 vmess-2014571695 · 445ms
-  - 🟢 🇸🇬 SG · Singapore · Vmess · 491ms | 478 · 445ms
-  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #161 · 445ms'
   - 🟢 vmess-2170397951 · 445ms
   - 🟢 Singapore · 445ms
   - 🟢 [🌐 XX] VMess-tcp | src:blueknight-sub · 446ms
   - '🟢 [🌐 XX] VMess-tcp | src:blueknight-sub · 446ms #2'
-  - 🟢 [🇸🇬 SG] VMess-tcp | src:sub-7a13c5ecd0 · 446ms
   - 🟢 [🇸🇬 SG] VMess-tcp | src:sub-4437d1843b · 446ms
   - 🟢 [🌐 XX] VMess-tcp | src:sub-216111b139 · 446ms
   - 🟢 [🌐 XX] VMess-raw | src:sub-905c42f672 · 446ms
   - 🟢 [🌐 XX] VMess-tcp | src:au1rxx-v2ray-b64 · 446ms
-  - 🟢 [🇸🇬 SG] VMess-tcp | src:page-424fe00af7 · 446ms
   - 🟢 [🇸🇬 SG] VMess-tcp | src:sub-905c42f672 · 446ms
   - 🟢 [🇸🇬 SG] VMess-tcp | src:au1rxx-v2ray-b64 · 446ms
   - '🟢 [🌐 XX] VMess-raw | src:sub-905c42f672 · 446ms #2'
   - 🟢 [🌐 XX] VMess-tcp | src:sub-0412351d9b · 446ms
-  - 🟢 >>@V2rayNG3::XX · 446ms
-  - 🟢 @FarazV2ray · 446ms
+  - 🟢 4FreeIran-37b432bad9 · 446ms
   - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 446ms
   - 🟢 [OpenRay] 🇸🇬SG-38 · 446ms
-  - 🟢 [OpenRay] 🇸🇬SG-162 · 446ms
-  - 🟢 4FreeIran-37b432bad9 · 446ms
+  - 🟢 🇸🇬255272 | ⚡️Telegram = t.me/SOSkeyNET · 446ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 28 · 446ms
   - 🟢 🇸🇬 Singapore | VMESS | RAW 09 · 446ms
   - 🟢 🇸🇬 Singapore | VMESS | RAW 02 · 446ms
+  - 🟢 >>@V2rayNG3::XX · 446ms
+  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 446ms
+  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 446ms #2'
+  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 446ms #3'
   - 🟢 SG 🇸🇬 | @jojo_config | FF69D9 · 446ms
-  - 🟢 🇸🇬255272 | ⚡️Telegram = t.me/SOSkeyNET · 446ms
   - 🟢 🇸🇬 29 - SG - VMess - 18000 · 446ms
   - 🟢 🇸🇬 34 - SG - VMess - 18000 · 446ms
   - 🟢 🇸🇬 445 - SG - VMess - 18000 · 446ms
@@ -7536,24 +6145,21 @@ proxy-groups:
   - '🟢 By EbraSha 🦇 · 446ms #2'
   - 🟢 By EbraSha 🛜 · 446ms
   - 🟢 By EbraSha 🧪 · 446ms
-  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 446ms
-  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 446ms #2'
-  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 446ms #3'
   - 🟢 vmess-2076108514 · 446ms
   - 🟢 vmess-2072453313 · 446ms
   - 🟢 vmess-1854337864 · 446ms
   - 🟢 [🌐 XX] VMess-tcp | src:blueknight-sub · 447ms
-  - 🟢 [🌐 XX] VMess-tcp | src:barry-far-all · 447ms
   - 🟢 [🇸🇬 SG] VMess-tcp | src:sub-905c42f672 · 447ms
   - 🟢 [🌐 XX] VMess-tcp | src:au1rxx-v2ray-b64 · 447ms
-  - 🟢 FREE-SG-au-a1c4d8 · 447ms
   - 🟢 [🇸🇬] [vm-no-ra] [261222-142506.885] · 447ms
-  - 🟢 [OpenRay] 🇸🇬SG-74 · 447ms
-  - 🟢 🇸🇬 新加坡 | vmess | 14 · 447ms
-  - 🟢 Config 3 - @lebertad · 447ms
-  - 🟢 新加坡22 · 447ms
-  - 🟢 SG 🇸🇬 | @jojo_config | 4692CE · 447ms
   - 🟢 >>@V2rayNG3 · 447ms
+  - 🟢 FREE-SG-au-a1c4d8 · 447ms
+  - 🟢 新加坡22 · 447ms
+  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 447ms
+  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 447ms #2'
+  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 447ms #3'
+  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 447ms #4'
+  - 🟢 SG 🇸🇬 | @jojo_config | 4692CE · 447ms
   - 🟢 [OpenRay] 🇸🇬 SG-649 ⚡ By EbraSha · 447ms
   - 🟢 🇸🇬 50 - SG - VMess - 18000 · 447ms
   - 🟢 🇸🇬 116 - SG - VMess - 18000 · 447ms
@@ -7571,22 +6177,21 @@ proxy-groups:
   - 🟢 By EbraSha 🔮 · 447ms
   - 🟢 By EbraSha 📀 · 447ms
   - '🟢 By EbraSha 🧨 · 447ms #2'
-  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 447ms
-  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 447ms #2'
-  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 447ms #3'
-  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 447ms #4'
   - 🟢 🆔v2ray1_ng 🔓 VM-TCP-N/A ❔ XX 219ms · 447ms
   - 🟢 Singapore · 447ms
   - '🟢 Singapore · 447ms #2'
   - 🟢 [source-claimed] [🇸🇬 SG] VMess-tcp | src:0xradikal-all · 448ms
   - 🟢 🌐 Anycast-IP | 🇨🇦 🇨🇿 | [BL] · 448ms
+  - 🟢 𔒰‎ ＳＥＧＡＲＯ · 448ms
   - 🟢 SG 🇸🇬 | @Raydikalx | 4692CE · 448ms
   - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 448ms
   - 🟢 🇸🇬_新加坡 · 448ms
-  - 🟢 𔒰‎ ＳＥＧＡＲＯ · 448ms
   - 🟢 Singapore · 448ms
   - 🟢 🇸🇬 Singapore | VMESS | RAW 08 · 448ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 02 · 448ms
+  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 448ms
+  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 448ms #2'
+  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 448ms #3'
   - 🟢 🇸🇬 167 - SG - VMess - 18000 · 448ms
   - 🟢 🇸🇬 54 - SG - VMess - 18000 · 448ms
   - 🟢 By EbraSha 🪖 · 448ms
@@ -7603,12 +6208,10 @@ proxy-groups:
   - 🟢 By EbraSha 🕶️ · 448ms
   - '🟢 🔥Join+Telegram:@Farah_VPN🟣 · 448ms #2'
   - 🟢 @nekopingbot_9879 · 448ms
-  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 448ms
-  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 448ms #2'
-  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 448ms #3'
   - 🟢 🇸🇬SG(AzadNet.t.me) · 448ms
   - '🟢 10085. VMESS | SNI: ww11.levikogjgfdd.ir | TG: @wlrustg · 448ms'
-  - 🟢 [🇸🇬 SG] VMess-tcp | src:page-424fe00af7 · 449ms
+  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #162 · 449ms'
+  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #163 · 449ms'
   - 🟢 [🇸🇬 SG] VMess-tcp | src:sub-905c42f672 · 449ms
   - 🟢 [🇸🇬 SG] VMess-tcp | src:sub-0412351d9b · 449ms
   - 🟢 [🇸🇬] [vm-no-ra] [261222-142506.703] · 449ms
@@ -7616,6 +6219,7 @@ proxy-groups:
   - 🟢 🇸🇬 Singapore | VMESS | RAW 04 · 449ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 13 · 449ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 05 · 449ms
+  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 449ms
   - 🟢 🇸🇬 273 - SG - VMess - 18000 · 449ms
   - 🟢 🇸🇬 48 - SG - VMess - 18000 · 449ms
   - 🟢 🇸🇬 42 - SG - VMess - 18000 · 449ms
@@ -7635,12 +6239,8 @@ proxy-groups:
   - 🟢 By EbraSha 🔐 · 449ms
   - 🟢 By EbraSha 📱 · 449ms
   - 🟢 By EbraSha 🚀 · 449ms
-  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 449ms
   - 🟢 🇸🇬SG(AzadNet.t.me) · 449ms
   - 🟢 https://t.me/ForceRunVPN-🇸🇬-Singapore-654ms-Datacamp Limited · 449ms
-  - 🟢 NotorVPN 🇸🇬 VMess · 4311 · 449ms
-  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #162 · 449ms'
-  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #163 · 449ms'
   - '🟢 10084. VMESS | SNI: 149.88.23.207 | TG: @wlrustg · 449ms'
   - 🟢 Singapore · 449ms
   - 🟢 [🇸🇬 SG] VMess-tcp | src:arshiacomplus-extractor · 450ms
@@ -7652,6 +6252,10 @@ proxy-groups:
   - 🟢 🇸🇬 Singapore | VMESS | TCP 23 · 450ms
   - 🟢 >>@v2rayngvpn · 450ms
   - 🟢 >>@v2ray1_ng · 450ms
+  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 450ms
+  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 450ms #2'
+  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 450ms #3'
+  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 450ms #4'
   - 🟢 🇸🇬 165 - SG - VMess - 18000 · 450ms
   - 🟢 🇸🇬 31 - SG - VMess - 18000 · 450ms
   - 🟢 🇸🇬 488 - SG - VMess - 18000 · 450ms
@@ -7667,11 +6271,6 @@ proxy-groups:
   - 🟢 By EbraSha 🕹️ · 450ms
   - 🟢 By EbraSha 🛸 · 450ms
   - 🟢 By EbraSha 🦇 · 450ms
-  - 🟢 @proxy_online_net · 450ms
-  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 450ms
-  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 450ms #2'
-  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 450ms #3'
-  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 450ms #4'
   - 🟢 Singapore · 450ms
   - '🟢 Singapore · 450ms #2'
   - 🟢 [🌐 XX] VMess-tcp | src:blueknight-sub · 451ms
@@ -7679,11 +6278,11 @@ proxy-groups:
   - '🟢 [🌐 XX] VMess-tcp | src:blueknight-sub · 451ms #3'
   - 🟢 [🌐 XX] VMess-tcp | src:sub-0412351d9b · 451ms
   - 🟢 Telegram:@v2rayng3 · 451ms
-  - '🟢 Telegram:@v2rayng3 · 451ms #2'
   - 🟢 4FreeIran-207ef59865 · 451ms
-  - 🟢 🇩🇪 Germany • 703.9ms • mrdevmohamed · 451ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 06 · 451ms
   - 🟢 新加坡22 · 451ms
+  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 451ms
+  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 451ms #2'
   - 🟢 🇸🇬 92 - SG - VMess - 18000 · 451ms
   - 🟢 🇸🇬 21 - SG - VMess - 18000 · 451ms
   - 🟢 👉🆔@v2ray_configs_pool📡🇸🇬®️Singapore©️Singapore🅿️ping:182.13ms · 451ms
@@ -7691,18 +6290,16 @@ proxy-groups:
   - 🟢 By EbraSha 🧿 · 451ms
   - 🟢 By EbraSha 🌌 · 451ms
   - 🟢 By EbraSha 🐉 · 451ms
-  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 451ms
-  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 451ms #2'
   - 🟢 vmess-1842087184 · 451ms
   - 🟢 vmess-1853342713 · 451ms
   - 🟢 vmess-1853333212 · 451ms
   - 🟢 Singapore · 451ms
   - '🟢 Singapore · 451ms #2'
+  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #165 · 452ms'
   - 🟢 [🌐 XX] VMess-tcp | src:sub-1c4e8c8bb3 · 452ms
   - 🟢 [source-claimed] [🇸🇬 SG] VMess-tcp | src:4n0nymou3-all · 452ms
   - 🟢 [🌐 XX] VMess-tcp | src:sub-905c42f672 · 452ms
   - '🟢 [🌐 XX] VMess-tcp | src:sub-905c42f672 · 452ms #2'
-  - 🟢 >>@V2rayNG3::XX · 452ms
   - 🟢 Singapore · 452ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 25 · 452ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 27 · 452ms
@@ -7719,23 +6316,22 @@ proxy-groups:
   - 🟢 SG 🇸🇬 | @Raydikalx | 4692CE · 452ms
   - 🟢 By EbraSha 🚧 · 452ms
   - 🟢 🇸🇬 1143 - SG - VMess - 18000 · 452ms
-  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #165 · 452ms'
   - 🟢 @proxy_online_net · 452ms
   - 🟢 US 🇺🇸 | @v2ray_xray_configs | 978aa · 453ms
   - 🟢 4Nika-c1d97c9d06 · 453ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 26 · 453ms
+  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 453ms
+  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 453ms #2'
   - 🟢 🇸🇬 71 - SG - VMess - 18000 · 453ms
   - 🟢 🇸🇬 852 - SG - VMess - 18000 · 453ms
   - 🟢 By EbraSha 🗿 · 453ms
-  - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 453ms
-  - '🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 453ms #2'
   - 🟢 🇸🇬 371 - SG - VMess - 18000 · 453ms
+  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #160 · 454ms'
   - 🟢 [🇸🇬] [vm-no-ra] [261222-142506.749] · 454ms
-  - 🟢 By EbraSha 🌪️ · 454ms
-  - 🟢 By EbraSha 👑 · 454ms
   - 🟢 🇸🇬 https://t.me/ConfigsDuke VMESS-SG · 454ms
   - 🟢 🌐 https://t.me/ConfigsDuke VMESS-XX · 454ms
-  - '🟢 🌀 CYBERPORTAL | Toolkit Mix | 🇸🇬 Сингапур #160 · 454ms'
+  - 🟢 By EbraSha 🌪️ · 454ms
+  - 🟢 By EbraSha 👑 · 454ms
   - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 455ms
   - 🟢 [🌐 XX] VMess-tcp | src:sub-905c42f672 · 455ms
   - 🟢 🇸🇬 Singapore | VMESS | TCP 18 · 455ms
@@ -7744,88 +6340,64 @@ proxy-groups:
   - 🟢 By EbraSha 🐺 · 455ms
   - 🟢 [🌐 XX] VMess-raw | src:au1rxx-v2ray-b64 · 456ms
   - 🟢 [🌐 XX] VMess-tcp | src:sub-905c42f672 · 456ms
-  - 🟢 🇩🇪 Germany • 730ms • mrdevmohamed · 456ms
   - 🟢 🇸🇬 245 - SG - VMess - 18000 · 456ms
   - 🟢 By EbraSha 🔮 · 456ms
   - 🟢 [OpenRay] 🇸🇬 SG-726 ⚡ By EbraSha · 456ms
   - 🟢 By EbraSha 🌐 · 457ms
-  - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 457ms
   - 🟢 [🌐 XX] VMess-tcp | src:sub-905c42f672 · 458ms
   - '🟢 [🌐 XX] VMess-tcp | src:sub-905c42f672 · 458ms #2'
   - 🟢 Singapore · 458ms
   - 🟢 vmess-2075874594 · 463ms
-  - 🟢 🌐 Anycast-IP | 🇺🇸 | [BL] · 464ms
   - 🟢 US 🇺🇸 | @Raydikalx | D446C3 · 465ms
   - 🟢 🇺🇸 USA | VMESS | WS • TLS 80 · 466ms
-  - 🟢 proxy-82 · 466ms
   - 🟢 🇽🇽XX(AzadNet.t.me) · 467ms
-  - 🟢 🇹🇷_Турция_❄️_📶_🌨️ · 468ms
-  - '🟢 🇷🇺➜🇩🇪 GidroksiFree #1 | 🔗Каскад | 🔴WIFI | 657ms | ↓0.0Mbps · 469ms'
   - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 469ms
   - 🟢 🇺🇸 United States, Chicago | 🌐 | [BL] · 472ms
   - 🟢 🌐 https://t.me/ConfigsDuke VMESS-XX · 472ms
   - 🟢 vmess-1827954165 · 474ms
   - 🟢 vmess-1828395418 · 476ms
-  - '🟢 🇩🇪 LTE - Обход глушилок #64 · 484ms'
-  - 🟢 QuorConnect 🇳🇱 · 486ms
   - 🟢 vmess-1827161063 · 487ms
   - 🟢 4FreeIran-b0c4dd1c6b · 497ms
-  - 🟢 4FreeIran-531243b4e5 · 501ms
   - 🟢 US美国(mibei77.com 米贝节点分享) · 530ms
-  - '🟢 Channel id: @ShadowProxy66-113 🇺🇸 · 533ms'
-  - 🟢 🇺🇸 США 4829 · 533ms
   - 🟢 🇺🇸 United States, Chicago | 🌐 | [BL] · 534ms
   - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 536ms
   - 🟢 [🌐 XX] VLESS-ws | src:leon406-subcrawler-vless · 659ms
   - 🟢 🇯🇵 日本 | JPN · 703ms
+  - '🟢 🌀 CYBERPORTAL | White Keys #2005 t.me/rjsxrd · 723ms'
   - 🟢 🔒 · 726ms
-  - 🟢 SUB12 🇭🇰 154 · 825ms
   - 🟢 [🇰🇷 KR] VLESS-ws | src:automergepublicnodes-list · 858ms
-  - '🟢 🇩🇪 56 • германия • обход #3 · 868ms'
-  - 🟢 [🌐 XX] VLESS-ws | src:sub-1c4e8c8bb3 · 872ms
-  - 🟢 [🌐 XX] VLESS-ws | src:ripaojiedian-freenode · 893ms
   - 🟢 🇺🇸 United States - 18.238.217.32 - By q31r · 913ms
-  - 🟢 US44 · 1015ms
   - 🟢 SG · 1037ms
+  - 🟢 node_all_283 · 1038ms
+  - 🟢 QuorConnect 🇨🇿 · 1050ms
+  - 🟢 🌐 Anycast-IP | 🇩🇪 🇹🇷 [*CIDR] VK · 1051ms
+  - '🟢 🇩🇪 LTE - Обход глушилок #59 · 1063ms'
   - 🟢 🇸🇬 Singapore Singapore (Outram) | ⏱1718ms | ⚡282KB/s | @NamazVPN · 1101ms
-  - 🟢 4Mohsen-2eedd3b79c · 1476ms
-  - 🟢 🇽🇽XX(AzadNet.t.me) · 1686ms
+  - 🟢 [OpenRay] 🌐XX-1309 · 1348ms
+  - 🟢 [OpenRay] 🌐XX-893 · 1475ms
+  - 🟢 SUB22 🇧🇪 19 · 1479ms
+  - 🟢 🇺🇸 United States, St Louis (Downtown) | [BL] · 1480ms
+  - '🟢 🌀 CYBERPORTAL | CIDR White Checked RU | 🇩🇪 Германия · 🇹🇷 Турция #14 · 1483ms'
   - '🟢 🌀 CYBERPORTAL | White Keys #2052 t.me/rjsxrd · 1892ms'
-  - 🟢 US 🇺🇸 | @Raydikalx | AC3ED6 · 2094ms
-  - 🟢 [🌐 XX] VMess-ws | src:sub-1df06b94c6 · 2101ms
-  - 🟢 [🌐 XX] VMess-ws | src:blueknight-sub · 2179ms
-  - 🟢 [🌐 XX] VMess-ws | src:sub-216111b139 · 2420ms
-  - 🟢 [🌐 XX] VMess-ws | src:sub-216111b139 · 2426ms
-  - 🟢 [🌐 XX] VMess-ws | src:hidashimora-22 · 2436ms
-  - 🟢 [🌐 XX] VMess-ws | src:sub-216111b139 · 2492ms
-  - 🟢 🌐 https://t.me/ConfigsDuke VMESS-XX · 2629ms
-  - '🟢 4766. VMESS | SNI: v2ray1.dozapp.xyz | TG: @wlrustg · 2823ms'
-  - 🟢 🌐 https://t.me/ConfigsDuke VMESS-XX · 2839ms
-  - 🟢 🇨🇦 Canada (сервер) | 🇩🇪 Germany (выход 2a01:4f8:c010:24b7::1) | @RaViraNet t.me/rjsxrd
-    · 2926ms
-  - 🟢 [9812][US][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-31][2026-12-31
-    · 2937ms
-  - 🟢 🇨🇦 Canada (сервер) | 🇩🇪 Germany (выход 2a01:4f8:c010:24b7::1) | @RaViraNet t.me/rjsxrd
-    · 2939ms
-  - '🟢 🌀 CYBERPORTAL | White Keys #1252 t.me/rjsxrd · 2939ms'
-  - 🟢 [🌐 XX] VMess-ws | src:sub-216111b139 · 3332ms
-  - 🟢 >>@FreakConfig · 3402ms
-  - 🟢 >>@v2nodes · 3562ms
-  - 🟢 🌐 https://t.me/ConfigsDuke VMESS-XX · 3567ms
-  - 🟢 >>@v2ray1_ng · 3598ms
-  - 🟢 >>@v2ray1_ng · 4005ms
+  - 🟢 [OpenRay] 🌐XX-856 · 2140ms
+  - 🟢 4Kian-6582ff7c79 · 2766ms
+  - '🟢 Channel id: @ShadowProxy66-1889 🇺🇸 · 2838ms'
+  - 🟢 [source-claimed] [🌐 XX] VLESS-ws | src:0xradikal-all · 3429ms
+  - '🟢 🇺🇸 United States | TG: @HardVpn_robot t.me/rjsxrd · 3507ms'
+  - 🟢 🇨🇭 Switzerland - 194.147.173.117 - By q31r · 3523ms
   - 🟢 CA 🇨🇦 | @Raydikalx | 738F81 · 4342ms
   - 🟢 🇺🇸 USA | VMESS | WS • TLS 98 · 4348ms
   - 🟢 IRAN_V2PING@ · 4354ms
   - 🟢 >>@configV2rayNG · 4361ms
   - 🟢 [🌐 XX] VMess-ws | src:blueknight-sub · 4379ms
-  - 🟢 🌐 https://t.me/ConfigsDuke VMESS-XX · 4568ms
+  - 🟢 [OpenRay] 🌐XX-907 · 4462ms
+  - 🟢 SUB22 🌐 243 · 4563ms
+  - 🟢 🇪🇺 AetrisVPN · 4568ms
   - 🟢 🇽🇽XX(AzadNet.t.me) · 4613ms
   - 🟢 🇽🇽XX(AzadNet.t.me) · 4614ms
   - 🟢 🌐 VMESS-WS-TLS | 104.21.91.53:8443 | AUTH:5525ms · 4614ms
-  - 🟢 [OpenRay] 🌐XX-856 · 4644ms
+  - 🟢 [source-claimed] [🌐 XX] VLESS-ws | src:0xradikal-all · 4823ms
   - 🟢 🌐 https://t.me/ConfigsDuke VMESS-XX · 4918ms
-  - 🟢 [🌐 XX] VMess-ws | src:sub-216111b139 · 4928ms
   - 🟢 🔥Join+Telegram:@Farah_VPN🟣 · 4937ms
   - 🟢 [OpenRay] 🌐XX-803 · 4938ms
   - 🟢 [🌐 XX] VMess-ws | src:blueknight-sub · 4939ms
